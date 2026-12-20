@@ -116,12 +116,16 @@
       g.classList.toggle("hide", !g.querySelector(".item:not(.hide)"));
     });
     document.querySelectorAll(".band").forEach(function(b) {
-      b.classList.toggle("hide", !b.querySelector(".item:not(.hide)"));
+      var vis = b.querySelectorAll(".item:not(.hide)").length;
+      b.classList.toggle("hide", vis === 0);
+      var bc = b.querySelector(".bcount"); if (bc) bc.textContent = vis;
     });
     document.querySelectorAll("section.day").forEach(function(d) {
       var n = d.querySelectorAll(".item:not(.hide)").length;
       d.classList.toggle("hide", n === 0);
       var s = d.querySelector(".shown"); if (s) s.textContent = n;
+      var nav = document.querySelector('.daynav a[href="#' + d.id + '"]');
+      if (nav) nav.classList.toggle("hide", n === 0);
     });
     var sum = document.getElementById("sum");
     if (state.coach || state.cat) {
