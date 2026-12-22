@@ -1,0 +1,47 @@
+# ONE MORE Timetable
+
+ONE MORE / 顽魔团课周表的静态网站，提供按日期浏览、教练与课程类型筛选、课程详情和训练计划入口。
+
+## 本地预览
+
+```bash
+python3 -m http.server 4173
+```
+
+打开 `http://127.0.0.1:4173/`。
+
+## 文件结构
+
+- `index.html`：课表页面结构。
+- `courses.js`：唯一课程数据源，包含 7 天课程与训练计划链接。
+- `plans.js`：训练计划正文数据，供课程详情和“今日训练”直接展示。
+- `app.js`：日期切换、组合筛选、时间/类型排列、筛选抽屉和课程详情交互。
+- `styles.css`：课表页视觉与响应式样式。
+- `plan-*.html`：现有训练计划页。
+- `plan.css`：训练计划页共享样式。
+
+## 更新课表
+
+编辑 `courses.js` 中的 `ONE_MORE_DATA.days`。每天按 `band` 分为上午、下午、晚上；课程字段为：
+
+```js
+{
+  band: "上午",
+  category: "CrossFit",
+  coach: "Beast",
+  track: "t",
+  start: "07:15",
+  end: "08:15",
+  title: "CrossFit 常规课",
+  level: 0,
+  planUrl: "plan-1221.html"
+}
+```
+
+`track` 为 `y`（瑜伽 / 普拉提）或 `t`（体能与运动表现）；`level` 为 `0`–`3`；没有训练计划时 `planUrl` 使用 `null`。同一 `planUrl` 对应同一份训练计划；同一天存在多个不同计划时，右侧会按计划分别展示。
+
+修改训练计划正文时，可同步更新 `plans.js` 和对应的 `plan-*.html` 独立详情页。
+
+## 部署
+
+仓库为纯静态站点，可直接通过 GitHub Pages 发布仓库根目录。当前页面与计划链接均使用相对路径，不需要构建命令。
