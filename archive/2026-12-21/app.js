@@ -164,26 +164,37 @@
     return `<span class="level" aria-label="难度 ${level} 级">${Array.from({ length: level }, (_, i) => `<i${i === 0 ? ' class="first"' : ''}></i>`).join('')}</span>`;
   }
 
+  function yogaText(copy) {
+    return copy.split('\n').map((line, index) => {
+      const text = escapeHtml(line).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+      if (!index) return `<h4>${text}</h4>`;
+      const indent = /^(· |\d+\. )/.test(line) ? 'padding-left:1.4em;text-indent:-1.4em;' : '';
+      const heading = /^(课程目标|课程介绍|课程特点|适合人群)：$/.test(line);
+      return `<p style="margin-top:0.65em;${indent}">${heading ? '<strong>'+text+'</strong>' : text}</p>`;
+    }).join('');
+  }
+
   function renderCourse(course) {
     const yoga = course.category === '瑜伽';
     const info = yoga ? window.ONE_MORE_YOGA : course.category === '器械普拉提' && window.ONE_MORE_PILATES;
+    const theme = course.title.split('·').pop().trim();
+    const key = theme.replace(/\s*\d+\s*(?:min|分钟)$/i, '').trim();
+    const topic = info && info.topics[info.aliases?.[key] || key];
+    const hasIntro = yoga ? Boolean(topic) : Boolean(info);
     const row = `<span class="course-time"><strong>${course.start}</strong><small>${course.end}</small></span>
         <span class="course-main">
           <span class="course-title">${escapeHtml(course.title)} ${levelDots(course.level)}</span>
-          <span class="course-meta"><span>${escapeHtml(course.category)}</span><span>${escapeHtml(course.coach)}</span>${info ? '<span class="plan-label">课程介绍</span>' : course.planUrl ? '<span class="plan-label">含训练计划</span>' : ''}</span>
+          <span class="course-meta"><span>${escapeHtml(course.category)}</span><span>${escapeHtml(course.coach)}</span>${hasIntro ? '<span class="plan-label">课程介绍</span>' : course.planUrl ? '<span class="plan-label">含训练计划</span>' : ''}</span>
         </span>`;
-    if (info) {
-      const theme = course.title.split('·').pop().trim();
-      const key = theme.replace(/\s*\d+\s*(?:min|分钟)$/i, '').trim();
-      const topic = info.topics[info.aliases?.[key] || key];
+    if (hasIntro) {
       return `<details class="pilates-course">
         <summary class="course-row ${course.track}">
           ${row}
           <span class="course-end"><span class="course-arrow" aria-hidden="true">↓</span></span>
         </summary>
         <div class="pilates-copy">
-          ${topic ? `<h4>本节主题 · ${escapeHtml(theme)}</h4><p>${escapeHtml(topic)}</p>` : ''}
-          <h4>${yoga ? '顽魔瑜伽' : '顽魔普拉提'} · 课程介绍</h4><p>${escapeHtml(info.overview)}</p>
+          ${yoga ? yogaText(topic) : `${topic ? `<h4>本节主题 · ${escapeHtml(theme)}</h4><p>${escapeHtml(topic)}</p>` : ''}
+          <h4>顽魔普拉提 · 课程介绍</h4><p>${escapeHtml(info.overview)}</p>`}
         </div>
       </details>`;
     }
@@ -337,7 +348,7 @@
         <div><dt>训练方向</dt><dd>${course.track === 'y' ? '瑜伽 / 普拉提' : '体能与运动表现'}</dd></div>
       </dl>
       <div class="drawer-divider"></div>
-      ${mode === 'plan' ? planPreview : `
+      ${course.category === '瑜伽' ? '' : mode === 'plan' ? planPreview : `
         <p class="drawer-label">SESSION NOTES</p>
         <p class="drawer-description">${course.planUrl ? '这节课配有训练计划，可在下方直接查看动作、强度与训练目标。' : '适合按当天状态选择课程；具体动作与强度由授课教练现场调整。'}</p>
         ${planButton || '<p class="drawer-note">该课程暂未发布配套训练计划，课程时间与教练安排以门店当日公示为准。</p>'}
