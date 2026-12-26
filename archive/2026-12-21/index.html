@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f6f4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="ONE MORE 顽魔团课周表，按日期、教练与课程类型浏览本周课程与训练计划。">
+  <title>ONE MORE · 团课周表 12.21–12.27</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="wordmark" href="index.html" aria-label="ONE MORE 首页">
+        <span class="wordmark-main">ONE MORE</span>
+        <span class="wordmark-mark"></span>
+        <span class="wordmark-sub">I-MORE SPACE</span>
+      </a>
+      <div class="week-stamp"><span>2026</span><span>WEEK 01</span></div>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="eyebrow">WEEKLY TRAINING SCHEDULE</p>
+          <h1 id="page-title">本周，按你的<br><em>节奏</em>训练。</h1>
+        </div>
+        <div class="intro-meta">
+          <p class="week-range">12.21 <span>—</span> 12.27</p>
+          <p>顽魔团课周表 / 共 <strong id="total-count">134</strong> 节课</p>
+          <p class="legend"><i class="legend-dot y"></i>瑜伽与普拉提 <b id="yoga-count">67</b><i class="legend-dot t"></i>体能与运动表现 <b id="sport-count">67</b></p>
+        </div>
+      </section>
+
+      <section class="workspace" aria-label="本周课程">
+        <aside class="day-rail" aria-label="选择日期">
+          <div class="rail-head"><span>SELECT DAY</span><span>DEC</span></div>
+          <div id="day-list" class="day-list"></div>
+          <p class="rail-foot">内容以门店当日公示为准</p>
+        </aside>
+
+        <section class="agenda" aria-live="polite">
+          <header class="agenda-head">
+            <div class="date-block">
+              <span id="selected-day-number" class="date-number">21</span>
+              <div>
+                <h2 id="selected-weekday">周一</h2>
+                <p id="selected-en">MON · 2026.12.21</p>
+              </div>
+            </div>
+            <div class="agenda-tools">
+              <div class="view-switch" role="group" aria-label="课程排列方式">
+                <button class="view-switch-button active" type="button" data-view="time" aria-pressed="true">时间顺序</button>
+                <button class="view-switch-button" type="button" data-view="category" aria-pressed="false">类型分组</button>
+              </div>
+              <p id="result-summary" class="result-summary">22 / 22 节</p>
+              <button id="open-filters" class="filter-trigger" type="button" aria-controls="filter-panel" aria-expanded="false">
+                <span class="filter-glyph" aria-hidden="true"></span>
+                筛选
+                <i id="filter-badge" class="filter-badge" hidden></i>
+              </button>
+            </div>
+          </header>
+          <div id="active-filters" class="active-filters" hidden></div>
+          <div id="agenda-list" class="agenda-list"></div>
+        </section>
+
+        <aside id="filter-panel" class="filter-panel" aria-label="筛选课程">
+          <div class="panel-head">
+            <div>
+              <p class="panel-kicker">REFINE THE WEEK</p>
+              <h2>筛选课程</h2>
+            </div>
+            <button id="close-filters" class="icon-button mobile-only" type="button" aria-label="关闭筛选">×</button>
+          </div>
+          <div class="filter-group">
+            <label class="filter-label" for="coach-select">教练</label>
+            <div class="select-wrap">
+              <select id="coach-select" class="select-control"></select>
+            </div>
+          </div>
+          <div class="filter-group">
+            <label class="filter-label" for="category-select">课程类型</label>
+            <div class="select-wrap">
+              <select id="category-select" class="select-control"></select>
+            </div>
+          </div>
+          <button id="reset-filters" class="text-button" type="button">重置筛选</button>
+
+          <div class="panel-divider"></div>
+          <section id="today-training" class="today-training" aria-labelledby="training-title">
+            <p class="panel-kicker">TODAY'S PROGRAM</p>
+            <h2 id="training-title">今日训练</h2>
+            <p class="training-intro">当日发布的不同训练计划，分别查看内容。</p>
+            <div id="training-card"></div>
+          </section>
+
+          <div class="panel-divider"></div>
+          <section class="category-key" aria-label="课程分类说明">
+            <p class="panel-kicker">CATEGORY KEY</p>
+            <ul>
+              <li><span class="key-line y"></span><span><strong>瑜伽 / 普拉提</strong><small>呼吸、控制与身体排列</small></span></li>
+              <li><span class="key-line t"></span><span><strong>体能与运动表现</strong><small>力量、耐力与运动能力</small></span></li>
+            </ul>
+          </section>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p><strong>ONE MORE / 顽魔 I-MORE SPACE</strong></p>
+      <p>团课周表 12.21–12.27 · 选择日期、教练与课程类型，查看当天安排。</p>
+      <p class="footer-mark">TRAIN WITH INTENTION.</p>
+    </footer>
+  </div>
+
+  <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="course-drawer" class="course-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <button id="close-drawer" class="icon-button drawer-close" type="button" aria-label="关闭课程详情">×</button>
+    <div id="drawer-content"></div>
+  </aside>
+
+  <script src="courses.js"></script>
+  <script src="plans.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

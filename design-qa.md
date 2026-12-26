@@ -1,43 +1,8 @@
-# Design QA — ONE MORE Timetable
+# ONE MORE · 2026-12-28 至 2027-01-03
 
-## Source visual truth
-- Selected direction: warm editorial timetable, derived from the supplied weekly timetable and the existing one-day GitHub Pages interaction model.
-- Source attachment: provided weekly timetable image; selected desktop concept reference: `call_trh6qxaz.png` from the approved visual direction.
-- Existing product reference: `https://oliveryin.github.io/onemore-timetable/` and `plan-1221.html`.
-
-## Implementation
-- Desktop preview: `http://127.0.0.1:4173/index.html`, tested at the in-app browser desktop viewport.
-- Mobile preview: same local page at 390 × 844 CSS px.
-- Plan preview: `http://127.0.0.1:4173/plan-1221.html`.
-- Rendered evidence: desktop timetable screenshot, filtered-state screenshot, course drawer screenshot, mobile timetable screenshot, mobile filter-sheet screenshot, mobile drawer screenshot, and plan-page screenshot captured during the browser verification pass.
-
-## Interaction checks
-- Seven date controls select the correct single day and update the URL hash.
-- Default course order is chronological; “类型分组” reorganizes the same courses by category, while preserving chronological order inside each category.
-- “今日训练” lists distinct plan URLs separately and omits course start/end times from the cards.
-- Plan buttons open the full training plan body inside the course drawer; no navigation is required. Tuesday correctly shows both the standard and Olympic plans independently.
-- Coach and course-type selects combine correctly; the 27 Sunday result correctly becomes an empty state for the 阿龙 + 力量 combination.
-- Clear/reset filter controls restore all 134 classes.
-- Course rows open a detail drawer; Escape and close controls dismiss it.
-- A course with `planUrl` exposes the plan link; `plan-1221.html` opens and returns to the timetable.
-- Mobile filter trigger opens the bottom sheet; close control and viewport resizing preserve usable layout.
-- Mobile layout was rechecked in dark mode at 390 × 844 CSS px; document width equals viewport width with no horizontal overflow.
-- Final browser pass confirms the default page shows Monday with all 22 courses, and `document.documentElement.scrollWidth === innerWidth` at 390px.
-- Mobile horizontal overflow was found at 604px, root-caused to an unconstrained horizontal day track, fixed, and rechecked at 390px with document width exactly 390px.
-- CSS hover/focus-visible and reduced-motion handling are present.
-- No console errors or missing local assets were observed during the final verification.
-- Final HTML structure, local link resolution, JavaScript syntax, data count and plan-target existence checks all pass.
-
-## Data checks
-- 7 days: `[22, 20, 22, 20, 20, 19, 11]` classes, total 134.
-- 15 coaches, 9 course categories, 10 plan links; all plan targets exist.
-- All class start/end values use valid `HH:MM` strings.
-
-## QA result
-- Fonts/typography: Songti display hierarchy and PingFang body text render consistently; plan titles and timetable labels are legible at desktop and mobile sizes.
-- Spacing/layout: warm editorial rail + agenda + filter column holds at desktop; mobile date rail scrolls horizontally without widening the document.
-- Colors/tokens: black, white and red tokens switch automatically between the light and dark system appearances; timetable and plan pages share the same token model.
-- Typography: Apple system font stack is used throughout, with heavier weights and larger desktop labels.
-- Image/asset fidelity: no custom decorative image assets are required by the selected direction; the existing text wordmark is preserved.
-- Copy/content: dates, course taxonomy, coach names, plan links and plan body content are preserved from the current site.
-- Final result: passed
+- 采用桌面新版课表 1228-0103(1) 和 PRVN Holiday Transition Phase Week 2。
+- 每日 22、20、20、22、16、14、11 节，共 125 节。瑜伽与普拉提 58 节，体能与运动表现 67 节。
+- 常规课 25 节，举重 4 节，体操 4 节。按不同开课日期依序匹配专项 Day 1–3，周四两节举重共用 Day 2，周日两节体操共用 Day 3。此为排课推定，待教练确认。
+- 1 月 1 日闭店 17:30，1 月 2 日闭店 22:00。按原表保留 1 月 1 日 11:30–12:20 大器械课和 11:00–12:30 脚步敏捷课。
+- 上期页面完整保存在 archive/2026-12-21/。
+- 检查范围包括脚本语法、相对链接、模拟 DOM 下的日期切换、课程详情、训练计划正文和组合筛选。未完成真实浏览器视觉验收。

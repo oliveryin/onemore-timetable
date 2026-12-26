@@ -1,14 +1,14 @@
 window.ONE_MORE_DATA = {
   "brand": "ONE MORE",
   "space": "I-MORE SPACE",
-  "year": 2026,
-  "week": "WEEK 01",
-  "range": "12.21—12.27",
+  "year": "2026–2027",
+  "week": "WEEK 02",
+  "range": "12.28—01.03",
   "days": [
     {
       "id": "d0",
-      "date": "2026-12-21",
-      "day": 21,
+      "date": "2026-12-28",
+      "day": 28,
       "weekday": "周一",
       "en": "MON",
       "classes": [
@@ -21,6 +21,39 @@ window.ONE_MORE_DATA = {
           "end": "08:15",
           "title": "重启轻愈 · 全身深度拉伸",
           "level": 1,
+          "planUrl": null
+        },
+        {
+          "band": "上午",
+          "category": "CrossFit",
+          "coach": "Beast",
+          "track": "t",
+          "start": "07:15",
+          "end": "08:15",
+          "title": "CrossFit 常规课",
+          "level": 0,
+          "planUrl": "plan-1228.html"
+        },
+        {
+          "band": "上午",
+          "category": "CrossFit",
+          "coach": "Beast",
+          "track": "t",
+          "start": "08:30",
+          "end": "09:30",
+          "title": "CrossFit 常规课",
+          "level": 0,
+          "planUrl": "plan-1228.html"
+        },
+        {
+          "band": "上午",
+          "category": "运动表现",
+          "coach": "小林",
+          "track": "t",
+          "start": "08:30",
+          "end": "09:30",
+          "title": "球类脚步敏捷训练",
+          "level": 0,
           "planUrl": null
         },
         {
@@ -57,35 +90,35 @@ window.ONE_MORE_DATA = {
           "planUrl": null
         },
         {
-          "band": "上午",
+          "band": "下午",
           "category": "CrossFit",
           "coach": "Beast",
           "track": "t",
-          "start": "07:15",
-          "end": "08:15",
+          "start": "12:30",
+          "end": "13:30",
           "title": "CrossFit 常规课",
           "level": 0,
-          "planUrl": "plan-1221.html"
+          "planUrl": "plan-1228.html"
         },
         {
-          "band": "上午",
-          "category": "CrossFit",
-          "coach": "Beast",
+          "band": "下午",
+          "category": "HYROX",
+          "coach": "Esme",
           "track": "t",
-          "start": "08:30",
-          "end": "09:30",
-          "title": "CrossFit 常规课",
+          "start": "12:30",
+          "end": "13:30",
+          "title": "HYROX ENGINE",
           "level": 0,
-          "planUrl": "plan-1221.html"
+          "planUrl": null
         },
         {
-          "band": "上午",
-          "category": "运动表现",
-          "coach": "小林",
+          "band": "下午",
+          "category": "力量",
+          "coach": "阿龙",
           "track": "t",
-          "start": "08:30",
-          "end": "09:30",
-          "title": "球类脚步敏捷训练",
+          "start": "12:30",
+          "end": "13:30",
+          "title": "BARBELL POWER · 核心抗力",
           "level": 0,
           "planUrl": null
         },
@@ -112,80 +145,36 @@ window.ONE_MORE_DATA = {
           "planUrl": null
         },
         {
-          "band": "下午",
-          "category": "CrossFit",
-          "coach": "Beast",
-          "track": "t",
-          "start": "12:30",
-          "end": "13:30",
-          "title": "CrossFit 常规课",
-          "level": 0,
-          "planUrl": "plan-1221.html"
-        },
-        {
-          "band": "下午",
-          "category": "HYROX",
-          "coach": "Esme",
-          "track": "t",
-          "start": "12:30",
-          "end": "13:30",
-          "title": "HYROX ENGINE",
-          "level": 0,
-          "planUrl": null
-        },
-        {
-          "band": "下午",
-          "category": "力量",
-          "coach": "阿龙",
-          "track": "t",
-          "start": "12:30",
-          "end": "13:30",
-          "title": "BARBELL POWER · 核心抗力",
-          "level": 0,
-          "planUrl": null
-        },
-        {
           "band": "晚上",
           "category": "器械普拉提",
-          "coach": "张张",
+          "coach": "朴朴",
           "track": "y",
           "start": "17:30",
           "end": "18:30",
-          "title": "本源稳定 · 下肢力线建立与调整",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "器械普拉提",
-          "coach": "张张",
-          "track": "y",
-          "start": "18:30",
-          "end": "19:30",
           "title": "本源稳定 · 肩背之力",
           "level": 2,
           "planUrl": null
         },
         {
           "band": "晚上",
-          "category": "器械普拉提",
-          "coach": "朴朴",
+          "category": "企业课",
+          "coach": "张张",
           "track": "y",
-          "start": "19:35",
-          "end": "20:35",
-          "title": "本源稳定 · 马甲线打造",
-          "level": 2,
+          "start": "17:45",
+          "end": "18:45",
+          "title": "瑜伽",
+          "level": 0,
           "planUrl": null
         },
         {
           "band": "晚上",
-          "category": "企业课",
+          "category": "器械普拉提",
           "coach": "朴朴",
           "track": "y",
-          "start": "17:45",
-          "end": "18:45",
-          "title": "垫上普拉提",
-          "level": 0,
+          "start": "18:30",
+          "end": "19:30",
+          "title": "本源稳定 · 下肢力线建立与调整",
+          "level": 2,
           "planUrl": null
         },
         {
@@ -197,7 +186,18 @@ window.ONE_MORE_DATA = {
           "end": "19:30",
           "title": "CrossFit 常规课",
           "level": 0,
-          "planUrl": "plan-1221.html"
+          "planUrl": "plan-1228.html"
+        },
+        {
+          "band": "晚上",
+          "category": "DEKA",
+          "coach": "阿龙",
+          "track": "t",
+          "start": "18:30",
+          "end": "19:30",
+          "title": "DEKA · FORGE 力量",
+          "level": 0,
+          "planUrl": null
         },
         {
           "band": "晚上",
@@ -208,18 +208,7 @@ window.ONE_MORE_DATA = {
           "end": "20:30",
           "title": "CrossFit 体操专项",
           "level": 0,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "CrossFit",
-          "coach": "XiuXiu",
-          "track": "t",
-          "start": "20:30",
-          "end": "21:30",
-          "title": "CrossFit 常规课",
-          "level": 0,
-          "planUrl": "plan-1221.html"
+          "planUrl": "plan-gym1.html"
         },
         {
           "band": "晚上",
@@ -228,8 +217,19 @@ window.ONE_MORE_DATA = {
           "track": "t",
           "start": "19:30",
           "end": "20:30",
-          "title": "中长跑功能矫正训练",
+          "title": "核心抗阻和旋转发力",
           "level": 0,
+          "planUrl": null
+        },
+        {
+          "band": "晚上",
+          "category": "器械普拉提",
+          "coach": "朴朴",
+          "track": "y",
+          "start": "19:35",
+          "end": "20:35",
+          "title": "本源稳定 · 内外核心",
+          "level": 2,
           "planUrl": null
         },
         {
@@ -245,35 +245,24 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "晚上",
-          "category": "DEKA",
-          "coach": "阿龙",
+          "category": "CrossFit",
+          "coach": "XiuXiu",
           "track": "t",
-          "start": "18:30",
-          "end": "19:30",
-          "title": "DEKA · FORGE 力量",
+          "start": "20:30",
+          "end": "21:30",
+          "title": "CrossFit 常规课",
           "level": 0,
-          "planUrl": null
+          "planUrl": "plan-1228.html"
         }
       ]
     },
     {
       "id": "d1",
-      "date": "2026-12-22",
-      "day": 22,
+      "date": "2026-12-29",
+      "day": 29,
       "weekday": "周二",
       "en": "TUE",
       "classes": [
-        {
-          "band": "上午",
-          "category": "器械普拉提",
-          "coach": "朴朴",
-          "track": "y",
-          "start": "11:30",
-          "end": "12:30",
-          "title": "本源稳定 · 下肢力线建立与调整",
-          "level": 2,
-          "planUrl": null
-        },
         {
           "band": "上午",
           "category": "CrossFit",
@@ -283,18 +272,7 @@ window.ONE_MORE_DATA = {
           "end": "08:15",
           "title": "CrossFit 常规课",
           "level": 0,
-          "planUrl": "plan-1222.html"
-        },
-        {
-          "band": "上午",
-          "category": "CrossFit",
-          "coach": "Beast",
-          "track": "t",
-          "start": "08:30",
-          "end": "09:30",
-          "title": "CrossFit 常规课",
-          "level": 0,
-          "planUrl": "plan-1222.html"
+          "planUrl": "plan-1229.html"
         },
         {
           "band": "上午",
@@ -308,6 +286,28 @@ window.ONE_MORE_DATA = {
           "planUrl": null
         },
         {
+          "band": "上午",
+          "category": "CrossFit",
+          "coach": "Beast",
+          "track": "t",
+          "start": "08:30",
+          "end": "09:30",
+          "title": "CrossFit 常规课",
+          "level": 0,
+          "planUrl": "plan-1229.html"
+        },
+        {
+          "band": "上午",
+          "category": "器械普拉提",
+          "coach": "朴朴",
+          "track": "y",
+          "start": "11:30",
+          "end": "12:30",
+          "title": "本源稳定 · 下肢力线建立与调整",
+          "level": 2,
+          "planUrl": null
+        },
+        {
           "band": "下午",
           "category": "瑜伽",
           "coach": "一米",
@@ -316,17 +316,6 @@ window.ONE_MORE_DATA = {
           "end": "13:30",
           "title": "心流之境 · 正念基础流",
           "level": 1,
-          "planUrl": null
-        },
-        {
-          "band": "下午",
-          "category": "器械普拉提",
-          "coach": "朴朴",
-          "track": "y",
-          "start": "12:30",
-          "end": "13:30",
-          "title": "本源稳定 · 肩背之力",
-          "level": 2,
           "planUrl": null
         },
         {
@@ -363,6 +352,28 @@ window.ONE_MORE_DATA = {
           "planUrl": null
         },
         {
+          "band": "下午",
+          "category": "器械普拉提",
+          "coach": "朴朴",
+          "track": "y",
+          "start": "12:35",
+          "end": "13:35",
+          "title": "本源稳定 · 肩背之力",
+          "level": 2,
+          "planUrl": null
+        },
+        {
+          "band": "晚上",
+          "category": "器械普拉提",
+          "coach": "Elaine",
+          "track": "y",
+          "start": "17:30",
+          "end": "18:30",
+          "title": "本源稳定 · 下肢力线建立与调整",
+          "level": 2,
+          "planUrl": null
+        },
+        {
           "band": "晚上",
           "category": "瑜伽",
           "coach": "Elaine",
@@ -371,6 +382,61 @@ window.ONE_MORE_DATA = {
           "end": "19:30",
           "title": "重启轻愈 · 全身深度拉伸",
           "level": 1,
+          "planUrl": null
+        },
+        {
+          "band": "晚上",
+          "category": "器械普拉提",
+          "coach": "张张",
+          "track": "y",
+          "start": "18:30",
+          "end": "19:30",
+          "title": "本源稳定 · 马甲线打造",
+          "level": 2,
+          "planUrl": null
+        },
+        {
+          "band": "晚上",
+          "category": "CrossFit",
+          "coach": "Esme",
+          "track": "t",
+          "start": "18:30",
+          "end": "19:30",
+          "title": "CrossFit 常规课",
+          "level": 0,
+          "planUrl": "plan-1229.html"
+        },
+        {
+          "band": "晚上",
+          "category": "DEKA",
+          "coach": "阿龙",
+          "track": "t",
+          "start": "18:30",
+          "end": "19:30",
+          "title": "DEKA · BURN 燃脂",
+          "level": 0,
+          "planUrl": null
+        },
+        {
+          "band": "晚上",
+          "category": "CrossFit",
+          "coach": "小倩",
+          "track": "t",
+          "start": "19:30",
+          "end": "20:30",
+          "title": "CrossFit 常规课",
+          "level": 0,
+          "planUrl": "plan-1229.html"
+        },
+        {
+          "band": "晚上",
+          "category": "HYROX",
+          "coach": "Esme",
+          "track": "t",
+          "start": "19:30",
+          "end": "20:30",
+          "title": "HYROX POWER",
+          "level": 0,
           "planUrl": null
         },
         {
@@ -389,76 +455,10 @@ window.ONE_MORE_DATA = {
           "category": "器械普拉提",
           "coach": "Elaine",
           "track": "y",
-          "start": "17:30",
-          "end": "18:30",
-          "title": "本源稳定 · 肩背之力",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "器械普拉提",
-          "coach": "张张",
-          "track": "y",
-          "start": "18:30",
-          "end": "19:30",
-          "title": "本源稳定 · 下肢力线建立与调整",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "器械普拉提",
-          "coach": "Elaine",
-          "track": "y",
           "start": "19:35",
           "end": "20:35",
           "title": "本源稳定 · 肩背之力",
           "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "CrossFit",
-          "coach": "Esme",
-          "track": "t",
-          "start": "18:30",
-          "end": "19:30",
-          "title": "CrossFit 常规课",
-          "level": 0,
-          "planUrl": "plan-1222.html"
-        },
-        {
-          "band": "晚上",
-          "category": "CrossFit",
-          "coach": "小倩",
-          "track": "t",
-          "start": "19:30",
-          "end": "20:30",
-          "title": "CrossFit 常规课",
-          "level": 0,
-          "planUrl": "plan-1222.html"
-        },
-        {
-          "band": "晚上",
-          "category": "CrossFit",
-          "coach": "小倩",
-          "track": "t",
-          "start": "20:30",
-          "end": "21:30",
-          "title": "CrossFit 常规课",
-          "level": 0,
-          "planUrl": "plan-1222.html"
-        },
-        {
-          "band": "晚上",
-          "category": "HYROX",
-          "coach": "Esme",
-          "track": "t",
-          "start": "19:30",
-          "end": "20:30",
-          "title": "HYROX POWER",
-          "level": 0,
           "planUrl": null
         },
         {
@@ -474,21 +474,21 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "晚上",
-          "category": "DEKA",
-          "coach": "阿龙",
+          "category": "CrossFit",
+          "coach": "小倩",
           "track": "t",
-          "start": "18:30",
-          "end": "19:30",
-          "title": "DEKA · BURN 燃脂",
+          "start": "20:30",
+          "end": "21:30",
+          "title": "CrossFit 常规课",
           "level": 0,
-          "planUrl": null
+          "planUrl": "plan-1229.html"
         }
       ]
     },
     {
       "id": "d2",
-      "date": "2026-12-23",
-      "day": 23,
+      "date": "2026-12-30",
+      "day": 30,
       "weekday": "周三",
       "en": "WED",
       "classes": [
@@ -505,6 +505,17 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "上午",
+          "category": "CrossFit",
+          "coach": "Esme",
+          "track": "t",
+          "start": "07:15",
+          "end": "08:15",
+          "title": "CrossFit 常规课",
+          "level": 0,
+          "planUrl": "plan-1230.html"
+        },
+        {
+          "band": "上午",
           "category": "器械普拉提",
           "coach": "Elaine",
           "track": "y",
@@ -513,6 +524,17 @@ window.ONE_MORE_DATA = {
           "title": "本源稳定 · 内外核心",
           "level": 2,
           "planUrl": null
+        },
+        {
+          "band": "上午",
+          "category": "CrossFit",
+          "coach": "Esme",
+          "track": "t",
+          "start": "08:30",
+          "end": "09:30",
+          "title": "CrossFit 常规课",
+          "level": 0,
+          "planUrl": "plan-1230.html"
         },
         {
           "band": "上午",
@@ -533,50 +555,6 @@ window.ONE_MORE_DATA = {
           "start": "11:30",
           "end": "12:30",
           "title": "本源稳定 · 马甲线打造",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "上午",
-          "category": "CrossFit",
-          "coach": "Esme",
-          "track": "t",
-          "start": "07:15",
-          "end": "08:15",
-          "title": "CrossFit 常规课",
-          "level": 0,
-          "planUrl": "plan-1223.html"
-        },
-        {
-          "band": "上午",
-          "category": "CrossFit",
-          "coach": "Esme",
-          "track": "t",
-          "start": "08:30",
-          "end": "09:30",
-          "title": "CrossFit 常规课",
-          "level": 0,
-          "planUrl": "plan-1223.html"
-        },
-        {
-          "band": "下午",
-          "category": "瑜伽",
-          "coach": "果果",
-          "track": "y",
-          "start": "12:35",
-          "end": "13:35",
-          "title": "重启轻愈 · 肩颈压力释放",
-          "level": 1,
-          "planUrl": null
-        },
-        {
-          "band": "下午",
-          "category": "器械普拉提",
-          "coach": "张张",
-          "track": "y",
-          "start": "12:35",
-          "end": "13:35",
-          "title": "本源稳定 · 下肢力线建立与调整",
           "level": 2,
           "planUrl": null
         },
@@ -600,7 +578,7 @@ window.ONE_MORE_DATA = {
           "end": "13:30",
           "title": "CrossFit 常规课",
           "level": 0,
-          "planUrl": "plan-1223.html"
+          "planUrl": "plan-1230.html"
         },
         {
           "band": "下午",
@@ -614,69 +592,36 @@ window.ONE_MORE_DATA = {
           "planUrl": null
         },
         {
-          "band": "晚上",
-          "category": "瑜伽",
-          "coach": "张坚生",
-          "track": "y",
-          "start": "19:00",
-          "end": "20:00",
-          "title": "重启轻愈 · 全身深度拉伸",
-          "level": 0,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "瑜伽",
-          "coach": "张坚生",
-          "track": "y",
-          "start": "20:05",
-          "end": "21:05",
-          "title": "正位之力 · 阿斯汤加",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
+          "band": "下午",
           "category": "器械普拉提",
-          "coach": "朴朴",
+          "coach": "张张",
           "track": "y",
-          "start": "17:30",
-          "end": "18:30",
-          "title": "本源稳定 · 马甲线打造",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "器械普拉提",
-          "coach": "朴朴",
-          "track": "y",
-          "start": "18:30",
-          "end": "19:30",
-          "title": "精准进阶 · 全身进阶",
-          "level": 3,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "器械普拉提",
-          "coach": "朴朴",
-          "track": "y",
-          "start": "19:35",
-          "end": "20:35",
-          "title": "本源稳定 · 马甲线打造",
+          "start": "12:35",
+          "end": "13:35",
+          "title": "本源稳定 · 下肢力线建立与调整",
           "level": 2,
           "planUrl": null
         },
         {
           "band": "晚上",
           "category": "企业课",
-          "coach": "张坚生",
+          "coach": "朴朴",
           "track": "y",
           "start": "17:45",
           "end": "18:45",
-          "title": "瑜伽",
+          "title": "普拉提大器械",
           "level": 0,
+          "planUrl": null
+        },
+        {
+          "band": "晚上",
+          "category": "瑜伽",
+          "coach": "张坚生",
+          "track": "y",
+          "start": "18:30",
+          "end": "19:30",
+          "title": "重启轻愈 · 全身深度拉伸",
+          "level": 1,
           "planUrl": null
         },
         {
@@ -688,7 +633,29 @@ window.ONE_MORE_DATA = {
           "end": "19:30",
           "title": "CrossFit 常规课",
           "level": 0,
-          "planUrl": "plan-1223.html"
+          "planUrl": "plan-1230.html"
+        },
+        {
+          "band": "晚上",
+          "category": "DEKA",
+          "coach": "阿龙",
+          "track": "t",
+          "start": "18:30",
+          "end": "19:30",
+          "title": "DEKA · FORGE 力量",
+          "level": 0,
+          "planUrl": null
+        },
+        {
+          "band": "晚上",
+          "category": "器械普拉提",
+          "coach": "朴朴",
+          "track": "y",
+          "start": "19:00",
+          "end": "20:00",
+          "title": "精准进阶 · 全身进阶",
+          "level": 3,
+          "planUrl": null
         },
         {
           "band": "晚上",
@@ -699,7 +666,7 @@ window.ONE_MORE_DATA = {
           "end": "20:30",
           "title": "CrossFit 常规课",
           "level": 0,
-          "planUrl": "plan-1223.html"
+          "planUrl": "plan-1230.html"
         },
         {
           "band": "晚上",
@@ -708,8 +675,19 @@ window.ONE_MORE_DATA = {
           "track": "t",
           "start": "19:30",
           "end": "20:30",
-          "title": "核心抗阻和旋转发力",
+          "title": "球类脚步敏捷训练",
           "level": 0,
+          "planUrl": null
+        },
+        {
+          "band": "晚上",
+          "category": "瑜伽",
+          "coach": "张坚生",
+          "track": "y",
+          "start": "19:35",
+          "end": "20:35",
+          "title": "正位之力 · 阿斯汤加",
+          "level": 2,
           "planUrl": null
         },
         {
@@ -725,24 +703,57 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "晚上",
-          "category": "DEKA",
-          "coach": "阿龙",
-          "track": "t",
-          "start": "18:30",
-          "end": "19:30",
-          "title": "DEKA · FORGE 力量",
-          "level": 0,
+          "category": "器械普拉提",
+          "coach": "朴朴",
+          "track": "y",
+          "start": "20:05",
+          "end": "21:05",
+          "title": "本源稳定 · 马甲线打造",
+          "level": 2,
           "planUrl": null
         }
       ]
     },
     {
       "id": "d3",
-      "date": "2026-12-24",
-      "day": 24,
+      "date": "2026-12-31",
+      "day": 31,
       "weekday": "周四",
       "en": "THU",
       "classes": [
+        {
+          "band": "上午",
+          "category": "CrossFit",
+          "coach": "小倩",
+          "track": "t",
+          "start": "07:15",
+          "end": "08:15",
+          "title": "CrossFit 常规课",
+          "level": 0,
+          "planUrl": "plan-1231.html"
+        },
+        {
+          "band": "上午",
+          "category": "CrossFit",
+          "coach": "小倩",
+          "track": "t",
+          "start": "08:30",
+          "end": "09:30",
+          "title": "CrossFit 常规课",
+          "level": 0,
+          "planUrl": "plan-1231.html"
+        },
+        {
+          "band": "上午",
+          "category": "运动表现",
+          "coach": "小林",
+          "track": "t",
+          "start": "08:30",
+          "end": "09:30",
+          "title": "核心抗阻和旋转发力",
+          "level": 0,
+          "planUrl": null
+        },
         {
           "band": "上午",
           "category": "瑜伽",
@@ -766,47 +777,36 @@ window.ONE_MORE_DATA = {
           "planUrl": null
         },
         {
-          "band": "上午",
+          "band": "下午",
           "category": "CrossFit",
           "coach": "小倩",
           "track": "t",
-          "start": "07:15",
-          "end": "08:15",
+          "start": "12:30",
+          "end": "13:30",
           "title": "CrossFit 常规课",
           "level": 0,
-          "planUrl": "plan-1224.html"
-        },
-        {
-          "band": "上午",
-          "category": "CrossFit",
-          "coach": "小倩",
-          "track": "t",
-          "start": "08:30",
-          "end": "09:30",
-          "title": "CrossFit 常规课",
-          "level": 0,
-          "planUrl": "plan-1224.html"
-        },
-        {
-          "band": "上午",
-          "category": "运动表现",
-          "coach": "小林",
-          "track": "t",
-          "start": "08:30",
-          "end": "09:30",
-          "title": "核心抗阻和旋转发力",
-          "level": 0,
-          "planUrl": null
+          "planUrl": "plan-1231.html"
         },
         {
           "band": "下午",
-          "category": "瑜伽",
-          "coach": "张坚生",
-          "track": "y",
-          "start": "15:15",
-          "end": "16:15",
-          "title": "心流之境 · 正念基础流",
-          "level": 1,
+          "category": "CrossFit",
+          "coach": "Beast",
+          "track": "t",
+          "start": "12:30",
+          "end": "13:30",
+          "title": "CrossFit 举重专项",
+          "level": 0,
+          "planUrl": "plan-oly2.html"
+        },
+        {
+          "band": "下午",
+          "category": "力量",
+          "coach": "阿龙",
+          "track": "t",
+          "start": "12:30",
+          "end": "13:30",
+          "title": "BARBELL POWER · 核心抗力",
+          "level": 0,
           "planUrl": null
         },
         {
@@ -822,35 +822,13 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "下午",
-          "category": "CrossFit",
-          "coach": "小倩",
-          "track": "t",
-          "start": "12:30",
-          "end": "13:30",
-          "title": "CrossFit 常规课",
-          "level": 0,
-          "planUrl": "plan-1224.html"
-        },
-        {
-          "band": "下午",
-          "category": "HYROX",
-          "coach": "Rick",
-          "track": "t",
-          "start": "13:30",
-          "end": "14:30",
-          "title": "HYROX POWER 抗阻",
-          "level": 0,
-          "planUrl": null
-        },
-        {
-          "band": "下午",
-          "category": "力量",
-          "coach": "阿龙",
-          "track": "t",
-          "start": "12:30",
-          "end": "13:30",
-          "title": "BARBELL POWER · 核心抗力",
-          "level": 0,
+          "category": "瑜伽",
+          "coach": "果果",
+          "track": "y",
+          "start": "12:35",
+          "end": "13:35",
+          "title": "重启轻愈 · 肩颈压力释放",
+          "level": 1,
           "planUrl": null
         },
         {
@@ -861,6 +839,61 @@ window.ONE_MORE_DATA = {
           "start": "14:00",
           "end": "15:00",
           "title": "硬式壶铃基础课 · 稳定和爆发",
+          "level": 0,
+          "planUrl": null
+        },
+        {
+          "band": "下午",
+          "category": "瑜伽",
+          "coach": "张坚生",
+          "track": "y",
+          "start": "15:15",
+          "end": "16:15",
+          "title": "心流之境 · 正念基础流",
+          "level": 1,
+          "planUrl": null
+        },
+        {
+          "band": "晚上",
+          "category": "器械普拉提",
+          "coach": "Elaine",
+          "track": "y",
+          "start": "17:30",
+          "end": "18:30",
+          "title": "本源稳定 · 内外核心",
+          "level": 2,
+          "planUrl": null
+        },
+        {
+          "band": "晚上",
+          "category": "器械普拉提",
+          "coach": "Elaine",
+          "track": "y",
+          "start": "18:30",
+          "end": "19:30",
+          "title": "精准进阶 · 全身进阶",
+          "level": 3,
+          "planUrl": null
+        },
+        {
+          "band": "晚上",
+          "category": "CrossFit",
+          "coach": "Esme",
+          "track": "t",
+          "start": "18:30",
+          "end": "19:30",
+          "title": "CrossFit 常规课",
+          "level": 0,
+          "planUrl": "plan-1231.html"
+        },
+        {
+          "band": "晚上",
+          "category": "DEKA",
+          "coach": "阿龙",
+          "track": "t",
+          "start": "18:30",
+          "end": "19:30",
+          "title": "DEKA · BURN 燃脂",
           "level": 0,
           "planUrl": null
         },
@@ -877,35 +910,24 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "晚上",
-          "category": "瑜伽",
-          "coach": "果果",
-          "track": "y",
-          "start": "19:50",
-          "end": "20:50",
-          "title": "正位之力 · 静瑜伽",
-          "level": 2,
-          "planUrl": null
+          "category": "CrossFit",
+          "coach": "Beast",
+          "track": "t",
+          "start": "19:30",
+          "end": "20:30",
+          "title": "CrossFit 举重专项",
+          "level": 0,
+          "planUrl": "plan-oly2.html"
         },
         {
           "band": "晚上",
-          "category": "器械普拉提",
-          "coach": "Elaine",
-          "track": "y",
-          "start": "17:30",
-          "end": "18:30",
-          "title": "本源稳定 · 内外核心",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "器械普拉提",
-          "coach": "Elaine",
-          "track": "y",
-          "start": "18:30",
-          "end": "19:30",
-          "title": "本源稳定 · 下肢力线建立与调整",
-          "level": 2,
+          "category": "HYROX",
+          "coach": "Esme",
+          "track": "t",
+          "start": "19:30",
+          "end": "20:30",
+          "title": "HYROX COMPLETE 60min",
+          "level": 0,
           "planUrl": null
         },
         {
@@ -915,30 +937,8 @@ window.ONE_MORE_DATA = {
           "track": "y",
           "start": "19:35",
           "end": "20:35",
-          "title": "精准进阶 · 全身进阶",
-          "level": 3,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "CrossFit",
-          "coach": "XiuXiu",
-          "track": "t",
-          "start": "18:30",
-          "end": "19:30",
-          "title": "CrossFit 举重专项",
-          "level": 0,
-          "planUrl": "plan-oly2.html"
-        },
-        {
-          "band": "晚上",
-          "category": "HYROX",
-          "coach": "小林",
-          "track": "t",
-          "start": "19:30",
-          "end": "20:30",
-          "title": "HYROX COMPLETE 60min",
-          "level": 0,
+          "title": "本源稳定 · 下肢力线建立与调整",
+          "level": 2,
           "planUrl": null
         },
         {
@@ -954,272 +954,43 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "晚上",
-          "category": "DEKA",
-          "coach": "阿龙",
-          "track": "t",
-          "start": "18:30",
-          "end": "19:30",
-          "title": "DEKA · BURN 燃脂",
-          "level": 0,
+          "category": "瑜伽",
+          "coach": "果果",
+          "track": "y",
+          "start": "19:50",
+          "end": "20:50",
+          "title": "重启轻愈 · 全身深度拉伸",
+          "level": 1,
           "planUrl": null
         }
       ]
     },
     {
       "id": "d4",
-      "date": "2026-12-25",
-      "day": 25,
+      "date": "2027-01-01",
+      "day": 1,
       "weekday": "周五",
       "en": "FRI",
       "classes": [
         {
           "band": "上午",
-          "category": "器械普拉提",
-          "coach": "Elaine",
+          "category": "瑜伽",
+          "coach": "果果",
           "track": "y",
-          "start": "07:00",
-          "end": "08:00",
-          "title": "本源稳定 · 下肢力线建立与调整",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "上午",
-          "category": "器械普拉提",
-          "coach": "Elaine",
-          "track": "y",
-          "start": "08:00",
-          "end": "09:00",
-          "title": "本源稳定 · 肩背之力",
-          "level": 2,
+          "start": "09:30",
+          "end": "11:30",
+          "title": "正位之力 · 流瑜伽 120min",
+          "level": 3,
           "planUrl": null
         },
         {
           "band": "上午",
           "category": "器械普拉提",
           "coach": "Elaine",
-          "track": "y",
-          "start": "09:05",
-          "end": "10:05",
-          "title": "本源稳定 · 下肢力线建立与调整",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "上午",
-          "category": "器械普拉提",
-          "coach": "张张",
-          "track": "y",
-          "start": "11:30",
-          "end": "12:30",
-          "title": "本源稳定 · 肩背之力",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "上午",
-          "category": "垫上普拉提",
-          "coach": "阿泽",
-          "track": "y",
-          "start": "11:30",
-          "end": "12:30",
-          "title": "腰背重塑",
-          "level": 0,
-          "planUrl": null
-        },
-        {
-          "band": "上午",
-          "category": "CrossFit",
-          "coach": "XiuXiu",
-          "track": "t",
-          "start": "07:15",
-          "end": "08:15",
-          "title": "CrossFit 常规课",
-          "level": 0,
-          "planUrl": "plan-1225.html"
-        },
-        {
-          "band": "上午",
-          "category": "CrossFit",
-          "coach": "XiuXiu",
-          "track": "t",
-          "start": "08:30",
-          "end": "09:30",
-          "title": "CrossFit 常规课",
-          "level": 0,
-          "planUrl": "plan-1225.html"
-        },
-        {
-          "band": "下午",
-          "category": "瑜伽",
-          "coach": "果果",
-          "track": "y",
-          "start": "12:35",
-          "end": "13:35",
-          "title": "心流之境 · 正念基础流",
-          "level": 1,
-          "planUrl": null
-        },
-        {
-          "band": "下午",
-          "category": "器械普拉提",
-          "coach": "张张",
-          "track": "y",
-          "start": "12:35",
-          "end": "13:35",
-          "title": "本源稳定 · 内外核心",
-          "level": 0,
-          "planUrl": null
-        },
-        {
-          "band": "下午",
-          "category": "CrossFit",
-          "coach": "XiuXiu",
-          "track": "t",
-          "start": "12:30",
-          "end": "13:30",
-          "title": "CrossFit 常规课",
-          "level": 0,
-          "planUrl": "plan-1225.html"
-        },
-        {
-          "band": "下午",
-          "category": "运动表现",
-          "coach": "小林",
-          "track": "t",
-          "start": "12:30",
-          "end": "13:30",
-          "title": "球类脚步敏捷训练",
-          "level": 0,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "瑜伽",
-          "coach": "果果",
-          "track": "y",
-          "start": "17:45",
-          "end": "18:45",
-          "title": "正位之力 · 流瑜伽",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "瑜伽",
-          "coach": "果果",
-          "track": "y",
-          "start": "19:00",
-          "end": "20:00",
-          "title": "重启轻愈 · 全身深度拉伸",
-          "level": 1,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "瑜伽",
-          "coach": "果果",
-          "track": "y",
-          "start": "20:05",
-          "end": "21:05",
-          "title": "正位之力 · 流瑜伽",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "器械普拉提",
-          "coach": "朴朴",
-          "track": "y",
-          "start": "19:00",
-          "end": "20:00",
-          "title": "本源稳定 · 马甲线打造",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "器械普拉提",
-          "coach": "朴朴",
-          "track": "y",
-          "start": "20:05",
-          "end": "21:05",
-          "title": "本源稳定 · 下肢力线建立与调整",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "企业课",
-          "coach": "张张",
-          "track": "y",
-          "start": "17:45",
-          "end": "18:45",
-          "title": "普拉提大器械",
-          "level": 0,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "CrossFit",
-          "coach": "Oliver",
-          "track": "t",
-          "start": "19:30",
-          "end": "20:30",
-          "title": "CrossFit 常规课",
-          "level": 0,
-          "planUrl": "plan-1225.html"
-        },
-        {
-          "band": "晚上",
-          "category": "力量",
-          "coach": "阿龙",
-          "track": "t",
-          "start": "18:00",
-          "end": "19:00",
-          "title": "BARBELL POWER · 核心抗力",
-          "level": 0,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "力量",
-          "coach": "阿龙",
-          "track": "t",
-          "start": "19:30",
-          "end": "20:30",
-          "title": "BARBELL POWER · 硬拉",
-          "level": 0,
-          "planUrl": null
-        }
-      ]
-    },
-    {
-      "id": "d5",
-      "date": "2026-12-26",
-      "day": 26,
-      "weekday": "周六",
-      "en": "SAT",
-      "classes": [
-        {
-          "band": "上午",
-          "category": "器械普拉提",
-          "coach": "张张",
           "track": "y",
           "start": "10:30",
           "end": "11:30",
-          "title": "本源稳定 · 下肢力线建立与调整",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "上午",
-          "category": "器械普拉提",
-          "coach": "张张",
-          "track": "y",
-          "start": "11:30",
-          "end": "12:30",
-          "title": "本源稳定 · 内外核心",
+          "title": "本源稳定 · 肩背之力",
           "level": 2,
           "planUrl": null
         },
@@ -1232,7 +1003,7 @@ window.ONE_MORE_DATA = {
           "end": "11:30",
           "title": "CrossFit 常规课",
           "level": 0,
-          "planUrl": "plan-1226.html"
+          "planUrl": "plan-0101.html"
         },
         {
           "band": "上午",
@@ -1240,32 +1011,43 @@ window.ONE_MORE_DATA = {
           "coach": "小林",
           "track": "t",
           "start": "11:00",
-          "end": "12:00",
-          "title": "爆发力训练",
+          "end": "12:30",
+          "title": "球类脚步敏捷训练",
           "level": 0,
           "planUrl": null
         },
         {
-          "band": "下午",
-          "category": "瑜伽",
-          "coach": "张坚生",
+          "band": "上午",
+          "category": "器械普拉提",
+          "coach": "Elaine",
           "track": "y",
-          "start": "14:30",
-          "end": "16:30",
-          "title": "正位之力 · 流瑜伽串联提升 120min",
-          "level": 3,
+          "start": "11:30",
+          "end": "12:20",
+          "title": "本源稳定 · 下肢力线建立与调整",
+          "level": 2,
+          "planUrl": null
+        },
+        {
+          "band": "上午",
+          "category": "瑜伽",
+          "coach": "果果",
+          "track": "y",
+          "start": "11:35",
+          "end": "12:35",
+          "title": "重启轻愈 · 肩颈压力释放",
+          "level": 1,
           "planUrl": null
         },
         {
           "band": "下午",
-          "category": "瑜伽",
-          "coach": "张坚生",
-          "track": "y",
-          "start": "16:30",
-          "end": "17:30",
-          "title": "重启轻愈 · 全身深度拉伸",
+          "category": "CrossFit",
+          "coach": "Beast",
+          "track": "t",
+          "start": "14:00",
+          "end": "15:00",
+          "title": "CrossFit 常规课",
           "level": 0,
-          "planUrl": null
+          "planUrl": "plan-0101.html"
         },
         {
           "band": "下午",
@@ -1280,12 +1062,143 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "下午",
+          "category": "瑜伽",
+          "coach": "张坚生",
+          "track": "y",
+          "start": "14:30",
+          "end": "15:30",
+          "title": "心流之境 · 正念基础流",
+          "level": 1,
+          "planUrl": null
+        },
+        {
+          "band": "下午",
+          "category": "力量",
+          "coach": "阿龙",
+          "track": "t",
+          "start": "14:30",
+          "end": "15:30",
+          "title": "BARBELL POWER · 核心抗力",
+          "level": 0,
+          "planUrl": null
+        },
+        {
+          "band": "下午",
+          "category": "HYROX",
+          "coach": "Esme",
+          "track": "t",
+          "start": "15:00",
+          "end": "16:00",
+          "title": "HYROX FOUNDATION",
+          "level": 0,
+          "planUrl": null
+        },
+        {
+          "band": "下午",
           "category": "器械普拉提",
           "coach": "朴朴",
           "track": "y",
           "start": "16:00",
           "end": "17:00",
-          "title": "本源稳定 · 肩背之力",
+          "title": "本源稳定 · 下肢力线建立与调整",
+          "level": 2,
+          "planUrl": null
+        },
+        {
+          "band": "下午",
+          "category": "瑜伽",
+          "coach": "张坚生",
+          "track": "y",
+          "start": "16:00",
+          "end": "17:00",
+          "title": "重启轻愈 · 全身深度拉伸",
+          "level": 1,
+          "planUrl": null
+        },
+        {
+          "band": "下午",
+          "category": "CrossFit",
+          "coach": "Beast",
+          "track": "t",
+          "start": "16:00",
+          "end": "17:00",
+          "title": "CrossFit 体操专项",
+          "level": 0,
+          "planUrl": "plan-gym2.html"
+        },
+        {
+          "band": "下午",
+          "category": "力量",
+          "coach": "阿龙",
+          "track": "t",
+          "start": "16:00",
+          "end": "17:00",
+          "title": "BARBELL POWER · 硬拉",
+          "level": 0,
+          "planUrl": null
+        },
+        {
+          "band": "下午",
+          "category": "运动表现",
+          "coach": "小林",
+          "track": "t",
+          "start": "16:15",
+          "end": "17:15",
+          "title": "中长跑功能矫正训练",
+          "level": 0,
+          "planUrl": null
+        }
+      ],
+      "close": "17:30"
+    },
+    {
+      "id": "d5",
+      "date": "2027-01-02",
+      "day": 2,
+      "weekday": "周六",
+      "en": "SAT",
+      "classes": [
+        {
+          "band": "上午",
+          "category": "器械普拉提",
+          "coach": "Elaine",
+          "track": "y",
+          "start": "10:30",
+          "end": "11:30",
+          "title": "本源稳定 · 内外核心",
+          "level": 2,
+          "planUrl": null
+        },
+        {
+          "band": "上午",
+          "category": "CrossFit",
+          "coach": "XiuXiu",
+          "track": "t",
+          "start": "10:30",
+          "end": "11:30",
+          "title": "CrossFit 常规课",
+          "level": 0,
+          "planUrl": "plan-0102.html"
+        },
+        {
+          "band": "上午",
+          "category": "运动表现",
+          "coach": "小林",
+          "track": "t",
+          "start": "11:00",
+          "end": "12:00",
+          "title": "爆发力训练",
+          "level": 0,
+          "planUrl": null
+        },
+        {
+          "band": "上午",
+          "category": "器械普拉提",
+          "coach": "Elaine",
+          "track": "y",
+          "start": "11:30",
+          "end": "12:30",
+          "title": "本源稳定 · 下肢力线建立与调整",
           "level": 2,
           "planUrl": null
         },
@@ -1302,24 +1215,24 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "下午",
-          "category": "HYROX",
-          "coach": "Esme",
-          "track": "t",
-          "start": "15:00",
+          "category": "瑜伽",
+          "coach": "张坚生",
+          "track": "y",
+          "start": "14:30",
           "end": "16:30",
-          "title": "HYROX COMPLETE 90min",
-          "level": 0,
+          "title": "正位之力 · 流瑜伽串联提升 120min",
+          "level": 3,
           "planUrl": null
         },
         {
           "band": "下午",
-          "category": "运动表现",
-          "coach": "小林",
-          "track": "t",
-          "start": "15:00",
-          "end": "16:00",
-          "title": "中长跑功能矫正训练",
-          "level": 0,
+          "category": "器械普拉提",
+          "coach": "Elaine",
+          "track": "y",
+          "start": "14:30",
+          "end": "15:30",
+          "title": "本源稳定 · 肩背之力",
+          "level": 2,
           "planUrl": null
         },
         {
@@ -1335,24 +1248,46 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "下午",
-          "category": "力量",
-          "coach": "阿龙",
+          "category": "运动表现",
+          "coach": "小林",
           "track": "t",
-          "start": "16:00",
-          "end": "17:00",
-          "title": "BARBELL POWER · GPP 综合素质（下肢）",
+          "start": "15:00",
+          "end": "16:00",
+          "title": "乐道×顽魔 · 运动表现提升",
           "level": 0,
           "planUrl": null
         },
         {
           "band": "下午",
+          "category": "器械普拉提",
+          "coach": "Elaine",
+          "track": "y",
+          "start": "16:00",
+          "end": "17:00",
+          "title": "本源稳定 · 内外核心",
+          "level": 2,
+          "planUrl": null
+        },
+        {
+          "band": "下午",
           "category": "力量",
-          "coach": "Rick",
+          "coach": "阿龙",
           "track": "t",
           "start": "16:00",
           "end": "17:00",
-          "title": "硬式壶铃基础课 · 稳定和爆发",
+          "title": "BARBELL POWER · GPP 综合素质（上肢）",
           "level": 0,
+          "planUrl": null
+        },
+        {
+          "band": "下午",
+          "category": "瑜伽",
+          "coach": "张坚生",
+          "track": "y",
+          "start": "16:30",
+          "end": "17:30",
+          "title": "重启轻愈 · 全身深度拉伸",
+          "level": 1,
           "planUrl": null
         },
         {
@@ -1362,41 +1297,8 @@ window.ONE_MORE_DATA = {
           "track": "t",
           "start": "17:15",
           "end": "18:15",
-          "title": "BARBELL POWER · 卧推",
+          "title": "BARBELL POWER · 深蹲",
           "level": 0,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "器械普拉提",
-          "coach": "朴朴",
-          "track": "y",
-          "start": "17:05",
-          "end": "18:05",
-          "title": "本源稳定 · 下肢力线建立与调整",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "器械普拉提",
-          "coach": "朴朴",
-          "track": "y",
-          "start": "18:00",
-          "end": "19:00",
-          "title": "本源稳定 · 肩背之力",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "晚上",
-          "category": "器械普拉提",
-          "coach": "朴朴",
-          "track": "y",
-          "start": "18:10",
-          "end": "19:10",
-          "title": "本源稳定 · 内外核心",
-          "level": 2,
           "planUrl": null
         },
         {
@@ -1408,14 +1310,15 @@ window.ONE_MORE_DATA = {
           "end": "19:30",
           "title": "CrossFit 常规课",
           "level": 0,
-          "planUrl": "plan-1226.html"
+          "planUrl": "plan-0102.html"
         }
-      ]
+      ],
+      "close": "22:00"
     },
     {
       "id": "d6",
-      "date": "2026-12-27",
-      "day": 27,
+      "date": "2027-01-03",
+      "day": 3,
       "weekday": "周日",
       "en": "SUN",
       "classes": [
@@ -1427,40 +1330,7 @@ window.ONE_MORE_DATA = {
           "start": "09:30",
           "end": "11:30",
           "title": "正位之力 · 流瑜伽 120min",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "上午",
-          "category": "瑜伽",
-          "coach": "果果",
-          "track": "y",
-          "start": "11:35",
-          "end": "12:35",
-          "title": "重启轻愈 · 全身深度拉伸",
-          "level": 1,
-          "planUrl": null
-        },
-        {
-          "band": "上午",
-          "category": "器械普拉提",
-          "coach": "张张",
-          "track": "y",
-          "start": "10:30",
-          "end": "11:30",
-          "title": "本源稳定 · 肩背之力",
-          "level": 2,
-          "planUrl": null
-        },
-        {
-          "band": "上午",
-          "category": "CrossFit",
-          "coach": "Beast",
-          "track": "t",
-          "start": "11:30",
-          "end": "12:30",
-          "title": "CrossFit 体操专项",
-          "level": 0,
+          "level": 3,
           "planUrl": null
         },
         {
@@ -1475,6 +1345,39 @@ window.ONE_MORE_DATA = {
           "planUrl": null
         },
         {
+          "band": "上午",
+          "category": "CrossFit",
+          "coach": "Beast",
+          "track": "t",
+          "start": "11:30",
+          "end": "12:30",
+          "title": "CrossFit 体操专项",
+          "level": 0,
+          "planUrl": "plan-gym3.html"
+        },
+        {
+          "band": "上午",
+          "category": "瑜伽",
+          "coach": "果果",
+          "track": "y",
+          "start": "11:35",
+          "end": "12:35",
+          "title": "重启轻愈 · 全身深度拉伸",
+          "level": 1,
+          "planUrl": null
+        },
+        {
+          "band": "下午",
+          "category": "CrossFit",
+          "coach": "Esme",
+          "track": "t",
+          "start": "14:00",
+          "end": "15:00",
+          "title": "CrossFit 常规课",
+          "level": 0,
+          "planUrl": "plan-0103.html"
+        },
+        {
           "band": "下午",
           "category": "器械普拉提",
           "coach": "Elaine",
@@ -1487,14 +1390,25 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "下午",
-          "category": "CrossFit",
+          "category": "HYROX",
           "coach": "Esme",
           "track": "t",
-          "start": "14:00",
-          "end": "15:00",
-          "title": "CrossFit 常规课",
+          "start": "15:00",
+          "end": "16:30",
+          "title": "HYROX COMPLETE 90min",
           "level": 0,
-          "planUrl": "plan-1227.html"
+          "planUrl": null
+        },
+        {
+          "band": "下午",
+          "category": "器械普拉提",
+          "coach": "Elaine",
+          "track": "y",
+          "start": "16:00",
+          "end": "17:00",
+          "title": "精准进阶 · 全身进阶",
+          "level": 3,
+          "planUrl": null
         },
         {
           "band": "下午",
@@ -1505,18 +1419,7 @@ window.ONE_MORE_DATA = {
           "end": "17:30",
           "title": "CrossFit 体操专项",
           "level": 0,
-          "planUrl": null
-        },
-        {
-          "band": "下午",
-          "category": "HYROX",
-          "coach": "Esme",
-          "track": "t",
-          "start": "15:00",
-          "end": "16:30",
-          "title": "HYROX COMPLETE 90min",
-          "level": 0,
-          "planUrl": null
+          "planUrl": "plan-gym3.html"
         },
         {
           "band": "晚上",
@@ -1538,7 +1441,7 @@ window.ONE_MORE_DATA = {
           "end": "19:30",
           "title": "CrossFit 常规课",
           "level": 0,
-          "planUrl": "plan-1227.html"
+          "planUrl": "plan-0103.html"
         }
       ]
     }

@@ -22,7 +22,7 @@
   const COACHES = [...new Set(ALL_CLASSES.map(course => course.coach))];
   const CATEGORIES = [...new Set(ALL_CLASSES.map(course => course.category))];
   const BANDS = ['上午', '下午', '晚上'];
-  const BAND_RANGES = { '上午': '07:00–12:00', '下午': '12:00–18:00', '晚上': '18:00–22:00' };
+  const BAND_RANGES = { '上午': '07:00–12:00', '下午': '12:00–17:30', '晚上': '17:30–22:00' };
   const STORAGE_KEY = 'one-more-timetable-state-v1';
 
   const state = {
@@ -129,7 +129,7 @@
       const active = day.id === state.selectedDay;
       return `
         <a class="day-item${active ? ' active' : ''}${count === 0 ? ' empty' : ''}" href="#${day.id}" data-day="${day.id}" aria-current="${active ? 'date' : 'false'}">
-          <span class="day-number">${day.day}</span>
+          <span class="day-number">${day.date.slice(-2)}</span>
           <span class="day-copy"><strong>${day.weekday}</strong><small>${day.en}</small></span>
           <span class="day-count">${count}<em>节</em></span>
         </a>`;
@@ -140,9 +140,9 @@
     const day = selectedDay();
     const shown = filteredDayCourses(day).length;
     const total = day.classes.length;
-    els.selectedDayNumber.textContent = day.day;
+    els.selectedDayNumber.textContent = day.date.slice(-2);
     els.selectedWeekday.textContent = day.weekday;
-    els.selectedEn.textContent = `${day.en} · ${day.date.replaceAll('-', '.')}`;
+    els.selectedEn.textContent = `${day.en} · ${day.date.replaceAll('-', '.')}${day.close ? ' · ' + day.close + ' 闭店' : ''}`;
     els.resultSummary.textContent = shown === total ? `${total} 节课程` : `${shown} / ${total} 节`;
   }
 
@@ -237,7 +237,7 @@
         <article class="training-card">
           <div class="training-meta"><span>PLAN ${String(index + 1).padStart(2, '0')}</span><span>${escapeHtml(course.category)}</span></div>
           <h3>${escapeHtml(plan ? plan.title : course.title)}</h3>
-          <p>${escapeHtml(course.coach)} · ${escapeHtml(course.category)}${plan ? ` · ${escapeHtml(plan.en)}` : ''}</p>
+          <p>${escapeHtml([...new Set(planCourses.map(c => c.coach))].join(' / '))} · ${escapeHtml(course.category)}${plan ? ` · ${escapeHtml(plan.en)}` : ''}</p>
           <button type="button" class="training-link" data-plan-id="${escapeHtml(planUrl)}">
             查看训练计划 <span aria-hidden="true">↗</span>
           </button>
