@@ -165,7 +165,8 @@
   }
 
   function renderCourse(course) {
-    const info = course.category === '器械普拉提' && window.ONE_MORE_PILATES;
+    const yoga = course.category === '瑜伽';
+    const info = yoga ? window.ONE_MORE_YOGA : course.category === '器械普拉提' && window.ONE_MORE_PILATES;
     const row = `<span class="course-time"><strong>${course.start}</strong><small>${course.end}</small></span>
         <span class="course-main">
           <span class="course-title">${escapeHtml(course.title)} ${levelDots(course.level)}</span>
@@ -173,7 +174,8 @@
         </span>`;
     if (info) {
       const theme = course.title.split('·').pop().trim();
-      const topic = info.topics[theme];
+      const key = theme.replace(/\s*\d+\s*(?:min|分钟)$/i, '').trim();
+      const topic = info.topics[info.aliases?.[key] || key];
       return `<details class="pilates-course">
         <summary class="course-row ${course.track}">
           ${row}
@@ -181,7 +183,7 @@
         </summary>
         <div class="pilates-copy">
           ${topic ? `<h4>本节主题 · ${escapeHtml(theme)}</h4><p>${escapeHtml(topic)}</p>` : ''}
-          <h4>顽魔普拉提 · 课程介绍</h4><p>${escapeHtml(info.overview)}</p>
+          <h4>${yoga ? '顽魔瑜伽' : '顽魔普拉提'} · 课程介绍</h4><p>${escapeHtml(info.overview)}</p>
         </div>
       </details>`;
     }
