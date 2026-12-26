@@ -175,10 +175,17 @@
   }
 
   function renderCourse(course) {
-    const yoga = course.category === '瑜伽';
-    const info = yoga ? window.ONE_MORE_YOGA : course.category === '器械普拉提' && window.ONE_MORE_PILATES;
+    const info = {
+      '瑜伽': window.ONE_MORE_YOGA,
+      '器械普拉提': window.ONE_MORE_PILATES,
+      HYROX: window.ONE_MORE_HYROX
+    }[course.category];
     const theme = course.title.split('·').pop().trim();
-    const key = theme.replace(/\s*\d+\s*(?:min|分钟)$/i, '').trim();
+    let key = theme.replace(/\s*\d+\s*(?:min|分钟)$/i, '').trim();
+    if (course.category === 'HYROX' && info) {
+      const name = course.title.toUpperCase().replace(/^HYROX\s*/, '').replace(/[·｜-]/g, ' ').replace(/\s+/g, ' ').trim();
+      key = Object.keys(info.topics).find(module => name === module || name.startsWith(module + ' '));
+    }
     const topic = info && info.topics[info.aliases?.[key] || key];
     const hasIntro = Boolean(topic);
     const row = `<span class="course-time"><strong>${course.start}</strong><small>${course.end}</small></span>
