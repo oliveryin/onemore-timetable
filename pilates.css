@@ -1,0 +1,11 @@
+.pilates-course > summary { list-style: none; }
+.pilates-course > summary::-webkit-details-marker { display:none; }
+.pilates-course > summary:focus-visible { outline: 2px solid var(--clay); outline-offset: -2px; }
+.pilates-course .course-arrow { color: var(--clay); }
+.pilates-course[open] > summary { background:var(--clay-wash); border-bottom-color:transparent; }
+.pilates-course[open] .course-arrow { transform:rotate(180deg); }
+.pilates-copy { background:var(--clay-wash); padding:6px 18px 18px 124px; border-bottom:1px solid var(--line); font-size:14px; line-height:1.8; color:var(--ink); }
+.pilates-copy h4 { color:var(--clay); font-size:13px; margin:0 0 4px; }
+.pilates-copy p { margin:0; max-width:42em; }
+.pilates-copy p + h4 { margin-top:14px; padding-top:12px; border-top:1px solid var(--line); }
+@media(max-width:760px){.pilates-copy { padding:10px 14px 18px; }}

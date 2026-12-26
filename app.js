@@ -165,13 +165,29 @@
   }
 
   function renderCourse(course) {
-    return `
-      <button class="course-row ${course.track}" type="button" data-course-id="${course.id}" aria-label="查看 ${escapeHtml(course.title)}，${course.start} 至 ${course.end}，${escapeHtml(course.coach)}">
-        <span class="course-time"><strong>${course.start}</strong><small>${course.end}</small></span>
+    const info = course.category === '器械普拉提' && window.ONE_MORE_PILATES;
+    const row = `<span class="course-time"><strong>${course.start}</strong><small>${course.end}</small></span>
         <span class="course-main">
           <span class="course-title">${escapeHtml(course.title)} ${levelDots(course.level)}</span>
-          <span class="course-meta"><span>${escapeHtml(course.category)}</span><span>${escapeHtml(course.coach)}</span>${course.planUrl ? '<span class="plan-label">含训练计划</span>' : ''}</span>
-        </span>
+          <span class="course-meta"><span>${escapeHtml(course.category)}</span><span>${escapeHtml(course.coach)}</span>${info ? '<span class="plan-label">课程介绍</span>' : course.planUrl ? '<span class="plan-label">含训练计划</span>' : ''}</span>
+        </span>`;
+    if (info) {
+      const theme = course.title.split('·').pop().trim();
+      const topic = info.topics[theme];
+      return `<details class="pilates-course">
+        <summary class="course-row ${course.track}">
+          ${row}
+          <span class="course-end"><span class="course-arrow" aria-hidden="true">↓</span></span>
+        </summary>
+        <div class="pilates-copy">
+          ${topic ? `<h4>本节主题 · ${escapeHtml(theme)}</h4><p>${escapeHtml(topic)}</p>` : ''}
+          <h4>顽魔普拉提 · 课程介绍</h4><p>${escapeHtml(info.overview)}</p>
+        </div>
+      </details>`;
+    }
+    return `
+      <button class="course-row ${course.track}" type="button" data-course-id="${course.id}" aria-label="查看 ${escapeHtml(course.title)}，${course.start} 至 ${course.end}，${escapeHtml(course.coach)}">
+        ${row}
         <span class="course-end"><span class="course-arrow" aria-hidden="true">→</span></span>
       </button>`;
   }
