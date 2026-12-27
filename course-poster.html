@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#141b1a">
+<meta name="description" content="顽魔互动课程海报，了解训练主题、课程价值，找到适合自己的课程。">
+<title>互动课程海报 · 1-MORESPACE 顽魔</title>
+<style>
+:root{color-scheme:light;--paper:#f4f2ed;--ink:#161b19;--muted:#626964;--line:#d8d8d0;--red:#bd292e;--dark:#151d1c;--max:1320px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;font-size:16px;line-height:1.6}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}button,a{touch-action:manipulation}button:focus-visible,a:focus-visible{outline:3px solid #e5524e;outline-offset:4px}button{border-radius:0}h1,h2,h3,p{margin:0}img{max-width:100%;display:block}.wrap{width:min(var(--max),calc(100% - 64px));margin-inline:auto}
+.top{background:var(--paper);border-top:5px solid var(--red);border-bottom:1px solid var(--line)}.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:18px;flex-wrap:wrap}.brand{font-size:clamp(21px,2.2vw,29px);font-weight:900;color:var(--red);letter-spacing:-.04em;white-space:nowrap}.nav{display:flex;align-items:center;gap:clamp(14px,3vw,32px);font-weight:650;font-size:14px}.nav a:hover{color:var(--red)}.nav a[aria-current]{color:var(--red);text-decoration:underline;text-underline-offset:6px}
+.hero{background:var(--dark);color:#fdfbf6;overflow:hidden}.hero .wrap{position:relative;padding-block:clamp(42px,8vw,92px);display:grid;grid-template-columns:1.45fr .55fr;align-items:end;gap:32px}.hero-en{font-family:"Arial Narrow","Avenir Next Condensed","Impact",sans-serif;font-size:clamp(58px,9vw,132px);font-weight:950;line-height:.91;letter-spacing:-.055em;color:#e5ecdf;max-width:850px}.hero-en span{color:#df4e49}.hero h1{font-size:clamp(28px,4.4vw,55px);line-height:1.18;font-weight:850;margin-top:22px;letter-spacing:-.04em}.hero p{max-width:34em;color:#c5cfca;font-size:clamp(15px,1.6vw,19px);margin-top:12px}.hero-side{border-top:1px solid #71807b;padding-top:18px;display:grid;gap:10px}.hero-side a{display:flex;align-items:center;justify-content:space-between;padding:12px 15px;font-weight:750;font-size:15px;border:1px solid #82908a}.hero-side a:hover{background:#e5ecdf;color:var(--ink)}.hero-side a:first-child{background:#d54842;border-color:#d54842;color:white}.hero-side a:first-child:hover{background:#bd292e}
+.quick{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}.quick .wrap{display:flex;align-items:center;overflow-x:auto;gap:8px;padding-block:10px;scrollbar-width:thin}.quick a{flex:none;padding:7px 14px;border:1px solid #cecec6;font-size:13px;font-weight:680;white-space:nowrap}.quick a:hover{background:var(--dark);color:white;border-color:var(--dark)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;padding:36px 0 20px}.section-head h2{font-size:clamp(27px,4vw,44px);letter-spacing:-.05em;line-height:1.2}.section-head p{font-size:14px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.card{min-width:0;position:relative;overflow:hidden;display:flex;flex-direction:column;background:#fbfaf6;border:1px solid #d6d6cd;scroll-margin-top:74px;transition:transform .22s ease,box-shadow .22s ease}.card:hover{transform:translateY(-3px);box-shadow:0 8px 20px #121c1917}.card-main{display:flex;flex-direction:column;flex:1;width:100%;text-align:left;border:0;padding:0;background:transparent}.card-head{background:var(--pale);border-top:5px solid var(--accent);padding:20px 18px 18px;min-height:158px;display:flex;flex-direction:column;justify-content:flex-end}.course-en{color:var(--accent);font-family:"Avenir Next Condensed","Arial Narrow",Impact,sans-serif;font-weight:900;font-size:clamp(32px,3.5vw,59px);line-height:.98;letter-spacing:-.035em;overflow-wrap:anywhere}.course-en.long{font-size:clamp(25px,2.65vw,42px)}.course-cn{font-size:15px;font-weight:700;margin:7px 0 3px}.course-headline{font-size:clamp(19px,2vw,25px);line-height:1.28;font-weight:850;letter-spacing:-.035em}
+.photo{position:relative;background:var(--deep);aspect-ratio:1.42;overflow:hidden;display:grid;place-items:center;color:var(--bright);border-bottom:4px solid var(--accent)}.photo img{height:100%;width:100%;object-fit:cover}.photo-placeholder{width:100%;height:100%;display:grid;place-content:center;text-align:center;padding:25px}.photo-placeholder strong{font-size:14px;font-weight:700;letter-spacing:.12em}.photo-placeholder span{font-size:11px;opacity:.9;margin-top:4px}.photo-placeholder:before,.photo-placeholder:after{content:"";position:absolute;inset:12px;pointer-events:none;background:linear-gradient(currentColor,currentColor) 0 0/23px 1px no-repeat,linear-gradient(currentColor,currentColor) 0 0/1px 23px no-repeat,linear-gradient(currentColor,currentColor) 100% 100%/23px 1px no-repeat,linear-gradient(currentColor,currentColor) 100% 100%/1px 23px no-repeat}.photo-placeholder:after{transform:scaleX(-1)}
+.card-copy{padding:18px 18px 14px;flex:1;display:grid;gap:15px;align-content:start}.card-copy p{font-size:14px;color:#414b46;line-height:1.72}.card-action{display:flex;justify-content:space-between;align-items:center;color:var(--accent);font-weight:750;font-size:14px;border-top:1px solid var(--line);padding-top:12px}.card-main:hover .card-action{text-decoration:underline;text-underline-offset:4px}.schedule-link{display:block;padding:12px 18px;font-size:13px;font-weight:700;border-top:1px solid var(--line);background:#f0eee8}.schedule-link:hover{color:var(--accent);text-decoration:underline}
+.guide{margin-block:44px 50px;scroll-margin-top:76px;background:var(--dark);color:white;display:grid;grid-template-columns:.75fr 1.25fr;gap:35px;padding:clamp(22px,4vw,52px);border-top:6px solid #d94b43}.guide h2{font-size:clamp(28px,3.5vw,46px);line-height:1.2;letter-spacing:-.045em}.guide p{color:#cbd4cf;margin:10px 0 19px}.goal-buttons{display:flex;flex-wrap:wrap;gap:9px}.goal-buttons button{background:transparent;color:white;border:1px solid #778580;padding:8px 13px;font-size:14px;font-weight:600}.goal-buttons button[aria-pressed="true"]{background:#e7ebdf;color:var(--ink);border-color:#e7ebdf}.goal-result{border:1px solid #56615e;background:#222b28;padding:22px;min-width:0;align-self:stretch}.goal-result h3{font-size:23px;line-height:1.35}.goal-result p{font-size:14px;line-height:1.7}.goal-courses{display:flex;flex-wrap:wrap;gap:8px}.goal-courses button{background:#f1f2e9;color:#1d2721;border:0;font-size:13px;font-weight:700;padding:9px 13px}.goal-courses button:hover{background:#e4554e;color:white}.footer{border-top:1px solid var(--line);padding:22px 0;font-size:13px;color:var(--muted);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}.footer a{color:var(--red);font-weight:700}
+dialog{border:0;background:#f9f7f0;color:var(--ink);padding:0;width:min(630px,calc(100% - 28px));max-height:calc(100dvh - 28px);overflow:auto;box-shadow:0 18px 80px #0006}dialog::backdrop{background:#111b18bd;backdrop-filter:blur(3px)}.dialog-top{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;background:#f9f7f0;border-bottom:1px solid var(--line)}.dialog-top strong{font-size:14px;font-weight:800;color:var(--red)}.icon-btn{padding:8px 13px;background:white;border:1px solid var(--line);font-size:16px;font-weight:700}.dialog-card{min-width:0;position:relative}.dialog-card .card-head{padding:25px;min-height:170px}.dialog-card .course-en{font-size:clamp(40px,9vw,74px)}.dialog-card .course-en.long{font-size:clamp(27px,7vw,50px)}.dialog-card .course-headline{font-size:clamp(23px,4vw,32px)}.dialog-card .photo{aspect-ratio:1.42}.detail-copy{padding:25px;display:grid;gap:18px}.detail-copy>p{font-size:16px;line-height:1.8}.detail-copy section{border-top:1px solid var(--line);padding-top:12px}.detail-copy h3{font-size:15px;color:var(--accent);margin-bottom:8px;font-weight:800}.detail-copy ul{margin:0;padding-left:1.2em}.detail-copy li+li{margin-top:5px}.detail-copy li,.detail-copy section p{font-size:15px;line-height:1.7}.detail-actions{display:flex;gap:8px;flex-wrap:wrap}.detail-actions a,.detail-actions button{padding:10px 13px;border:1px solid var(--accent);font-size:14px;font-weight:700;color:var(--accent);background:transparent}.detail-actions a:first-child{background:var(--accent);color:white}.dialog-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 18px;border-top:1px solid var(--line)}.dialog-bottom button{background:none;border:1px solid var(--line);padding:8px 12px;font-size:13px;font-weight:700}.dialog-count{font-size:13px;color:var(--muted)}.status{min-height:20px;font-size:12px;color:var(--muted)}
+@media(max-width:1020px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.course-en{font-size:clamp(37px,5vw,62px)}.course-en.long{font-size:clamp(26px,3.8vw,46px)}}@media(max-width:640px){.wrap{width:calc(100% - 32px)}.top .wrap{gap:9px;padding-block:13px}.nav{gap:16px;font-size:13px}.hero .wrap{grid-template-columns:1fr;gap:25px;padding-block:34px}.hero-en{font-size:clamp(48px,12vw,80px)}.hero-side{grid-template-columns:1fr 1fr;gap:8px;padding-top:14px}.hero-side a{padding:10px;font-size:13px}.quick .wrap{width:100%;padding-inline:16px}.grid{grid-template-columns:1fr;gap:15px}.card-head{min-height:138px;padding:18px}.course-en{font-size:clamp(45px,11vw,67px)}.course-en.long{font-size:clamp(32px,8vw,49px)}.course-headline{font-size:24px}.section-head{align-items:start;flex-direction:column;gap:5px;padding:26px 0 16px}.card-copy p{font-size:15px}.guide{grid-template-columns:1fr;gap:20px;margin-block:32px}.goal-result{padding:18px}.dialog-card .card-head,.detail-copy{padding:18px}.dialog-top{padding:10px 14px}.dialog-bottom{padding:12px}.footer{margin-top:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}@media print{.top,.quick,.hero-side,.schedule-link,.card-action,.goal-buttons,.footer,dialog{display:none!important}.hero{color:black;background:white}.hero-en{color:#222}.hero p{color:#333}.wrap{width:100%}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.card{break-inside:avoid}.guide{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">1-MORESPACE顽魔</a><nav class="nav" aria-label="网站导航"><a href="index.html">最新课表</a><a href="course-intro.html">课程介绍</a><a href="course-poster.html" aria-current="page">互动海报</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><div><div class="hero-en" aria-hidden="true">TRAIN WITH<br><span>INTENTION.</span></div><h1>找到你的训练方向</h1><p>从灵活性、稳定性到力量、综合体能和专项表现，认识顽魔的课程体系。</p></div><div class="hero-side"><a href="#guide">互动选课指南 <span aria-hidden="true">↗</span></a><a href="index.html">查看本周课表 <span aria-hidden="true">↗</span></a></div></div></section>
+<nav class="quick" aria-label="快速查看课程"><div class="wrap" id="quick-links"></div></nav>
+<div class="wrap">
+<section id="courses" aria-labelledby="courses-heading"><div class="section-head"><h2 id="courses-heading">课程海报</h2><p>点击课程，了解训练内容与适合人群。</p></div><div class="grid" id="poster-grid"><noscript>请启用 JavaScript 查看互动海报，或直接访问 <a href="course-intro.html">课程介绍</a>。</noscript></div></section>
+<section class="guide" id="guide" aria-labelledby="guide-title"><div><h2 id="guide-title">我该怎么选课？</h2><p>先选择你最想达成的训练目标。</p><div class="goal-buttons" id="goals" aria-label="训练目标"></div></div><div class="goal-result" id="goal-result" aria-live="polite"></div></section>
+<footer class="footer"><span>1-MORESPACE 顽魔 · 课程内容以实际课程安排为准</span><a href="archive/index.html">历史课表 ↗</a></footer>
+</div>
+</main>
+<dialog id="poster-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><strong id="dialog-title">课程海报</strong><button class="icon-btn" id="dialog-close" type="button" aria-label="关闭课程海报">×</button></div><div id="dialog-content"></div><div class="dialog-bottom"><button type="button" id="prev-course">← 上一课程</button><span class="dialog-count" id="dialog-count"></span><button type="button" id="next-course">下一课程 →</button></div></dialog>
+<script id="poster-data" type="application/json">
+[
+  {
+    "id": "yoga",
+    "category": "瑜伽",
+    "en": "YOGA",
+    "title": "瑜伽",
+    "color": "sage",
+    "photo": "瑜伽体式 / 全身画面",
+    "image": "",
+    "headline": "在呼吸里找回身体的节奏",
+    "intro": "久坐之后，给身体一段温和的活动时间。瑜伽将呼吸、身体流动与静态练习结合，帮助提升灵活性、平衡和身体觉察。",
+    "focus": [
+      "心流之境：正念基础流 · 内观阴瑜伽",
+      "正位之力：基础手平衡 · 后弯入门 · 流瑜伽 · 阿斯汤加瑜伽"
+    ],
+    "who": "刚接触瑜伽、日常久坐、希望放松身心或建立运动习惯的你。"
+  },
+  {
+    "id": "pilates",
+    "category": "PILATES",
+    "en": "PILATES",
+    "title": "普拉提",
+    "color": "clay",
+    "photo": "核心床器械 / 垫上动作",
+    "image": "",
+    "headline": "稳定，是高效发力的基础",
+    "intro": "普拉提以呼吸和精准控制为基础，关注核心稳定、肩背力量和下肢力线。通过大器械及垫上练习，学会更有意识地使用身体。",
+    "focus": [
+      "普拉提大器械：本源稳定·下肢力线的建立与调整、内外核心、肩背之力；精准进阶·全身进阶",
+      "垫上普拉提：基础控制、灵活性与稳定性"
+    ],
+    "who": "希望改善体态、增强核心力量并建立身体控制能力的人。"
+  },
+  {
+    "id": "barbell",
+    "category": "力量",
+    "en": "BARBELL POWER",
+    "title": "力量提升",
+    "color": "rust",
+    "photo": "深蹲 / 卧推 / 硬拉",
+    "image": "",
+    "headline": "每一次重复，都有训练目的",
+    "intro": "力量训练不必盲目冲重量。从深蹲、卧推、硬拉、上肢拉等基础动作开始，建立正确发力和稳定的训练习惯。",
+    "focus": [
+      "力量主题：深蹲、卧推、硬拉、上肢拉",
+      "核心抗力与 GPP 综合素质：支撑动作质量和持续训练"
+    ],
+    "who": "希望增加肌肉力量、改善身体线条并建立力量训练习惯的人。"
+  },
+  {
+    "id": "deka",
+    "category": "DEKA",
+    "en": "DEKA",
+    "title": "DEKA 功能性体能",
+    "color": "orange",
+    "photo": "功能训练 / 搬运与循环",
+    "image": "",
+    "headline": "不止力量，更要持续做功",
+    "intro": "通过不同功能性训练动作的组合，建立力量、耐力和身体协调。训练形式多样，强度可按自身能力调整。",
+    "focus": [
+      "FORGE：功能性力量与负荷控制",
+      "BURN：肌肉耐力、心肺能力和连续输出"
+    ],
+    "who": "希望尝试综合体能、提高日常活动能力的运动者。"
+  },
+  {
+    "id": "hyrox",
+    "category": "HYROX",
+    "en": "HYROX",
+    "title": "HYROX",
+    "color": "blue",
+    "photo": "滑雪机 / 划船 / 跑步 / 雪橇",
+    "image": "",
+    "headline": "从基础训练到全能挑战",
+    "intro": "HYROX 结合跑步与功能性运动，训练力量、心肺与耐力。课程分层设计，不需要一开始就具备比赛水平。",
+    "focus": [
+      "FOUNDATION 基础训练 · POWER 力量强化",
+      "ENGINE 心肺与代谢提升 · RUNNING MODULE 跑步专项 · COMPLETE 全能挑战（60min / 90min）"
+    ],
+    "who": "希望提升体能、尝试新运动，或为第一次 HYROX 做准备的人。"
+  },
+  {
+    "id": "crossfit",
+    "category": "CrossFit",
+    "en": "CROSSFIT",
+    "title": "CrossFit 综合体能 · 常规课",
+    "color": "carbon",
+    "photo": "团体训练 / 综合动作组合",
+    "image": "",
+    "headline": "在变化中建立全面能力",
+    "intro": "融合力量、技巧与心肺训练，每堂课有不同训练重点。教练可按经验和能力协助调整动作与强度，帮助逐步建立基础。",
+    "focus": [
+      "Strength / Skill：力量、举重及体操能力",
+      "Conditioning：综合做功、心肺、配速与耐力"
+    ],
+    "who": "希望尝试多样化运动、全面提升身体能力的你。"
+  },
+  {
+    "id": "weightlifting",
+    "category": "CrossFit",
+    "en": "WEIGHTLIFTING",
+    "title": "CrossFit · 举重专项",
+    "color": "yellow",
+    "photo": "抓举 / 挺举 / 教练技术指导",
+    "image": "",
+    "headline": "让速度、力量与技术合一",
+    "intro": "奥林匹克举重的重点不仅是重量，更是身体位置、协调性和动作节奏。从技术分解入手，学习安全可控地完成动作。",
+    "focus": [
+      "技术分解：起始位置、过渡、伸展与接杠",
+      "专项练习：组合动作、辅助力量和受控负荷"
+    ],
+    "who": "对杠铃技术感兴趣，或希望补充常规课动作能力的人。"
+  },
+  {
+    "id": "gymnastics",
+    "category": "CrossFit",
+    "en": "GYMNASTICS",
+    "title": "CrossFit · 体操专项",
+    "color": "teal",
+    "photo": "引体 / 吊环 / 倒立",
+    "image": "",
+    "headline": "从掌握自己的身体开始",
+    "intro": "体操专项以自身体重训练为基础，通过循序渐进的支撑、悬垂和核心控制，学习更稳定地移动身体。",
+    "focus": [
+      "支撑 / 悬垂 / 严格力量 / 核心张力",
+      "引体、吊环、倒立、双力臂等专项进阶"
+    ],
+    "who": "想提升自重力量、协调性和身体控制的朋友。"
+  },
+  {
+    "id": "beginner",
+    "category": "CrossFit",
+    "en": "START HERE",
+    "title": "CrossFit · 新手训练营",
+    "color": "navy",
+    "photo": "教练示范 / 新手基础动作",
+    "image": "",
+    "headline": "把动作基础练扎实",
+    "intro": "不必先练得很强再开始。新手训练营帮助你认识常见动作、基本训练规则与强度选择，逐步适应综合体能训练。",
+    "focus": [
+      "基本动作模式与动作质量",
+      "认识 Strength / Skill、Conditioning 及适合自己的调整方式"
+    ],
+    "who": "零基础、久未运动或第一次尝试 CrossFit 的朋友。"
+  },
+  {
+    "id": "performance",
+    "category": "运动表现",
+    "en": "PERFORMANCE",
+    "title": "运动表现提升",
+    "color": "lime",
+    "photo": "网球 / 多向脚步 / 核心旋转",
+    "image": "",
+    "headline": "让健身房的能力走向赛场",
+    "intro": "如果喜欢网球、羽毛球、篮球或跑步，可以用针对性体能训练补充专项运动，让身体更好地完成启动、变向和发力。",
+    "focus": [
+      "核心抗旋和旋转发力：稳定、蓄力、传导",
+      "球类脚步敏捷性：启动、减速、变向、步频衔接"
+    ],
+    "who": "希望提升运动表现、动作协调性及下肢控制的运动爱好者。"
+  },
+  {
+    "id": "guide",
+    "category": "",
+    "en": "CHOOSE YOUR TRAINING",
+    "title": "选课指导",
+    "color": "guide",
+    "photo": "多课程合照 / 场馆训练剪影",
+    "image": "",
+    "headline": "让课程服务于你的目标",
+    "intro": "不必每一种课都练。先找到当下最想解决的问题，再选择互补的课程，建立可以持续的运动节奏。",
+    "focus": [
+      "力量 → BARBELL POWER + 普拉提；综合体能 → CrossFit + 力量",
+      "HYROX 备赛 → HYROX + 力量；球类专项 → 运动表现提升 + 普拉提 + 力量"
+    ],
+    "who": "从喜欢的课程开始，按自己的能力与恢复情况逐步增加训练。"
+  }
+]</script>
+<script>
+(() => {
+'use strict';
+const data=JSON.parse(document.getElementById('poster-data').textContent);
+const records=data.filter(p=>p.id!=='guide');
+const palette={sage:['#355b4a','#d9e5d8','#2c4436','#b8d2a5'],clay:['#a34e43','#f0dace','#482d29','#f3b3a3'],rust:['#a62d29','#f3dfd8','#532a27','#ff685a'],orange:['#a35a21','#f5e4d3','#563b29','#ffac4f'],blue:['#176b85','#dcecf0','#203e48','#66cbe3'],carbon:['#3b4449','#e4e9e7','#30383b','#e1eddd'],yellow:['#80651e','#f3e9cb','#494126','#f4d76b'],teal:['#236b68','#d9ece8','#274644','#73d9cb'],navy:['#334d83','#dde4f2','#293c55','#90a9f0'],lime:['#46682c','#e2ebd4','#39472d','#bce663']};
+const $=id=>document.getElementById(id);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const byId=id=>records.find(p=>p.id===id);
+const theme=p=>{const [a,b,c,d]=palette[p.color]||palette.carbon;return '--accent:'+a+';--pale:'+b+';--deep:'+c+';--bright:'+d};
+const name=p=>p.id==='yoga'?'YOGA 瑜伽':p.id==='pilates'?'PILATES 普拉提':p.id==='barbell'?'BARBELL POWER 力量提升':p.id==='deka'?'DEKA':p.id==='hyrox'?'HYROX':p.title;
+const label=p=>p.id==='crossfit'||p.id==='weightlifting'||p.id==='gymnastics'||p.id==='beginner'?'查看 CrossFit 课表':'查看本周课表';
+const schedule=p=>'index.html?category='+encodeURIComponent(p.category);
+const photo=p=>'<div class="photo">'+(p.image?'<img src="'+esc(p.image)+'" alt="'+esc(p.title)+'训练场景" loading="lazy">':'<div class="photo-placeholder"><strong>照片预留区</strong><span>'+esc(p.photo)+'</span></div>')+'</div>';
+const head=p=>'<div class="card-head"><div class="course-en'+(p.en.length>12?' long':'')+'">'+esc(p.en)+'</div><div class="course-cn">'+esc(p.title)+'</div><h3 class="course-headline">'+esc(p.headline)+'</h3></div>';
+$('poster-grid').innerHTML=records.map(p=>'<article class="card" id="card-'+p.id+'" style="'+theme(p)+'"><button type="button" class="card-main" data-open="'+p.id+'" aria-label="查看'+esc(name(p))+'课程海报">'+head(p)+photo(p)+'<div class="card-copy"><p>'+esc(p.intro)+'</p><div class="card-action"><span>查看课程海报</span><span aria-hidden="true">↗</span></div></div></button><a class="schedule-link" href="'+schedule(p)+'">'+label(p)+' <span aria-hidden="true">↗</span></a></article>').join('');
+const shortNames={yoga:'瑜伽',pilates:'普拉提',barbell:'BARBELL POWER',deka:'DEKA',hyrox:'HYROX',crossfit:'CrossFit 常规',weightlifting:'举重专项',gymnastics:'体操专项',beginner:'新手训练营',performance:'运动表现'};
+$('quick-links').innerHTML=records.map(p=>'<a href="#card-'+p.id+'">'+esc(shortNames[p.id])+'</a>').join('')+'<a href="#guide">选课指南</a>';
+const goals=[
+  {name:'放松身心',heading:'从温和的身体活动开始',copy:'从呼吸、灵活性和身体觉察入手。按个人状态选择正念基础流、内观阴瑜伽，也可以搭配稳定性练习。',ids:['yoga','pilates']},
+  {name:'改善体态',heading:'建立稳定、灵活与控制',copy:'从普拉提的核心稳定、下肢力线、肩背力量出发，搭配瑜伽或适量基础力量训练。',ids:['pilates','yoga','barbell']},
+  {name:'提升力量',heading:'从复合动作与精准发力积累力量',copy:'以 BARBELL POWER 为主，普拉提补充身体控制；有技术需求时可进一步尝试举重专项。',ids:['barbell','pilates','weightlifting']},
+  {name:'综合体能',heading:'建立更全面的身体能力',copy:'DEKA、HYROX 与 CrossFit 各有侧重，根据经验选择适合的训练强度，循序渐进。',ids:['deka','hyrox','crossfit']},
+  {name:'HYROX备赛',heading:'从基础、短板到专项整合',copy:'先选择 FOUNDATION 建立基础，再根据弱项加入 POWER、ENGINE、RUNNING MODULE，适时尝试 COMPLETE。',ids:['hyrox','barbell']},
+  {name:'球类运动表现',heading:'把健身房里的能力用到球场',copy:'围绕核心传导、启动、减速、变向与协调能力，搭配力量和稳定性训练。',ids:['performance','pilates','barbell']},
+  {name:'第一次训练',heading:'认识基本动作，找到适合自己的强度',copy:'新手训练营适合作为认识 CrossFit 的起点；也可按兴趣从瑜伽、普拉提或 HYROX 基础训练开始。',ids:['beginner','yoga','pilates','hyrox']}
+];
+function showGoal(i){
+ const g=goals[i];$('goals').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ $('goal-result').innerHTML='<h3>'+esc(g.heading)+'</h3><p>'+esc(g.copy)+'</p><div class="goal-courses">'+g.ids.map(id=>'<button type="button" data-open="'+id+'">'+esc(shortNames[id])+' ↗</button>').join('')+'</div>';
+}
+$('goals').innerHTML=goals.map((g,i)=>'<button type="button" data-goal="'+i+'" aria-pressed="false">'+esc(g.name)+'</button>').join('');
+$('goals').addEventListener('click',e=>{const b=e.target.closest('[data-goal]');if(b)showGoal(Number(b.dataset.goal))});showGoal(0);
+const dialog=$('poster-dialog');let current=-1;
+function showPoster(id,updateHash=true){
+ const idx=records.findIndex(p=>p.id===id);if(idx<0)return;
+ current=idx;const p=records[idx];$('dialog-title').textContent=name(p);
+ $('dialog-content').innerHTML='<article class="dialog-card" style="'+theme(p)+'">'+head(p)+photo(p)+'<div class="detail-copy"><p>'+esc(p.intro)+'</p><section><h3>课程重点</h3><ul>'+p.focus.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul></section><section><h3>适合人群</h3><p>'+esc(p.who)+'</p></section><div class="detail-actions"><a href="'+schedule(p)+'">'+label(p)+' ↗</a><a href="course-intro.html">全部课程介绍</a><button type="button" id="share-course">复制海报链接</button></div><div class="status" id="share-status" aria-live="polite"></div></div></article>';
+ $('dialog-count').textContent=(idx+1)+' / '+records.length;
+ $('prev-course').disabled=idx===0;$('next-course').disabled=idx===records.length-1;
+ if(updateHash)history.replaceState(null,'','#'+id);
+ if(!dialog.open)dialog.showModal();dialog.scrollTop=0;
+ $('share-course').addEventListener('click',async()=>{const url=new URL(location.href);url.hash=id;try{await navigator.clipboard.writeText(url.href);$('share-status').textContent='链接已复制，可以发送到微信群。'}catch{ $('share-status').textContent='请复制浏览器地址栏中的海报链接。'; }});
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)showPoster(b.dataset.open)});
+$('dialog-close').addEventListener('click',()=>dialog.close());
+$('prev-course').addEventListener('click',()=>{if(current>0)showPoster(records[current-1].id)});
+$('next-course').addEventListener('click',()=>{if(current<records.length-1)showPoster(records[current+1].id)});
+dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
+dialog.addEventListener('close',()=>{if(byId(location.hash.slice(1)))history.replaceState(null,'',location.pathname+location.search);current=-1});
+function openFromHash(){const id=location.hash.slice(1);if(byId(id))showPoster(id,false)}
+window.addEventListener('hashchange',openFromHash);openFromHash();
+})();
+</script>
+</body>
+</html>
