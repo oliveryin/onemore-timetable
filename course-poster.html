@@ -97,7 +97,8 @@ dialog{border:0;background:#f9f7f0;color:var(--ink);padding:0;width:min(630px,ca
     "title": "DEKA 功能性体能",
     "color": "orange",
     "photo": "功能训练 / 搬运与循环",
-    "image": "",
+    "image": "assets/course-overview/web/deka.jpg",
+    "imagePosition": "center 48%",
     "headline": "不止力量，更要持续做功",
     "intro": "通过不同功能性训练动作的组合，建立力量、耐力和身体协调。训练形式多样，强度可按自身能力调整。",
     "focus": [
@@ -113,7 +114,7 @@ dialog{border:0;background:#f9f7f0;color:var(--ink);padding:0;width:min(630px,ca
     "title": "HYROX",
     "color": "blue",
     "photo": "滑雪机 / 划船 / 跑步 / 雪橇",
-    "image": "assets/course-overview/web/hyrox.jpg",
+    "image": "assets/course-overview/web/hyrox.jpg?v=20261227-2207",
     "imagePosition": "center 59%",
     "headline": "从基础训练到全能挑战",
     "intro": "HYROX 结合跑步与功能性运动，训练力量、心肺与耐力。课程分层设计，不需要一开始就具备比赛水平。",
@@ -130,7 +131,8 @@ dialog{border:0;background:#f9f7f0;color:var(--ink);padding:0;width:min(630px,ca
     "title": "CrossFit 综合体能 · 常规课",
     "color": "carbon",
     "photo": "团体训练 / 综合动作组合",
-    "image": "",
+    "image": "assets/course-overview/web/crossfit.jpg",
+    "imagePosition": "center 57%",
     "headline": "在变化中建立全面能力",
     "intro": "融合力量、技巧与心肺训练，每堂课有不同训练重点。教练可按经验和能力协助调整动作与强度，帮助逐步建立基础。",
     "focus": [
@@ -146,7 +148,8 @@ dialog{border:0;background:#f9f7f0;color:var(--ink);padding:0;width:min(630px,ca
     "title": "CrossFit · 举重专项",
     "color": "yellow",
     "photo": "抓举 / 挺举 / 教练技术指导",
-    "image": "",
+    "image": "assets/course-overview/web/weightlifting.jpg",
+    "imagePosition": "center 60%",
     "headline": "让速度、力量与技术合一",
     "intro": "奥林匹克举重的重点不仅是重量，更是身体位置、协调性和动作节奏。从技术分解入手，学习安全可控地完成动作。",
     "focus": [
@@ -162,7 +165,8 @@ dialog{border:0;background:#f9f7f0;color:var(--ink);padding:0;width:min(630px,ca
     "title": "CrossFit · 体操专项",
     "color": "teal",
     "photo": "引体 / 吊环 / 倒立",
-    "image": "",
+    "image": "assets/course-overview/web/gymnastics.jpg",
+    "imagePosition": "center 50%",
     "headline": "从掌握自己的身体开始",
     "intro": "体操专项以自身体重训练为基础，通过循序渐进的支撑、悬垂和核心控制，学习更稳定地移动身体。",
     "focus": [
@@ -204,19 +208,6 @@ dialog{border:0;background:#f9f7f0;color:var(--ink);padding:0;width:min(630px,ca
       "球类脚步敏捷性：启动、减速、变向、步频衔接"
     ],
     "who": "希望提升运动表现、动作协调性及下肢控制的运动爱好者。"
-  },
-  {
-    "id": "enterprise",
-    "category": "企业课",
-    "en": "ENTERPRISE",
-    "title": "企业课",
-    "color": "carbon",
-    "photo": "企业团课 / 训练场景",
-    "image": "",
-    "headline": "企业课程安排",
-    "intro": "查看企业课本周安排与课程主题。",
-    "focus": [],
-    "who": ""
   },
   {
     "id": "guide",
@@ -270,7 +261,7 @@ const renderTopic=t=>{
 const detailTopics=p=>'<section class="topics-section"><h3>课程主题与介绍</h3>'+topicGroups(p).map(g=>'<div class="topic-group">'+(g.title?'<h4>'+esc(g.title)+'</h4>':'')+(g.topics.map(renderTopic).join('')||'<p class="topic-empty">主题待补充</p>')+'</div>').join('')+'</section>';
 const head=p=>'<div class="card-head"><div class="course-en'+(p.en.length>12?' long':'')+'">'+esc(p.en)+'</div><div class="course-cn">'+esc(p.title)+'</div><h3 class="course-headline">'+esc(p.headline)+'</h3></div>';
 $('poster-grid').innerHTML=records.map(p=>'<article class="card" id="card-'+p.id+'" style="'+theme(p)+'"><button type="button" class="card-main" data-open="'+p.id+'" aria-label="查看'+esc(name(p))+'课程介绍">'+head(p)+photo(p)+'<div class="card-copy"><p>'+esc(p.intro)+'</p>'+cardTopics(p)+'<div class="card-action"><span>查看课程介绍</span><span aria-hidden="true">↗</span></div></div></button><a class="schedule-link" href="'+schedule(p)+'">'+label(p)+' <span aria-hidden="true">↗</span></a></article>').join('');
-const shortNames={yoga:'瑜伽',pilates:'普拉提',barbell:'BARBELL POWER',deka:'DEKA',hyrox:'HYROX',crossfit:'CrossFit 常规',weightlifting:'举重专项',gymnastics:'体操专项',beginner:'新手训练营',performance:'运动表现',enterprise:'企业课'};
+const shortNames={yoga:'瑜伽',pilates:'普拉提',barbell:'BARBELL POWER',deka:'DEKA',hyrox:'HYROX',crossfit:'CrossFit 常规',weightlifting:'举重专项',gymnastics:'体操专项',beginner:'新手训练营',performance:'运动表现'};
 $('quick-links').innerHTML=records.map(p=>'<a href="#card-'+p.id+'">'+esc(shortNames[p.id])+'</a>').join('')+'<a href="#guide">选课指南</a>';
 const goals=[
   {name:'放松身心',heading:'从温和的身体活动开始',copy:'从呼吸、灵活性和身体觉察入手。按个人状态选择正念基础流、内观阴瑜伽，也可以搭配稳定性练习。',ids:['yoga','pilates']},
