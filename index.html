@@ -9,35 +9,33 @@
   <title>ONE MORE · 团课周表 12.28–01.03</title>
   <link rel="stylesheet" href="styles.css?v=20261228">
   <link rel="stylesheet" href="pilates.css?v=4">
+  <link rel="stylesheet" href="site-header.css?v=1">
 </head>
 <body>
   <div class="site-shell">
     <header class="topbar">
-      <a class="wordmark" href="index.html" aria-label="ONE MORE 首页">
-        <span class="wordmark-main">ONE MORE</span>
-        <span class="wordmark-mark"></span>
-        <span class="wordmark-sub">I-MORE SPACE</span>
+      <a class="wordmark" href="index.html" aria-label="1-MORESPACE顽魔 首页">
+        <span class="wordmark-main">1-MORESPACE顽魔</span>
       </a>
       <div class="week-stamp"><span>2026–27</span><span>WEEK 02</span></div>
     </header>
     <nav aria-label="课表周次" style="display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:14px;font-weight:600;gap:10px;flex-wrap:wrap">
       <a style="color:var(--clay)" href="archive/index.html">全部周次 · 历史课表 ↗</a>
       <a href="archive/2026-12-21/index.html">← 上周 12.21–12.27</a>
-      <a style="color:var(--clay)" href="course-intro.html">课程介绍 ↗</a>
     </nav>
 
     <main>
-      <section class="intro" aria-labelledby="page-title">
-        <div class="intro-copy">
-          <p class="eyebrow">WEEKLY TRAINING SCHEDULE</p>
-          <h1 id="page-title">本周，按你的<br><em>节奏</em>训练。</h1>
+      <section class="schedule-summary" aria-labelledby="page-title">
+        <div class="schedule-summary-row">
+          <div class="schedule-summary-stats" tabindex="0" aria-label="课表日期及课程分类">
+            <h1 id="page-title" class="schedule-range">12.28 <span>—</span> 01.03</h1>
+            <span class="schedule-total">共 <strong id="total-count">125</strong> 节</span>
+            <span class="schedule-category"><i class="legend-dot y"></i>瑜伽与普拉提 <b id="yoga-count">58</b></span>
+            <span class="schedule-category"><i class="legend-dot t"></i>体能与运动表现 <b id="sport-count">67</b></span>
+          </div>
+          <a class="schedule-intro-link" href="course-intro.html">课程介绍 <span aria-hidden="true">↗</span></a>
         </div>
-        <div class="intro-meta">
-          <p class="week-range">12.28 <span>—</span> 01.03</p>
-          <p>顽魔团课周表 / 共 <strong id="total-count">125</strong> 节课</p>
-          <p>元旦 1 月 1 日 17:30 闭店 · 1 月 2 日 22:00 闭店</p>
-          <p class="legend"><i class="legend-dot y"></i>瑜伽与普拉提 <b id="yoga-count">58</b><i class="legend-dot t"></i>体能与运动表现 <b id="sport-count">67</b></p>
-        </div>
+        <p class="schedule-notice">元旦 1 月 1 日 17:30 闭店 · 1 月 2 日 22:00 闭店</p>
       </section>
 
       <section class="workspace" aria-label="本周课程">
@@ -128,7 +126,7 @@
     <div id="drawer-content"></div>
   </aside>
 
-  <script src="courses.js?v=20261227-r3"></script>
+  <script src="courses.js?v=20261227-hname1"></script>
   <script src="plans.js?v=20261228"></script>
   <script src="pilates.js?v=2"></script>
   <script src="yoga.js?v=2"></script>
