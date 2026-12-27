@@ -22,20 +22,21 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:po
 dialog{border:0;background:#f9f7f0;color:var(--ink);padding:0;width:min(630px,calc(100% - 28px));max-height:calc(100dvh - 28px);overflow:auto;box-shadow:0 18px 80px #0006}dialog::backdrop{background:#111b18bd;backdrop-filter:blur(3px)}.dialog-top{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;background:#f9f7f0;border-bottom:1px solid var(--line)}.dialog-top strong{font-size:14px;font-weight:800;color:var(--red)}.icon-btn{padding:8px 13px;background:white;border:1px solid var(--line);font-size:16px;font-weight:700}.dialog-card{min-width:0;position:relative}.dialog-card .card-head{padding:25px;min-height:170px}.dialog-card .course-en{font-size:clamp(40px,9vw,74px)}.dialog-card .course-en.long{font-size:clamp(27px,7vw,50px)}.dialog-card .course-headline{font-size:clamp(23px,4vw,32px)}.dialog-card .photo{aspect-ratio:1.42}.detail-copy{padding:25px;display:grid;gap:18px}.detail-copy>p{font-size:16px;line-height:1.8}.detail-copy section{border-top:1px solid var(--line);padding-top:12px}.detail-copy h3{font-size:15px;color:var(--accent);margin-bottom:8px;font-weight:800}.detail-copy ul{margin:0;padding-left:1.2em}.detail-copy li+li{margin-top:5px}.detail-copy li,.detail-copy section p{font-size:15px;line-height:1.7}.detail-actions{display:flex;gap:8px;flex-wrap:wrap}.detail-actions a,.detail-actions button{padding:10px 13px;border:1px solid var(--accent);font-size:14px;font-weight:700;color:var(--accent);background:transparent}.detail-actions a:first-child{background:var(--accent);color:white}.dialog-bottom{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 18px;border-top:1px solid var(--line)}.dialog-bottom button{background:none;border:1px solid var(--line);padding:8px 12px;font-size:13px;font-weight:700}.dialog-count{font-size:13px;color:var(--muted)}.status{min-height:20px;font-size:12px;color:var(--muted)}
 @media(max-width:1020px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.course-en{font-size:clamp(37px,5vw,62px)}.course-en.long{font-size:clamp(26px,3.8vw,46px)}}@media(max-width:640px){.wrap{width:calc(100% - 32px)}.top .wrap{gap:9px;padding-block:13px}.nav{gap:16px;font-size:13px}.hero .wrap{grid-template-columns:1fr;gap:25px;padding-block:34px}.hero-en{font-size:clamp(48px,12vw,80px)}.hero-side{grid-template-columns:1fr 1fr;gap:8px;padding-top:14px}.hero-side a{padding:10px;font-size:13px}.quick .wrap{width:100%;padding-inline:16px}.grid{grid-template-columns:1fr;gap:15px}.card-head{min-height:138px;padding:18px}.course-en{font-size:clamp(45px,11vw,67px)}.course-en.long{font-size:clamp(32px,8vw,49px)}.course-headline{font-size:24px}.section-head{align-items:start;flex-direction:column;gap:5px;padding:26px 0 16px}.card-copy p{font-size:15px}.guide{grid-template-columns:1fr;gap:20px;margin-block:32px}.goal-result{padding:18px}.dialog-card .card-head,.detail-copy{padding:18px}.dialog-top{padding:10px 14px}.dialog-bottom{padding:12px}.footer{margin-top:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}@media print{.top,.quick,.hero-side,.schedule-link,.card-action,.goal-buttons,.footer,dialog{display:none!important}.hero{color:black;background:white}.hero-en{color:#222}.hero p{color:#333}.wrap{width:100%}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.card{break-inside:avoid}.guide{break-inside:avoid}}
+.card-topics{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:7px}.card-topics h4{margin:0;font-size:13px;color:var(--accent);font-weight:850}.card-topic-group{display:grid;gap:6px}.card-topic-group strong{font-size:12px;color:var(--muted)}.topic-tags{display:flex;flex-wrap:wrap;gap:5px}.topic-tags span{font-size:12px;line-height:1.35;padding:5px 7px;background:var(--pale);color:var(--accent);border:1px solid #00000012;overflow-wrap:anywhere}.topic-group+.topic-group{margin-top:18px}.topic-group h4{font-size:15px;margin:0 0 8px}.topic-row{border:1px solid var(--line);margin-bottom:7px;background:#fffefa}.topic-row summary,.topic-static{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 13px}.topic-row summary{cursor:pointer;list-style:none}.topic-row summary::-webkit-details-marker{display:none}.topic-row summary:hover{background:var(--pale)}.topic-row summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.topic-label{min-width:0;font-size:15px;font-weight:750;line-height:1.4}.topic-label small{display:block;font-weight:500;color:var(--muted);font-size:12px;margin-top:4px}.topic-toggle{flex:none;color:var(--accent);font-size:20px;line-height:1}.topic-toggle::before{content:"+"}.topic-row[open] .topic-toggle::before{content:"−"}.topic-description{border-top:1px solid var(--line);padding:12px 13px 16px;background:var(--pale)}.detail-copy .topic-description p{font-size:14px;line-height:1.75;margin:0 0 9px}.detail-copy .topic-description p:last-child{margin:0}.topic-missing{font-size:11px;color:var(--muted);flex:none}.topic-empty{font-size:13px;color:var(--muted)}.topics-section{scroll-margin-top:60px}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="brand" href="index.html">1-MORESPACE顽魔</a><nav class="nav" aria-label="网站导航"><a href="index.html">最新课表</a><a href="course-intro.html">课程介绍</a><a href="course-poster.html" aria-current="page">课程总览</a></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">1-MORESPACE顽魔</a><nav class="nav" aria-label="网站导航"><a href="index.html">最新课表</a><a href="archive/index.html">历史课表</a><a href="course-poster.html" aria-current="page">课程总览</a></nav></div></header>
 <main>
-<section class="hero"><div class="wrap"><div><div class="hero-en" aria-hidden="true">TRAIN WITH<br><span>INTENTION.</span></div><h1>找到你的训练方向</h1><p>从灵活性、稳定性到力量、综合体能和专项表现，认识顽魔的课程体系。</p></div><div class="hero-side"><a href="#guide">互动选课指南 <span aria-hidden="true">↗</span></a><a href="index.html">查看本周课表 <span aria-hidden="true">↗</span></a></div></div></section>
+<section class="hero"><div class="wrap"><div><div class="hero-en" aria-hidden="true">TRAIN WITH<br><span>INTENTION.</span></div><h1>找到你的训练方向</h1><p>从灵活性、稳定性到力量、综合体能和专项表现，认识顽魔的课程体系。</p></div><div class="hero-side"><a href="#courses">课程总览 <span aria-hidden="true">↗</span></a><a href="index.html">查看本周课表 <span aria-hidden="true">↗</span></a></div></div></section>
 <nav class="quick" aria-label="快速查看课程"><div class="wrap" id="quick-links"></div></nav>
 <div class="wrap">
-<section id="courses" aria-labelledby="courses-heading"><div class="section-head"><h2 id="courses-heading">课程总览</h2><p>点击课程，了解训练内容与适合人群。</p></div><div class="grid" id="poster-grid"><noscript>请启用 JavaScript 查看课程总览，或直接访问 <a href="course-intro.html">课程介绍</a>。</noscript></div></section>
+<section id="courses" aria-labelledby="courses-heading"><div class="section-head"><h2 id="courses-heading">课程总览</h2><p>点击课程查看完整主题介绍与适合人群。</p></div><div class="grid" id="poster-grid"><noscript>请启用 JavaScript 查看课程总览，或直接访问 <a href="index.html">最新课表</a>。</noscript></div></section>
 <section class="guide" id="guide" aria-labelledby="guide-title"><div><h2 id="guide-title">我该怎么选课？</h2><p>先选择你最想达成的训练目标。</p><div class="goal-buttons" id="goals" aria-label="训练目标"></div></div><div class="goal-result" id="goal-result" aria-live="polite"></div></section>
 <footer class="footer"><span>1-MORESPACE 顽魔 · 课程内容以实际课程安排为准</span><a href="archive/index.html">历史课表 ↗</a></footer>
 </div>
 </main>
-<dialog id="poster-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><strong id="dialog-title">课程海报</strong><button class="icon-btn" id="dialog-close" type="button" aria-label="关闭课程海报">×</button></div><div id="dialog-content"></div><div class="dialog-bottom"><button type="button" id="prev-course">← 上一课程</button><span class="dialog-count" id="dialog-count"></span><button type="button" id="next-course">下一课程 →</button></div></dialog>
+<dialog id="poster-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><strong id="dialog-title">课程介绍</strong><button class="icon-btn" id="dialog-close" type="button" aria-label="关闭课程介绍">×</button></div><div id="dialog-content"></div><div class="dialog-bottom"><button type="button" id="prev-course">← 上一课程</button><span class="dialog-count" id="dialog-count"></span><button type="button" id="next-course">下一课程 →</button></div></dialog>
 <script id="poster-data" type="application/json">
 [
   {
@@ -199,6 +200,19 @@ dialog{border:0;background:#f9f7f0;color:var(--ink);padding:0;width:min(630px,ca
     "who": "希望提升运动表现、动作协调性及下肢控制的运动爱好者。"
   },
   {
+    "id": "enterprise",
+    "category": "企业课",
+    "en": "ENTERPRISE",
+    "title": "企业课",
+    "color": "carbon",
+    "photo": "企业团课 / 训练场景",
+    "image": "",
+    "headline": "企业课程安排",
+    "intro": "查看企业课本周安排与课程主题。",
+    "focus": [],
+    "who": ""
+  },
+  {
     "id": "guide",
     "category": "",
     "en": "CHOOSE YOUR TRAINING",
@@ -215,6 +229,14 @@ dialog{border:0;background:#f9f7f0;color:var(--ink);padding:0;width:min(630px,ca
     "who": "从喜欢的课程开始，按自己的能力与恢复情况逐步增加训练。"
   }
 ]</script>
+<script src="courses.js?v=20261227-hname1"></script>
+<script src="pilates.js?v=2"></script>
+<script src="yoga.js?v=2"></script>
+<script src="hyrox.js?v=2"></script>
+<script src="performance.js?v=1"></script>
+<script src="barbell.js?v=1"></script>
+<script src="categories.js?v=1"></script>
+<script src="course-overview-topics.js?v=1"></script>
 <script>
 (() => {
 'use strict';
@@ -229,9 +251,20 @@ const name=p=>p.id==='yoga'?'YOGA 瑜伽':p.id==='pilates'?'PILATES 普拉提':p
 const label=p=>p.id==='crossfit'||p.id==='weightlifting'||p.id==='gymnastics'||p.id==='beginner'?'查看 CrossFit 课表':'查看本周课表';
 const schedule=p=>'index.html?category='+encodeURIComponent(p.category);
 const photo=p=>'<div class="photo">'+(p.image?'<img src="'+esc(p.image)+'" alt="'+esc(p.title)+'训练场景" loading="lazy">':'<div class="photo-placeholder"><strong>照片预留区</strong><span>'+esc(p.photo)+'</span></div>')+'</div>';
+const topicData=window.ONE_MORE_OVERVIEW_TOPICS;
+const format=v=>esc(v).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+const topicGroups=p=>topicData.groups(p);
+const cardTopics=p=>'<div class="card-topics"><h4>课程主题</h4>'+topicGroups(p).map(g=>'<div class="card-topic-group">'+(g.title?'<strong>'+esc(g.title)+'</strong>':'')+'<div class="topic-tags">'+(g.topics.map(t=>'<span>'+esc(t.title)+'</span>').join('')||'<span>主题待补充</span>')+'</div></div>').join('')+'</div>';
+const renderTopic=t=>{
+ const meta=topicData.loaded?(t.count?'本周 '+t.count+' 节':'本周暂无排课'):'课表暂未加载';
+ const label='<span class="topic-label">'+esc(t.title)+'<small>'+esc(meta+(t.hasPlan?' · 含训练计划':''))+'</small></span>';
+ if(!t.body.length)return '<div class="topic-row topic-static">'+label+'<span class="topic-missing">介绍待补充</span></div>';
+ return '<details class="topic-row"><summary>'+label+'<span class="topic-toggle" aria-hidden="true"></span></summary><div class="topic-description">'+t.body.map(line=>'<p>'+format(line)+'</p>').join('')+'</div></details>';
+};
+const detailTopics=p=>'<section class="topics-section"><h3>课程主题与介绍</h3>'+topicGroups(p).map(g=>'<div class="topic-group">'+(g.title?'<h4>'+esc(g.title)+'</h4>':'')+(g.topics.map(renderTopic).join('')||'<p class="topic-empty">主题待补充</p>')+'</div>').join('')+'</section>';
 const head=p=>'<div class="card-head"><div class="course-en'+(p.en.length>12?' long':'')+'">'+esc(p.en)+'</div><div class="course-cn">'+esc(p.title)+'</div><h3 class="course-headline">'+esc(p.headline)+'</h3></div>';
-$('poster-grid').innerHTML=records.map(p=>'<article class="card" id="card-'+p.id+'" style="'+theme(p)+'"><button type="button" class="card-main" data-open="'+p.id+'" aria-label="查看'+esc(name(p))+'课程海报">'+head(p)+photo(p)+'<div class="card-copy"><p>'+esc(p.intro)+'</p><div class="card-action"><span>查看课程海报</span><span aria-hidden="true">↗</span></div></div></button><a class="schedule-link" href="'+schedule(p)+'">'+label(p)+' <span aria-hidden="true">↗</span></a></article>').join('');
-const shortNames={yoga:'瑜伽',pilates:'普拉提',barbell:'BARBELL POWER',deka:'DEKA',hyrox:'HYROX',crossfit:'CrossFit 常规',weightlifting:'举重专项',gymnastics:'体操专项',beginner:'新手训练营',performance:'运动表现'};
+$('poster-grid').innerHTML=records.map(p=>'<article class="card" id="card-'+p.id+'" style="'+theme(p)+'"><button type="button" class="card-main" data-open="'+p.id+'" aria-label="查看'+esc(name(p))+'课程介绍">'+head(p)+photo(p)+'<div class="card-copy"><p>'+esc(p.intro)+'</p>'+cardTopics(p)+'<div class="card-action"><span>查看课程介绍</span><span aria-hidden="true">↗</span></div></div></button><a class="schedule-link" href="'+schedule(p)+'">'+label(p)+' <span aria-hidden="true">↗</span></a></article>').join('');
+const shortNames={yoga:'瑜伽',pilates:'普拉提',barbell:'BARBELL POWER',deka:'DEKA',hyrox:'HYROX',crossfit:'CrossFit 常规',weightlifting:'举重专项',gymnastics:'体操专项',beginner:'新手训练营',performance:'运动表现',enterprise:'企业课'};
 $('quick-links').innerHTML=records.map(p=>'<a href="#card-'+p.id+'">'+esc(shortNames[p.id])+'</a>').join('')+'<a href="#guide">选课指南</a>';
 const goals=[
   {name:'放松身心',heading:'从温和的身体活动开始',copy:'从呼吸、灵活性和身体觉察入手。按个人状态选择正念基础流、内观阴瑜伽，也可以搭配稳定性练习。',ids:['yoga','pilates']},
@@ -252,12 +285,12 @@ const dialog=$('poster-dialog');let current=-1;
 function showPoster(id,updateHash=true){
  const idx=records.findIndex(p=>p.id===id);if(idx<0)return;
  current=idx;const p=records[idx];$('dialog-title').textContent=name(p);
- $('dialog-content').innerHTML='<article class="dialog-card" style="'+theme(p)+'">'+head(p)+photo(p)+'<div class="detail-copy"><p>'+esc(p.intro)+'</p><section><h3>课程重点</h3><ul>'+p.focus.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul></section><section><h3>适合人群</h3><p>'+esc(p.who)+'</p></section><div class="detail-actions"><a href="'+schedule(p)+'">'+label(p)+' ↗</a><a href="course-intro.html">全部课程介绍</a><button type="button" id="share-course">复制海报链接</button></div><div class="status" id="share-status" aria-live="polite"></div></div></article>';
+ $('dialog-content').innerHTML='<article class="dialog-card" style="'+theme(p)+'">'+head(p)+photo(p)+'<div class="detail-copy"><p>'+esc(p.intro)+'</p>'+detailTopics(p)+(p.focus.length?'<section><h3>课程重点</h3><ul>'+p.focus.map(s=>'<li>'+esc(s)+'</li>').join('')+'</ul></section>':'')+(p.who?'<section><h3>适合人群</h3><p>'+esc(p.who)+'</p></section>':'')+'<div class="detail-actions"><a href="'+schedule(p)+'">'+label(p)+' ↗</a><button type="button" id="share-course">复制课程链接</button></div><div class="status" id="share-status" aria-live="polite"></div></div></article>';
  $('dialog-count').textContent=(idx+1)+' / '+records.length;
  $('prev-course').disabled=idx===0;$('next-course').disabled=idx===records.length-1;
  if(updateHash)history.replaceState(null,'','#'+id);
  if(!dialog.open)dialog.showModal();dialog.scrollTop=0;
- $('share-course').addEventListener('click',async()=>{const url=new URL(location.href);url.hash=id;try{await navigator.clipboard.writeText(url.href);$('share-status').textContent='链接已复制，可以发送到微信群。'}catch{ $('share-status').textContent='请复制浏览器地址栏中的海报链接。'; }});
+ $('share-course').addEventListener('click',async()=>{const url=new URL(location.href);url.hash=id;try{await navigator.clipboard.writeText(url.href);$('share-status').textContent='链接已复制，可以发送到微信群。'}catch{ $('share-status').textContent='请复制浏览器地址栏中的课程链接。'; }});
 }
 document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)showPoster(b.dataset.open)});
 $('dialog-close').addEventListener('click',()=>dialog.close());
