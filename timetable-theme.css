@@ -31,7 +31,7 @@
 .schedule-summary-row{gap:clamp(12px,2.4vw,32px)}
 .schedule-page .schedule-summary-stats{gap:clamp(14px,2vw,28px);scrollbar-color:#71807b transparent;padding-block:8px}
 .schedule-page .schedule-range{font-family:"Arial Narrow","Avenir Next Condensed",var(--sans);font-size:clamp(35px,4.2vw,64px);font-weight:950;color:#e5ecdf;line-height:1;letter-spacing:-.06em}
-.schedule-page .schedule-range span{color:#df4e49}
+.schedule-page .schedule-range span{color:#df4e49;font-size:.42em;font-weight:500;letter-spacing:0;vertical-align:.3em;line-height:1}
 .schedule-page .schedule-total,.schedule-page .schedule-category{color:var(--hero-muted);font-weight:600}
 .schedule-page .schedule-total strong,.schedule-page .schedule-category b{color:#fff;font-weight:800}
 .schedule-page .schedule-category .legend-dot.y{background:#b8d2a5}
