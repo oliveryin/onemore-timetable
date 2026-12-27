@@ -47,17 +47,6 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "上午",
-          "category": "运动表现",
-          "coach": "小林",
-          "track": "t",
-          "start": "08:30",
-          "end": "09:30",
-          "title": "球类脚步敏捷训练",
-          "level": 0,
-          "planUrl": null
-        },
-        {
-          "band": "上午",
           "category": "瑜伽",
           "coach": "Elaine",
           "track": "y",
@@ -997,7 +986,7 @@ window.ONE_MORE_DATA = {
         {
           "band": "上午",
           "category": "CrossFit",
-          "coach": "Beast",
+          "coach": "Esme",
           "track": "t",
           "start": "10:30",
           "end": "11:30",
@@ -1041,7 +1030,7 @@ window.ONE_MORE_DATA = {
         {
           "band": "下午",
           "category": "CrossFit",
-          "coach": "Esme",
+          "coach": "Beast",
           "track": "t",
           "start": "14:00",
           "end": "15:00",
