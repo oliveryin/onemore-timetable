@@ -20,7 +20,10 @@
     en: day.en
   })));
   const COACHES = [...new Set(ALL_CLASSES.map(course => course.coach))];
-  const CATEGORIES = [...new Set(ALL_CLASSES.map(course => course.category))];
+  const categoryUI = window.ONE_MORE_CATEGORIES;
+  const activeCategories = new Set(ALL_CLASSES.map(course => categoryUI.group(course.category)));
+  const CATEGORIES = [...new Set([...categoryUI.order, ...activeCategories])];
+  const requestedCategory = categoryUI.group(new URLSearchParams(location.search).get('category'));
   const BANDS = ['上午', '下午', '晚上'];
   const BAND_RANGES = { '上午': '07:00–12:00', '下午': '12:00–17:30', '晚上': '17:30–22:00' };
   const STORAGE_KEY = 'one-more-timetable-state-v1';
@@ -77,7 +80,7 @@
       sessionStorage.removeItem(STORAGE_KEY);
       if (!saved.pendingRestore) return;
       if (COACHES.includes(saved.coach)) state.coach = saved.coach;
-      if (CATEGORIES.includes(saved.category)) state.category = saved.category;
+      if (CATEGORIES.includes(categoryUI.group(saved.category))) state.category = categoryUI.group(saved.category);
     } catch (_) {}
   }
 
@@ -89,7 +92,7 @@
 
   function courseMatches(course) {
     return (!state.coach || course.coach === state.coach) &&
-      (!state.category || course.category === state.category);
+      (!state.category || categoryUI.group(course.category) === state.category);
   }
 
   function selectedDay() {
@@ -102,7 +105,7 @@
       .sort((a, b) => a.start.localeCompare(b.start));
   }
 
-  function populateSelect(select, allLabel, options) {
+  function populateSelect(select, allLabel, options, label = value => value) {
     select.innerHTML = '';
     const all = document.createElement('option');
     all.value = '';
@@ -111,7 +114,7 @@
     options.forEach(value => {
       const option = document.createElement('option');
       option.value = value;
-      option.textContent = value;
+      option.textContent = label(value);
       select.appendChild(option);
     });
   }
@@ -149,7 +152,7 @@
   function renderActiveFilters() {
     const chips = [];
     if (state.coach) chips.push(`<button type="button" class="active-filter" data-clear="coach">${escapeHtml(state.coach)} <span aria-hidden="true">×</span></button>`);
-    if (state.category) chips.push(`<button type="button" class="active-filter" data-clear="category">${escapeHtml(state.category)} <span aria-hidden="true">×</span></button>`);
+    if (state.category) chips.push(`<button type="button" class="active-filter" data-clear="category">${escapeHtml(categoryUI.label(state.category))} <span aria-hidden="true">×</span></button>`);
     els.activeFilters.hidden = chips.length === 0;
     els.activeFilters.innerHTML = chips.length
       ? `<span class="filter-caption">当前筛选</span>${chips.join('')}`
@@ -195,7 +198,7 @@
     const row = `<span class="course-time"><strong>${course.start}</strong><small>${course.end}</small></span>
         <span class="course-main">
           <span class="course-title">${escapeHtml(course.title)} ${levelDots(course.level)}</span>
-          <span class="course-meta"><span>${escapeHtml(course.category)}</span><span>${escapeHtml(course.coach)}</span>${hasIntro ? '<span class="plan-label">课程介绍</span>' : course.planUrl ? '<span class="plan-label">含训练计划</span>' : ''}</span>
+          <span class="course-meta"><span>${escapeHtml(categoryUI.leaf(course.category))}</span><span>${escapeHtml(course.coach)}</span>${hasIntro ? '<span class="plan-label">课程介绍</span>' : course.planUrl ? '<span class="plan-label">含训练计划</span>' : ''}</span>
         </span>`;
     if (hasIntro) {
       return `<details class="pilates-course">
@@ -229,13 +232,14 @@
     } else if (state.view === 'category') {
       const grouped = new Map();
       courses.forEach(course => {
-        if (!grouped.has(course.category)) grouped.set(course.category, []);
-        grouped.get(course.category).push(course);
+        const category = categoryUI.group(course.category);
+        if (!grouped.has(category)) grouped.set(category, []);
+        grouped.get(category).push(course);
       });
-      els.agendaList.innerHTML = [...grouped.entries()].map(([category, categoryCourses]) => `
+      els.agendaList.innerHTML = CATEGORIES.filter(category => grouped.has(category)).map(category => [category, grouped.get(category)]).map(([category, categoryCourses]) => `
         <section class="band category-group" aria-labelledby="category-${escapeHtml(category)}">
           <header class="band-head">
-            <h3 id="category-${escapeHtml(category)}">${escapeHtml(category)}</h3>
+            <h3 id="category-${escapeHtml(category)}">${escapeHtml(categoryUI.label(category))}</h3>
             <span>按时间顺序</span>
             <em>${categoryCourses.length} 节</em>
           </header>
@@ -274,9 +278,9 @@
       const plan = planData[planUrl];
       return `
         <article class="training-card">
-          <div class="training-meta"><span>PLAN ${String(index + 1).padStart(2, '0')}</span><span>${escapeHtml(course.category)}</span></div>
+          <div class="training-meta"><span>PLAN ${String(index + 1).padStart(2, '0')}</span><span>${escapeHtml(categoryUI.leaf(course.category))}</span></div>
           <h3>${escapeHtml(plan ? plan.title : course.title)}</h3>
-          <p>${escapeHtml([...new Set(planCourses.map(c => c.coach))].join(' / '))} · ${escapeHtml(course.category)}${plan ? ` · ${escapeHtml(plan.en)}` : ''}</p>
+          <p>${escapeHtml([...new Set(planCourses.map(c => c.coach))].join(' / '))} · ${escapeHtml(categoryUI.leaf(course.category))}${plan ? ` · ${escapeHtml(plan.en)}` : ''}</p>
           <button type="button" class="training-link" data-plan-id="${escapeHtml(planUrl)}">
             查看训练计划 <span aria-hidden="true">↗</span>
           </button>
@@ -351,7 +355,7 @@
       <p class="drawer-kicker">${escapeHtml(course.weekday)} · ${course.date.replaceAll('-', '.')} · ${escapeHtml(course.band)}</p>
       <div class="drawer-time">${course.start}<span>—</span>${course.end}</div>
       <h2 id="drawer-title">${escapeHtml(course.title)}</h2>
-      <p class="drawer-category">${escapeHtml(course.category)}${course.level ? ` · ${'★'.repeat(course.level)}` : ''}</p>
+      <p class="drawer-category">${escapeHtml(categoryUI.leaf(course.category))}${course.level ? ` · ${'★'.repeat(course.level)}` : ''}</p>
       <dl class="drawer-facts">
         <div><dt>教练</dt><dd>${escapeHtml(course.coach)}</dd></div>
         <div><dt>课程时长</dt><dd>${durationMinutes(course.start, course.end)} 分钟</dd></div>
@@ -435,8 +439,16 @@
   }
 
   populateSelect(els.coachSelect, '全部教练', COACHES);
-  populateSelect(els.categorySelect, '全部课程类型', CATEGORIES);
+  populateSelect(els.categorySelect, '全部课程类型', CATEGORIES, categoryUI.label);
   restoreFiltersOnce();
+  if (requestedCategory && CATEGORIES.includes(requestedCategory)) {
+    state.category = requestedCategory;
+    state.coach = '';
+    if (!data.days.some(day => '#' + day.id === location.hash)) {
+      const firstDay = data.days.find(day => day.classes.some(course => categoryUI.group(course.category) === requestedCategory));
+      if (firstDay) state.selectedDay = firstDay.id;
+    }
+  }
   renderCounts();
   renderAll();
 
