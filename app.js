@@ -191,7 +191,10 @@
       const name = course.title.toUpperCase().replace(/^HYROX\s*/, '').replace(/[·｜-]/g, ' ').replace(/\s+/g, ' ').trim();
       key = Object.keys(info.topics).find(module => name === module || name.startsWith(module + ' '));
     }
-    const topic = info && info.topics[info.aliases?.[key] || key];
+    const barbell = window.ONE_MORE_BARBELL;
+    const topic = barbell?.matches(course)
+      ? course.title + '\n' + barbell.introduction
+      : info && info.topics[info.aliases?.[key] || key];
     const hasIntro = Boolean(topic);
     const row = `<span class="course-time"><strong>${course.start}</strong><small>${course.end}</small></span>
         <span class="course-main">
