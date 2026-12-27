@@ -178,6 +178,7 @@
     const info = {
       '瑜伽': window.ONE_MORE_YOGA,
       '器械普拉提': window.ONE_MORE_PILATES,
+      '运动表现': window.ONE_MORE_PERFORMANCE,
       HYROX: window.ONE_MORE_HYROX
     }[course.category];
     const theme = course.title.split('·').pop().trim();
