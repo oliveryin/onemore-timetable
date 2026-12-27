@@ -21,6 +21,10 @@
   })));
   const COACHES = [...new Set(ALL_CLASSES.map(course => course.coach))];
   const CATEGORIES = [...new Set(ALL_CLASSES.map(course => course.category))];
+  const requestedCategory = new URLSearchParams(location.search).get('category');
+  if (requestedCategory && requestedCategory.length <= 80 && !CATEGORIES.includes(requestedCategory)) {
+    CATEGORIES.push(requestedCategory);
+  }
   const BANDS = ['上午', '下午', '晚上'];
   const BAND_RANGES = { '上午': '07:00–12:00', '下午': '12:00–17:30', '晚上': '17:30–22:00' };
   const STORAGE_KEY = 'one-more-timetable-state-v1';
@@ -305,8 +309,14 @@
   }
 
   function clearCoach() { state.coach = ''; saveFilters(); renderAll(); }
-  function clearCategory() { state.category = ''; saveFilters(); renderAll(); }
-  function resetFilters() { state.coach = ''; state.category = ''; saveFilters(); renderAll(); }
+  function syncCategoryLink() {
+    const url = new URL(location.href);
+    if (state.category) url.searchParams.set('category', state.category);
+    else url.searchParams.delete('category');
+    history.replaceState(null, '', url);
+  }
+  function clearCategory() { state.category = ''; syncCategoryLink(); saveFilters(); renderAll(); }
+  function resetFilters() { state.coach = ''; state.category = ''; syncCategoryLink(); saveFilters(); renderAll(); }
 
   function openDrawer(courseId, mode = 'course') {
     const course = ALL_CLASSES.find(item => item.id === courseId);
@@ -434,6 +444,14 @@
   populateSelect(els.coachSelect, '全部教练', COACHES);
   populateSelect(els.categorySelect, '全部课程类型', CATEGORIES);
   restoreFiltersOnce();
+  if (requestedCategory && CATEGORIES.includes(requestedCategory)) {
+    state.category = requestedCategory;
+    state.coach = '';
+    if (!data.days.some(day => '#' + day.id === location.hash)) {
+      const firstDay = data.days.find(day => day.classes.some(course => course.category === requestedCategory));
+      if (firstDay) state.selectedDay = firstDay.id;
+    }
+  }
   renderCounts();
   renderAll();
 
@@ -445,7 +463,7 @@
   });
 
   els.coachSelect.addEventListener('change', event => { state.coach = event.target.value; saveFilters(); renderAll(); });
-  els.categorySelect.addEventListener('change', event => { state.category = event.target.value; saveFilters(); renderAll(); });
+  els.categorySelect.addEventListener('change', event => { state.category = event.target.value; syncCategoryLink(); saveFilters(); renderAll(); });
   els.resetFilters.addEventListener('click', resetFilters);
   els.activeFilters.addEventListener('click', event => {
     const button = event.target.closest('[data-clear]');
