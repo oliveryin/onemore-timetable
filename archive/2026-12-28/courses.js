@@ -96,7 +96,7 @@ window.ONE_MORE_DATA = {
           "track": "t",
           "start": "12:30",
           "end": "13:30",
-          "title": "HYROX ENGINE",
+          "title": "HYROX ENGINE 心肺与代谢提升",
           "level": 0,
           "planUrl": null
         },
@@ -325,7 +325,7 @@ window.ONE_MORE_DATA = {
           "track": "t",
           "start": "12:30",
           "end": "13:30",
-          "title": "HYROX FOUNDATION",
+          "title": "HYROX FOUNDATION 基础训练",
           "level": 0,
           "planUrl": null
         },
@@ -424,7 +424,7 @@ window.ONE_MORE_DATA = {
           "track": "t",
           "start": "19:30",
           "end": "20:30",
-          "title": "HYROX POWER",
+          "title": "HYROX POWER 力量强化",
           "level": 0,
           "planUrl": null
         },
@@ -915,7 +915,7 @@ window.ONE_MORE_DATA = {
           "track": "t",
           "start": "19:30",
           "end": "20:30",
-          "title": "HYROX COMPLETE 60min",
+          "title": "HYROX COMPLETE 全能挑战 60min",
           "level": 0,
           "planUrl": null
         },
@@ -1078,7 +1078,7 @@ window.ONE_MORE_DATA = {
           "track": "t",
           "start": "15:00",
           "end": "16:00",
-          "title": "HYROX FOUNDATION",
+          "title": "HYROX FOUNDATION 基础训练",
           "level": 0,
           "planUrl": null
         },
@@ -1329,7 +1329,7 @@ window.ONE_MORE_DATA = {
           "track": "t",
           "start": "10:30",
           "end": "11:30",
-          "title": "HYROX ENGINE",
+          "title": "HYROX ENGINE 心肺与代谢提升",
           "level": 0,
           "planUrl": null
         },
@@ -1384,7 +1384,7 @@ window.ONE_MORE_DATA = {
           "track": "t",
           "start": "15:00",
           "end": "16:30",
-          "title": "HYROX COMPLETE 90min",
+          "title": "HYROX COMPLETE 全能挑战 90min",
           "level": 0,
           "planUrl": null
         },
