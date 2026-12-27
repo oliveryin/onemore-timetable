@@ -1,0 +1,77 @@
+/* Shared branding and the compact timetable summary. */
+.wordmark .wordmark-main {
+  font-weight: 800;
+  font-style: normal;
+  letter-spacing: -.04em;
+  color: var(--clay);
+  white-space: nowrap;
+}
+.schedule-summary {
+  padding: 20px 0 15px;
+}
+.schedule-summary-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(12px, 2.4vw, 32px);
+  min-width: 0;
+}
+.schedule-summary-stats {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 2.2vw, 30px);
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  white-space: nowrap;
+  padding: 4px 0;
+}
+.schedule-summary-stats > * { flex: 0 0 auto; }
+.schedule-range {
+  font-size: clamp(23px, 2.8vw, 34px);
+  margin: 0;
+  font-weight: 750;
+  line-height: 1.2;
+  letter-spacing: -.045em;
+  font-variant-numeric: tabular-nums;
+}
+.schedule-range span { color: var(--clay); }
+.schedule-total, .schedule-category {
+  font-size: 14px;
+  font-weight: 550;
+  color: var(--mute);
+}
+.schedule-total strong, .schedule-category b { color: var(--ink); font-weight: 750; }
+.schedule-category { display: inline-flex; align-items: center; gap: 6px; }
+.schedule-category .legend-dot { margin: 0; }
+.schedule-intro-link {
+  text-decoration: none;
+  font-size: clamp(18px, 2vw, 24px);
+  line-height: 1.2;
+  font-weight: 800;
+  color: var(--clay);
+  white-space: nowrap;
+  padding: 8px 0;
+}
+.schedule-intro-link:hover { text-decoration: underline; text-underline-offset: 5px; }
+.schedule-intro-link:focus-visible, .schedule-summary-stats:focus-visible {
+  outline: 2px solid var(--clay);
+  outline-offset: 3px;
+}
+.schedule-notice { color: var(--mute); font-size: 12px; margin: 11px 0 0; }
+.pilates-course > summary.course-row.t .course-title {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.4;
+}
+@media (max-width: 860px) {
+  .schedule-summary { padding: 16px 0 12px; }
+  .schedule-summary-stats { gap: 14px; }
+  .schedule-total, .schedule-category { font-size: 12px; }
+}
+@media (max-width: 540px) {
+  .schedule-summary-row { gap: 12px; }
+  .schedule-range { font-size: 22px; }
+  .schedule-intro-link { font-size: 18px; }
+  .schedule-notice { font-size: 11px; margin-top: 8px; }
+}
