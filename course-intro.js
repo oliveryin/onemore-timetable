@@ -2,8 +2,7 @@
   'use strict';
   const data = window.ONE_MORE_DATA;
   const list = document.getElementById('catalog-list');
-  const select = document.getElementById('catalog-select');
-  const result = document.getElementById('catalog-result');
+  const categoryUI = window.ONE_MORE_CATEGORIES;
   const descriptions = {
     '瑜伽': window.ONE_MORE_YOGA,
     '器械普拉提': window.ONE_MORE_PILATES,
@@ -11,10 +10,8 @@
     '运动表现': window.ONE_MORE_PERFORMANCE,
     '力量': window.ONE_MORE_BARBELL
   };
-  const order = ['瑜伽', '器械普拉提', '垫上普拉提', '力量', 'CrossFit', 'HYROX', 'DEKA', '运动表现', '企业课'];
   const classes = (data?.days || []).flatMap(day => day.classes || []);
-  const active = new Set(classes.map(course => course.category));
-  const categories = [...new Set([...order.filter(name => active.has(name) || descriptions[name]), ...active])];
+  const categories = [...new Set([...categoryUI.order, ...classes.map(course => categoryUI.group(course.category))])];
 
   function escapeHtml(value) {
     return String(value).replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[char]);
@@ -71,23 +68,23 @@
     }).join('');
     return '<details class="catalog-topic"><summary>' + title + '<span class="catalog-topic-action" aria-hidden="true">+</span></summary><div class="catalog-copy">' + paragraphs + '</div></details>';
   }
-  const groups = categories.map(category => ({ category, topics:buildTopics(category) }));
+  function renderTopics(topics) {
+    return '<div class="catalog-topics">' + (topics.map(renderTopic).join('') || '<p class="catalog-missing">主题待补充</p>') + '</div>';
+  }
   function render() {
-    const visible = groups.filter(group => !select.value || group.category === select.value);
-    result.textContent = visible.length + ' 个类别 · ' + visible.reduce((sum, group) => sum + group.topics.length, 0) + ' 个主题';
-    list.innerHTML = visible.map(({category, topics}) => {
-      const count = classes.filter(course => course.category === category).length;
-      const meta = topics.length + ' 个主题 · ' + (data ? '本周 ' + count + ' 节' : '课表暂未加载');
-      return '<section class="catalog-category"><a class="catalog-category-link" href="index.html?category=' + encodeURIComponent(category) + '"><div><h2>' + escapeHtml(category) + '</h2><span class="catalog-category-meta">' + escapeHtml(meta) + '</span></div><span class="catalog-category-cta">查看最新课表 ↗</span></a><div class="catalog-topics">' + topics.map(renderTopic).join('') + '</div></section>';
+    list.innerHTML = categories.map(category => {
+      const subgroups = category === 'PILATES'
+        ? ['器械普拉提', '垫上普拉提'].map(type => ({type, topics:buildTopics(type)}))
+        : [{type:category, topics:buildTopics(category)}];
+      const count = classes.filter(course => categoryUI.group(course.category) === category).length;
+      const topicCount = subgroups.reduce((sum, group) => sum + group.topics.length, 0);
+      const meta = topicCount + ' 个主题 · ' + (data ? '本周 ' + count + ' 节' : '课表暂未加载');
+      const topics = category === 'PILATES' ? subgroups.map(({type, topics}) =>
+        '<section class="catalog-subgroup"><h3>' + escapeHtml(categoryUI.leaf(type)) + '</h3>' + renderTopics(topics) + '</section>'
+      ).join('') : renderTopics(subgroups[0].topics);
+      return '<section class="catalog-category"><a class="catalog-category-link" href="index.html?category=' + encodeURIComponent(category) + '"><div><h2>' + escapeHtml(categoryUI.label(category)) + '</h2><span class="catalog-category-meta">' + escapeHtml(meta) + '</span></div><span class="catalog-category-cta">查看最新课表 ↗</span></a>' + topics + '</section>';
     }).join('') || '<p>暂无课程资料。</p>';
   }
   if (data?.range) document.getElementById('catalog-range').textContent = data.range.replace(/—/g, ' – ');
-  groups.forEach(({category}) => {
-    const option = document.createElement('option');
-    option.value = category;
-    option.textContent = category;
-    select.appendChild(option);
-  });
-  select.addEventListener('change', render);
   render();
 })();
