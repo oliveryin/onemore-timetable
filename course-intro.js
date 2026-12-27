@@ -8,7 +8,8 @@
     '瑜伽': window.ONE_MORE_YOGA,
     '器械普拉提': window.ONE_MORE_PILATES,
     HYROX: window.ONE_MORE_HYROX,
-    '运动表现': window.ONE_MORE_PERFORMANCE
+    '运动表现': window.ONE_MORE_PERFORMANCE,
+    '力量': window.ONE_MORE_BARBELL
   };
   const order = ['瑜伽', '器械普拉提', '垫上普拉提', '力量', 'CrossFit', 'HYROX', 'DEKA', '运动表现', '企业课'];
   const classes = (data?.days || []).flatMap(day => day.classes || []);
@@ -25,6 +26,7 @@
   function normalize(title) { return title.replace(/\s*\d+\s*(?:min|分钟)$/i, '').trim(); }
   function topicKey(course, info) {
     const title = normalize(course.title);
+    if (course.category === '力量' && !window.ONE_MORE_BARBELL?.matches(course)) return undefined;
     if (course.category === 'HYROX') {
       const name = title.toUpperCase().replace(/^HYROX\s*/, '').replace(/[·｜-]/g, ' ').replace(/\s+/g, ' ').trim();
       return Object.keys(info.topics).find(key => name === key || name.startsWith(key + ' '));
@@ -45,7 +47,10 @@
     classes.filter(course => course.category === category).forEach(course => {
       const key = info && topicKey(course, info);
       const id = key || 'schedule:' + normalize(course.title);
-      if (!topics.has(id)) topics.set(id, { title:normalize(course.title), body:[], count:0, hasPlan:false });
+      if (!topics.has(id)) {
+        const body = window.ONE_MORE_BARBELL?.matches(course) ? window.ONE_MORE_BARBELL.introduction.split('\n') : [];
+        topics.set(id, { title:normalize(course.title), body, count:0, hasPlan:false });
+      }
       const topic = topics.get(id);
       topic.count++;
       topic.hasPlan ||= Boolean(course.planUrl);
