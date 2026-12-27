@@ -997,7 +997,7 @@ window.ONE_MORE_DATA = {
         {
           "band": "上午",
           "category": "CrossFit",
-          "coach": "XiuXiu",
+          "coach": "Beast",
           "track": "t",
           "start": "10:30",
           "end": "11:30",
@@ -1041,7 +1041,7 @@ window.ONE_MORE_DATA = {
         {
           "band": "下午",
           "category": "CrossFit",
-          "coach": "Beast",
+          "coach": "Esme",
           "track": "t",
           "start": "14:00",
           "end": "15:00",
