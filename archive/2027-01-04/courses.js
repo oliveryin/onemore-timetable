@@ -102,7 +102,7 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "下午",
-          "category": "HYROX",
+          "category": "HYBRID TRAINING",
           "coach": "Esme",
           "track": "t",
           "start": "12:30",
@@ -320,7 +320,7 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "下午",
-          "category": "HYROX",
+          "category": "HYBRID TRAINING",
           "coach": "Esme",
           "track": "t",
           "start": "12:30",
@@ -408,7 +408,7 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "晚上",
-          "category": "HYROX",
+          "category": "HYBRID TRAINING",
           "coach": "Esme",
           "track": "t",
           "start": "19:30",
@@ -899,7 +899,7 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "晚上",
-          "category": "HYROX",
+          "category": "HYBRID TRAINING",
           "coach": "Esme",
           "track": "t",
           "start": "19:30",
@@ -1128,7 +1128,7 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "晚上",
-          "category": "HYROX",
+          "category": "HYBRID TRAINING",
           "coach": "Esme",
           "track": "t",
           "start": "19:00",
@@ -1388,7 +1388,7 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "上午",
-          "category": "HYROX",
+          "category": "HYBRID TRAINING",
           "coach": "Esme",
           "track": "t",
           "start": "10:30",
@@ -1443,7 +1443,7 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "下午",
-          "category": "HYROX",
+          "category": "HYBRID TRAINING",
           "coach": "Esme",
           "track": "t",
           "start": "15:00",

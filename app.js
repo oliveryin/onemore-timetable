@@ -182,12 +182,12 @@
       '瑜伽': window.ONE_MORE_YOGA,
       '器械普拉提': window.ONE_MORE_PILATES,
       '运动表现': window.ONE_MORE_PERFORMANCE,
-      HYROX: window.ONE_MORE_HYROX
+      'HYBRID TRAINING': window.ONE_MORE_HYBRID_TRAINING
     }[course.category];
     const theme = course.title.split('·').pop().trim();
     let key = theme.replace(/\s*\d+\s*(?:min|分钟)$/i, '').trim();
-    if (course.category === 'HYROX' && info) {
-      const name = course.title.toUpperCase().replace(/^(?:HYROX|HYBRID TRAINING)\s*/, '').replace(/[·｜-]/g, ' ').replace(/\s+/g, ' ').trim();
+    if (course.category === 'HYBRID TRAINING' && info) {
+      const name = course.title.toUpperCase().replace(/^HYBRID TRAINING\s*/, '').replace(/[·｜-]/g, ' ').replace(/\s+/g, ' ').trim();
       key = name.startsWith('RUNNING ') ? 'RUNNING MODULE' : Object.keys(info.topics).find(module => name === module || name.startsWith(module + ' '));
     }
     const barbell = window.ONE_MORE_BARBELL;

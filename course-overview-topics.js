@@ -7,7 +7,7 @@
   const descriptions = {
     '瑜伽': window.ONE_MORE_YOGA,
     '器械普拉提': window.ONE_MORE_PILATES,
-    HYROX: window.ONE_MORE_HYROX,
+    'HYBRID TRAINING': window.ONE_MORE_HYBRID_TRAINING,
     '运动表现': window.ONE_MORE_PERFORMANCE,
     '力量': window.ONE_MORE_BARBELL
   };
@@ -15,8 +15,8 @@
   function topicKey(course, info) {
     const title = normalize(course.title);
     if (course.category === '力量' && !window.ONE_MORE_BARBELL?.matches(course)) return undefined;
-    if (course.category === 'HYROX') {
-      const name = title.toUpperCase().replace(/^HYROX\s*/, '').replace(/[·｜-]/g, ' ').replace(/\s+/g, ' ').trim();
+    if (course.category === 'HYBRID TRAINING') {
+      const name = title.toUpperCase().replace(/^HYBRID TRAINING\s*/, '').replace(/[·｜-]/g, ' ').replace(/\s+/g, ' ').trim();
       return Object.keys(info.topics).find(key => name === key || name.startsWith(key + ' '));
     }
     const theme = title.split('·').pop().trim();

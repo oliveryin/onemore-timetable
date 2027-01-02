@@ -122,20 +122,20 @@ dialog{border:0;background:#f9f7f0;color:var(--ink);padding:0;width:min(630px,ca
   },
   {
     "id": "hyrox",
-    "category": "HYROX",
-    "en": "HYROX",
-    "title": "HYROX",
+    "category": "HYBRID TRAINING",
+    "en": "HYBRID TRAINING",
+    "title": "HYBRID TRAINING",
     "color": "blue",
     "photo": "滑雪机 / 划船 / 跑步 / 雪橇",
     "image": "assets/course-overview/web/hyrox.jpg?v=20261227-2207",
     "imagePosition": "center 59%",
     "headline": "从基础训练到全能挑战",
-    "intro": "HYROX 结合跑步与功能性运动，训练力量、心肺与耐力。课程分层设计，不需要一开始就具备比赛水平。",
+    "intro": "HYBRID TRAINING 结合跑步与功能性运动，训练力量、心肺与耐力。课程分层设计，不需要一开始就具备比赛水平。",
     "focus": [
       "FOUNDATION 基础训练 · POWER 力量强化",
       "ENGINE 心肺与代谢提升 · RUNNING MODULE 跑步专项 · COMPLETE 全能挑战（60min / 90min）"
     ],
-    "who": "希望提升体能、尝试新运动，或为第一次 HYROX 做准备的人。"
+    "who": "希望提升体能、尝试新运动，或为首次参加 HYBRID TRAINING 做准备的人。"
   },
   {
     "id": "crossfit",
@@ -234,19 +234,19 @@ dialog{border:0;background:#f9f7f0;color:var(--ink);padding:0;width:min(630px,ca
     "intro": "不必每一种课都练。先找到当下最想解决的问题，再选择互补的课程，建立可以持续的运动节奏。",
     "focus": [
       "力量 → BARBELL POWER + 普拉提；综合体能 → CrossFit + 力量",
-      "HYROX 备赛 → HYROX + 力量；球类专项 → 运动表现提升 + 普拉提 + 力量"
+      "HYBRID TRAINING 备赛 → HYBRID TRAINING + 力量；球类专项 → 运动表现提升 + 普拉提 + 力量"
     ],
     "who": "从喜欢的课程开始，按自己的能力与恢复情况逐步增加训练。"
   }
 ]</script>
-<script src="courses.js?v=20261227-hname1"></script>
+<script src="courses.js?v=hybrid-training1"></script>
 <script src="pilates.js?v=2"></script>
 <script src="yoga.js?v=2"></script>
-<script src="hyrox.js?v=2"></script>
+<script src="hyrox.js?v=hybrid-training1"></script>
 <script src="performance.js?v=1"></script>
 <script src="barbell.js?v=1"></script>
-<script src="categories.js?v=1"></script>
-<script src="course-overview-topics.js?v=1"></script>
+<script src="categories.js?v=hybrid-training1"></script>
+<script src="course-overview-topics.js?v=hybrid-training1"></script>
 <script>
 (() => {
 'use strict';
@@ -257,7 +257,7 @@ const $=id=>document.getElementById(id);
 const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const byId=id=>records.find(p=>p.id===id);
 const theme=p=>{const [a,b,c,d]=palette[p.color]||palette.carbon;return '--accent:'+a+';--pale:'+b+';--deep:'+c+';--bright:'+d};
-const name=p=>p.id==='yoga'?'YOGA 瑜伽':p.id==='pilates'?'PILATES 普拉提':p.id==='barbell'?'BARBELL POWER 力量提升':p.id==='deka'?'DEKA':p.id==='hyrox'?'HYROX':p.title;
+const name=p=>p.id==='yoga'?'YOGA 瑜伽':p.id==='pilates'?'PILATES 普拉提':p.id==='barbell'?'BARBELL POWER 力量提升':p.id==='deka'?'DEKA':p.id==='hyrox'?'HYBRID TRAINING':p.title;
 const label=p=>p.id==='crossfit'||p.id==='weightlifting'||p.id==='gymnastics'||p.id==='beginner'?'查看 CrossFit 课表':'查看本周课表';
 const schedule=p=>'index.html?category='+encodeURIComponent(p.category);
 const photo=(p,detail=false)=>'<div class="photo'+(p.image?' has-photo':'')+'" style="--image-position:'+esc(p.imagePosition||'center')+'">'+(p.image?'<img src="'+esc(p.image)+'" alt="'+esc(p.title)+'训练场景" loading="'+(detail?'eager':'lazy')+'">':'<div class="photo-placeholder"><strong>照片预留区</strong><span>'+esc(p.photo)+'</span></div>')+'</div>';
@@ -274,16 +274,16 @@ const renderTopic=t=>{
 const detailTopics=p=>'<section class="topics-section"><h3>课程主题与介绍</h3>'+topicGroups(p).map(g=>'<div class="topic-group">'+(g.title?'<h4>'+esc(g.title)+'</h4>':'')+(g.topics.map(renderTopic).join('')||'<p class="topic-empty">主题待补充</p>')+'</div>').join('')+'</section>';
 const head=p=>'<div class="card-head"><div class="course-en'+(p.en.length>12?' long':'')+'">'+esc(p.en)+'</div><div class="course-cn">'+esc(p.title)+'</div><h3 class="course-headline">'+esc(p.headline)+'</h3></div>';
 $('poster-grid').innerHTML=records.map(p=>'<article class="card" id="card-'+p.id+'" style="'+theme(p)+'"><button type="button" class="card-main" data-open="'+p.id+'" aria-label="查看'+esc(name(p))+'课程介绍">'+head(p)+photo(p)+'<div class="card-copy"><p>'+esc(p.intro)+'</p>'+cardTopics(p)+'<div class="card-action"><span>查看课程介绍</span><span aria-hidden="true">↗</span></div></div></button><a class="schedule-link" href="'+schedule(p)+'">'+label(p)+' <span aria-hidden="true">↗</span></a></article>').join('');
-const shortNames={yoga:'瑜伽',pilates:'普拉提',barbell:'BARBELL POWER',deka:'DEKA',hyrox:'HYROX',crossfit:'CrossFit 常规',weightlifting:'举重专项',gymnastics:'体操专项',beginner:'新手训练营',performance:'运动表现'};
+const shortNames={yoga:'瑜伽',pilates:'普拉提',barbell:'BARBELL POWER',deka:'DEKA',hyrox:'HYBRID TRAINING',crossfit:'CrossFit 常规',weightlifting:'举重专项',gymnastics:'体操专项',beginner:'新手训练营',performance:'运动表现'};
 $('quick-links').innerHTML=records.map(p=>'<a href="#card-'+p.id+'">'+esc(shortNames[p.id])+'</a>').join('')+'<a href="#guide">选课指南</a>';
 const goals=[
   {name:'放松身心',heading:'从温和的身体活动开始',copy:'从呼吸、灵活性和身体觉察入手。按个人状态选择正念基础流、内观阴瑜伽，也可以搭配稳定性练习。',ids:['yoga','pilates']},
   {name:'改善体态',heading:'建立稳定、灵活与控制',copy:'从普拉提的核心稳定、下肢力线、肩背力量出发，搭配瑜伽或适量基础力量训练。',ids:['pilates','yoga','barbell']},
   {name:'提升力量',heading:'从复合动作与精准发力积累力量',copy:'以 BARBELL POWER 为主，普拉提补充身体控制；有技术需求时可进一步尝试举重专项。',ids:['barbell','pilates','weightlifting']},
-  {name:'综合体能',heading:'建立更全面的身体能力',copy:'DEKA、HYROX 与 CrossFit 各有侧重，根据经验选择适合的训练强度，循序渐进。',ids:['deka','hyrox','crossfit']},
-  {name:'HYROX备赛',heading:'从基础、短板到专项整合',copy:'先选择 FOUNDATION 建立基础，再根据弱项加入 POWER、ENGINE、RUNNING MODULE，适时尝试 COMPLETE。',ids:['hyrox','barbell']},
+  {name:'综合体能',heading:'建立更全面的身体能力',copy:'DEKA、HYBRID TRAINING 与 CrossFit 各有侧重，根据经验选择适合的训练强度，循序渐进。',ids:['deka','hyrox','crossfit']},
+  {name:'HYBRID TRAINING 备赛',heading:'从基础、短板到专项整合',copy:'先选择 FOUNDATION 建立基础，再根据弱项加入 POWER、ENGINE、RUNNING MODULE，适时尝试 COMPLETE。',ids:['hyrox','barbell']},
   {name:'球类运动表现',heading:'把健身房里的能力用到球场',copy:'围绕核心传导、启动、减速、变向与协调能力，搭配力量和稳定性训练。',ids:['performance','pilates','barbell']},
-  {name:'第一次训练',heading:'认识基本动作，找到适合自己的强度',copy:'新手训练营适合作为认识 CrossFit 的起点；也可按兴趣从瑜伽、普拉提或 HYROX 基础训练开始。',ids:['beginner','yoga','pilates','hyrox']}
+  {name:'第一次训练',heading:'认识基本动作，找到适合自己的强度',copy:'新手训练营适合作为认识 CrossFit 的起点；也可按兴趣从瑜伽、普拉提或 HYBRID TRAINING 基础训练开始。',ids:['beginner','yoga','pilates','hyrox']}
 ];
 function showGoal(i){
  const g=goals[i];$('goals').querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));

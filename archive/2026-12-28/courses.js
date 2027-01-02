@@ -91,12 +91,12 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "下午",
-          "category": "HYROX",
+          "category": "HYBRID TRAINING",
           "coach": "Esme",
           "track": "t",
           "start": "12:30",
           "end": "13:30",
-          "title": "HYROX ENGINE 心肺与代谢提升",
+          "title": "HYBRID TRAINING ENGINE 心肺与代谢提升",
           "level": 0,
           "planUrl": null
         },
@@ -320,12 +320,12 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "下午",
-          "category": "HYROX",
+          "category": "HYBRID TRAINING",
           "coach": "Esme",
           "track": "t",
           "start": "12:30",
           "end": "13:30",
-          "title": "HYROX FOUNDATION 基础训练",
+          "title": "HYBRID TRAINING FOUNDATION 基础训练",
           "level": 0,
           "planUrl": null
         },
@@ -419,12 +419,12 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "晚上",
-          "category": "HYROX",
+          "category": "HYBRID TRAINING",
           "coach": "Esme",
           "track": "t",
           "start": "19:30",
           "end": "20:30",
-          "title": "HYROX POWER 力量强化",
+          "title": "HYBRID TRAINING POWER 力量强化",
           "level": 0,
           "planUrl": null
         },
@@ -910,12 +910,12 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "晚上",
-          "category": "HYROX",
+          "category": "HYBRID TRAINING",
           "coach": "Esme",
           "track": "t",
           "start": "19:30",
           "end": "20:30",
-          "title": "HYROX COMPLETE 全能挑战 60min",
+          "title": "HYBRID TRAINING COMPLETE 全能挑战 60min",
           "level": 0,
           "planUrl": null
         },
@@ -1073,12 +1073,12 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "下午",
-          "category": "HYROX",
+          "category": "HYBRID TRAINING",
           "coach": "Esme",
           "track": "t",
           "start": "15:00",
           "end": "16:00",
-          "title": "HYROX FOUNDATION 基础训练",
+          "title": "HYBRID TRAINING FOUNDATION 基础训练",
           "level": 0,
           "planUrl": null
         },
@@ -1324,12 +1324,12 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "上午",
-          "category": "HYROX",
+          "category": "HYBRID TRAINING",
           "coach": "Esme",
           "track": "t",
           "start": "10:30",
           "end": "11:30",
-          "title": "HYROX ENGINE 心肺与代谢提升",
+          "title": "HYBRID TRAINING ENGINE 心肺与代谢提升",
           "level": 0,
           "planUrl": null
         },
@@ -1379,12 +1379,12 @@ window.ONE_MORE_DATA = {
         },
         {
           "band": "下午",
-          "category": "HYROX",
+          "category": "HYBRID TRAINING",
           "coach": "Esme",
           "track": "t",
           "start": "15:00",
           "end": "16:30",
-          "title": "HYROX COMPLETE 全能挑战 90min",
+          "title": "HYBRID TRAINING COMPLETE 全能挑战 90min",
           "level": 0,
           "planUrl": null
         },
