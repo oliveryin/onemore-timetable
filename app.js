@@ -187,8 +187,8 @@
     const theme = course.title.split('·').pop().trim();
     let key = theme.replace(/\s*\d+\s*(?:min|分钟)$/i, '').trim();
     if (course.category === 'HYROX' && info) {
-      const name = course.title.toUpperCase().replace(/^HYROX\s*/, '').replace(/[·｜-]/g, ' ').replace(/\s+/g, ' ').trim();
-      key = Object.keys(info.topics).find(module => name === module || name.startsWith(module + ' '));
+      const name = course.title.toUpperCase().replace(/^(?:HYROX|HYBRID TRAINING)\s*/, '').replace(/[·｜-]/g, ' ').replace(/\s+/g, ' ').trim();
+      key = name.startsWith('RUNNING ') ? 'RUNNING MODULE' : Object.keys(info.topics).find(module => name === module || name.startsWith(module + ' '));
     }
     const barbell = window.ONE_MORE_BARBELL;
     const topic = barbell?.matches(course)

@@ -1,51 +1,64 @@
 window.ONE_MORE_PLANS = {
-  "plan-1228.html": {
-    "url": "plan-1228.html",
-    "kicker": "HOLIDAY TRANSITION PHASE · DEC 28, 2026 · 主团课",
-    "day": "28",
+  "plan-0104.html": {
+    "url": "plan-0104.html",
+    "kicker": "ATHENA · JAN 04, 2027 · 主团课",
+    "day": "04",
     "weekday": "周一",
-    "title": "风阻车 + 硬拉与脚触杠",
-    "en": "LOST IN NEW YORK",
+    "title": "抓举技术 + 短时冲刺",
+    "en": "THE ONE",
     "metas": [
       {
         "label": "RPE",
-        "value": "8 / 10"
+        "value": "9 / 10"
       },
       {
         "label": "TARGET",
-        "value": "每组 5:00–6:30"
+        "value": "4:00–6:00"
       }
     ],
     "sections": [
       {
-        "name": "CONDITIONING / 每 8 分钟出发，共 3 组",
+        "name": "WEIGHTLIFTING / SNATCH",
         "lines": [
-          "风阻车 24/18 卡",
-          "接着完成 3 轮，每轮 8 次硬拉 + 8 次悬垂脚触杠",
-          "再骑风阻车 24/18 卡，剩余时间休息",
-          "杠铃 102.5/70 kg · 记录最慢一组用时"
+          "每 2 分钟 1 组，共 6 组",
+          "1 次高抓 + 1 次过顶深蹲，休息 10 秒，再做 1 次全蹲抓",
+          "从抓举 1RM 的 60% 起，逐步加重至当天高质量重组"
+        ]
+      },
+      {
+        "name": "CONDITIONING / 22–16–10 FOR TIME",
+        "lines": [
+          "高抓 + 药球深蹲抛球，各 22、16、10 次",
+          "杠铃 42.5/30 kg；药球 9/6 kg，靶高 10/9 ft",
+          "限时 8 分钟，记录用时"
+        ]
+      },
+      {
+        "name": "STRATEGY",
+        "lines": [
+          "前两轮每项 1–2 组，缩短转换；末轮尽量不断组。"
         ]
       }
     ],
     "objectives": [
       {
         "label": "PRIMARY OBJECTIVE",
-        "text": "三组完成时间尽量一致。"
+        "text": "杠铃保持高效大组，转换低于 5 秒。"
       },
       {
         "label": "SECONDARY OBJECTIVE",
-        "text": "硬拉和脚触杠每轮尽量连续完成。"
+        "text": "药球规划拆组，最后一轮争取不断组。"
       }
     ],
-    "stimulus": "有氧功率、后侧链与核心耐力"
+    "stimulus": "冲刺、轻杠铃循环、深蹲耐力"
   },
-  "plan-1229.html": {
-    "url": "plan-1229.html",
-    "kicker": "HOLIDAY TRANSITION PHASE · DEC 29, 2026 · 主团课",
-    "day": "29",
+  "plan-0105.html": {
+    "url": "plan-0105.html",
+    "kicker": "ATHENA · JAN 05, 2027 · 主团课",
+    "day": "05",
     "weekday": "周二",
-    "title": "借力推举 + 折返跑循环",
-    "en": "TURNING THE PAGE",
+    "title": "单杠双力臂 + 间歇循环",
+    "en": "THE WHITE RABBIT",
     "metas": [
       {
         "label": "RPE",
@@ -53,171 +66,52 @@ window.ONE_MORE_PLANS = {
       },
       {
         "label": "TARGET",
-        "value": "13:00–18:00"
+        "value": "总计 8–10 轮"
       }
     ],
     "sections": [
       {
-        "name": "STRENGTH / PUSH PRESS",
+        "name": "SKILL / BAR MUSCLE-UP",
         "lines": [
-          "每 2:30 一组，共 4 组，每组 10 次借力推举",
-          "使用借力推举 1RM 的 60%，四组同重。"
+          "10–15 分钟双力臂技术进阶：摆动、髋部驱动、跳跃辅助、弹力带辅助；低量高质量"
         ]
       },
       {
-        "name": "CONDITIONING / 3 轮计时 · 上限 18 分钟",
+        "name": "CONDITIONING / 5 × 3:00 AMRAP",
         "lines": [
-          "10 次折返跑，去程和回程各 7.5 米算 1 次",
-          "20 次波比引体向上",
-          "40 次墙球，9/6 kg，靶高 10/9 英尺"
+          "4 次单杠双力臂",
+          "8 次双哑铃高翻",
+          "12 次跳箱越箱",
+          "组间休息 1 分钟，每组接续上一组进度",
+          "哑铃 22.5/15 kg 每只；箱高 24/20 in；记录总轮数及次数"
+        ]
+      },
+      {
+        "name": "STRATEGY",
+        "lines": [
+          "哑铃尽量不断组；双力臂选择可重复的级别；跳箱下箱控制呼吸。"
         ]
       }
     ],
     "objectives": [
       {
         "label": "PRIMARY OBJECTIVE",
-        "text": "每轮用时稳定，减少站立休息。"
+        "text": "五组输出稳定，每组约 1.5–2 轮。"
       },
       {
         "label": "SECONDARY OBJECTIVE",
-        "text": "每轮分 2–3 组完成墙球，波比引体保持连续节奏。"
+        "text": "哑铃高翻不断组，体操动作保持可重复组数。"
       }
     ],
-    "stimulus": "有氧能力、全身肌耐力与持续动作效率"
+    "stimulus": "握力耐力、高技术体操、拉力耐力"
   },
-  "plan-1230.html": {
-    "url": "plan-1230.html",
-    "kicker": "HOLIDAY TRANSITION PHASE · DEC 30, 2026 · 主团课",
-    "day": "30",
+  "plan-0106.html": {
+    "url": "plan-0106.html",
+    "kicker": "ATHENA · JAN 06, 2027 · 主团课",
+    "day": "06",
     "weekday": "周三",
-    "title": "壶铃摆动 + 单臂过顶行走",
-    "en": "AULD LANG SYNE",
-    "metas": [
-      {
-        "label": "RPE",
-        "value": "7.5 / 10"
-      },
-      {
-        "label": "TARGET",
-        "value": "每组行走 15–30 米"
-      }
-    ],
-    "sections": [
-      {
-        "name": "CONDITIONING / 两站交替，各 5 组",
-        "lines": [
-          "每组训练 2 分钟、休息 1 分钟。",
-          "第 1 站滑雪机 15/12 卡，第 2 站划船机 15/12 卡。",
-          "每站完成器械后做 15 次美式壶铃摆动，剩余时间单臂过顶行走。",
-          "壶铃 24/16 kg，每 7.5 米换手。累计行走距离，每米计 1 次。"
-        ]
-      }
-    ],
-    "objectives": [
-      {
-        "label": "PRIMARY OBJECTIVE",
-        "text": "10 组的过顶行走距离尽量一致。"
-      },
-      {
-        "label": "SECONDARY OBJECTIVE",
-        "text": "壶铃摆动连续完成，行走时保持过顶稳定。"
-      }
-    ],
-    "stimulus": "有氧耐力、过顶稳定与单侧核心耐力"
-  },
-  "plan-1231.html": {
-    "url": "plan-1231.html",
-    "kicker": "HOLIDAY TRANSITION PHASE · DEC 31, 2026 · 主团课",
-    "day": "31",
-    "weekday": "周四",
-    "title": "后撤弓步 + 倒计时递减组",
-    "en": "THE FINAL COUNTDOWN",
-    "metas": [
-      {
-        "label": "RPE",
-        "value": "8.5 / 10"
-      },
-      {
-        "label": "TARGET",
-        "value": "9:00–14:00"
-      }
-    ],
-    "sections": [
-      {
-        "name": "STRENGTH / BACK RACK REVERSE LUNGE",
-        "lines": [
-          "每 2:30 一组，共 4 组，后背架杠后撤弓步每侧 7 次。",
-          "使用后蹲 1RM 的 40–50%，四组同重。"
-        ]
-      },
-      {
-        "name": "CONDITIONING / 计时 · 上限 17 分钟",
-        "lines": [
-          "10–9–8–7–6–5–4–3–2–1",
-          "每轮依次完成相同次数的高翻、前蹲、倒立撑。",
-          "杠铃 52.5/35 kg"
-        ]
-      }
-    ],
-    "objectives": [
-      {
-        "label": "PRIMARY OBJECTIVE",
-        "text": "保持杠铃动作连贯，减少中途停顿。"
-      },
-      {
-        "label": "SECONDARY OBJECTIVE",
-        "text": "提前拆分倒立撑，随次数递减逐轮提速。"
-      }
-    ],
-    "stimulus": "混合动作功率、杠铃循环与体操耐力"
-  },
-  "plan-0101.html": {
-    "url": "plan-0101.html",
-    "kicker": "HOLIDAY TRANSITION PHASE · JAN 01, 2027 · 主团课",
-    "day": "01",
-    "weekday": "周五",
-    "title": "递增跑 + 波比跳箱越箱",
-    "en": "RESOLUTION ROAD",
-    "metas": [
-      {
-        "label": "RPE",
-        "value": "8 / 10"
-      },
-      {
-        "label": "TARGET",
-        "value": "16:00–22:00"
-      }
-    ],
-    "sections": [
-      {
-        "name": "CONDITIONING / 计时 · 上限 25 分钟",
-        "lines": [
-          "200 米跑 → 60 次垫上仰卧起坐 → 20 次波比跳箱越箱",
-          "400 米跑 → 45 次仰卧起坐 → 15 次波比跳箱越箱",
-          "600 米跑 → 30 次仰卧起坐 → 10 次波比跳箱越箱",
-          "最后跑 800 米。使用 AbMat，箱高 24/20 英寸。"
-        ]
-      }
-    ],
-    "objectives": [
-      {
-        "label": "PRIMARY OBJECTIVE",
-        "text": "跑步距离逐渐增加，尽量维持相同配速。"
-      },
-      {
-        "label": "SECONDARY OBJECTIVE",
-        "text": "减少仰卧起坐的休息，波比跳箱越箱保持连续。"
-      }
-    ],
-    "stimulus": "有氧耐力、核心耐力与渐进配速"
-  },
-  "plan-0102.html": {
-    "url": "plan-0102.html",
-    "kicker": "HOLIDAY TRANSITION PHASE · JAN 02, 2027 · 主团课",
-    "day": "02",
-    "weekday": "周六",
-    "title": "三人团队 + 划船接力",
-    "en": "THE HANGOVER",
+    "title": "后蹲力量 + 划船与核心",
+    "en": "FREE YOUR MIND",
     "metas": [
       {
         "label": "RPE",
@@ -225,103 +119,269 @@ window.ONE_MORE_PLANS = {
       },
       {
         "label": "TARGET",
-        "value": "团队 960–1100+ 分"
+        "value": "5–6 轮"
       }
     ],
     "sections": [
       {
-        "name": "CONDITIONING / 三人组 · 24 分钟累计得分",
+        "name": "STRENGTH / BACK SQUAT",
         "lines": [
-          "A 站持续划船，累计卡数。",
-          "B 站循环完成 5/4 次严格引体、10 次交替哑铃抓举、30 次双摇。哑铃 22.5/15 kg。",
-          "C 站休息。自由轮换，接着队友的次数继续，每个人都要参与 A、B 两站。",
-          "得分 = 划船卡数 + B 站动作次数"
+          "8 分钟找到当天 5 次重组，RPE 8（约保留 2 次）",
+          "休息 2 分钟，每 2 分钟 1 组，共 2 组 × 5 次，使用当天 5 次重组的 90%"
+        ]
+      },
+      {
+        "name": "CONDITIONING / 12:00 AMRAP",
+        "lines": [
+          "15/12 卡划船",
+          "单侧负重行进箭步蹲 7.5 + 7.5 米（中途换手）",
+          "15/12 次俯卧撑",
+          "哑铃 22.5/15 kg 或壶铃 24/16 kg；每完成 7.5 米计 1 次；记录轮数及次数"
+        ]
+      },
+      {
+        "name": "STRATEGY",
+        "lines": [
+          "划船保持可重复速度；箭步蹲躯干直立，俯卧撑提前拆组。"
         ]
       }
     ],
     "objectives": [
       {
         "label": "PRIMARY OBJECTIVE",
-        "text": "根据队员特长分配任务，提高累计次数和划船热量。"
+        "text": "各轮保持 2:00–2:30。"
       },
       {
         "label": "SECONDARY OBJECTIVE",
-        "text": "两站持续有人运动，尽量缩短交接时间。"
+        "text": "箭步蹲不断组，俯卧撑每轮最多两组。"
       }
     ],
-    "stimulus": "团队有氧功率与体操耐力"
+    "stimulus": "下肢耐力、上肢推力耐力、循环体能"
   },
-  "plan-0103.html": {
-    "url": "plan-0103.html",
-    "kicker": "HOLIDAY TRANSITION PHASE · JAN 03, 2027 · 主团课",
-    "day": "03",
-    "weekday": "周日",
-    "title": "卧推 + 负重弓步循环",
-    "en": "AFTER HOURS",
+  "plan-0107.html": {
+    "url": "plan-0107.html",
+    "kicker": "ATHENA · JAN 07, 2027 · 主团课",
+    "day": "07",
+    "weekday": "周四",
+    "title": "跑步 + 脚触杠 + 风阻车",
+    "en": "THERE IS NO SPOON",
     "metas": [
       {
         "label": "RPE",
-        "value": "6 / 10"
+        "value": "7.5 / 10"
       },
       {
         "label": "TARGET",
-        "value": "完成 6 轮，各动作不拆组"
+        "value": "18:00–24:00（含休息）"
       }
     ],
     "sections": [
       {
-        "name": "CONDITIONING / 每分钟换站，5 站 × 6 轮",
+        "name": "CONDITIONING / 4 SETS FOR TIME",
         "lines": [
-          "第 1 分钟 · 风阻车 16/12 卡",
-          "第 2 分钟 · 卧推 8 次，卧推 1RM 的 65–70%",
-          "第 3 分钟 · 双壶铃前架弓步走 12 米，每只 24/16 kg",
-          "第 4 分钟 · 药球转体胸前传球，每侧 6 次，9/6 kg",
-          "第 5 分钟 · 休息。共 30 分钟，记录是否完成。"
+          "400 米跑",
+          "20 次悬垂脚触杠",
+          "20/14 卡风阻车",
+          "组间休息 1 分钟，限时 25 分钟；记录含休息的总用时",
+          "跑步可替代为 12 次 7.5+7.5 米折返跑或 1000/900 米 BikeErg 或 500/450 米划船"
+        ]
+      },
+      {
+        "name": "ACCESSORY / FOR QUALITY",
+        "lines": [
+          "4 组：20 秒 Hollow Hold + 40 秒前臂平板支撑"
+        ]
+      },
+      {
+        "name": "STRATEGY",
+        "lines": [
+          "跑步与风阻车保持可持续配速；脚触杠从第一轮起分成 5–10 次或更小的可重复组。"
         ]
       }
     ],
     "objectives": [
       {
         "label": "PRIMARY OBJECTIVE",
-        "text": "每轮保持动作质量和一致性。"
+        "text": "四组完成时间相差不超过 20 秒。"
       },
       {
         "label": "SECONDARY OBJECTIVE",
-        "text": "各站次数连续完成。"
+        "text": "脚触杠保持可重复组数，避免力竭。"
       }
     ],
-    "stimulus": "肌耐力与力量型 EMOM"
+    "stimulus": "有氧能力、体操耐力"
   },
-  "plan-oly1.html": {
-    "url": "plan-oly1.html",
-    "kicker": "HOLIDAY TRANSITION PHASE · DEC 29, 2026 · 举重专项 · DAY 1",
-    "day": "29",
-    "weekday": "周二",
-    "title": "举重专项 · 抓举与高翻",
-    "en": "OLY / DAY 1",
+  "plan-0108.html": {
+    "url": "plan-0108.html",
+    "kicker": "ATHENA · JAN 08, 2027 · 主团课",
+    "day": "08",
+    "weekday": "周五",
+    "title": "杠铃复合循环 + 波比",
+    "en": "DT’S ON THE FLOOR",
     "metas": [
       {
-        "label": "专项",
-        "value": "举重专项 · DAY 1"
+        "label": "RPE",
+        "value": "9 / 10"
+      },
+      {
+        "label": "TARGET",
+        "value": "14:00–20:00"
       }
     ],
     "sections": [
       {
-        "name": "SQUAT SNATCH / 下蹲抓举",
+        "name": "CONDITIONING / 5 ROUNDS FOR TIME",
         "lines": [
-          "每 2 分钟一组，共 5 组。每组 1+1 次，次间重新起始，使用下蹲抓举 1RM 的 75–80%。"
+          "12 次硬拉",
+          "9 次面杠波比",
+          "9 次悬垂高翻",
+          "6 次面杠波比",
+          "6 次肩至头顶",
+          "3 次面杠波比",
+          "杠铃 70/47.5 kg；限时 24 分钟；记录用时"
         ]
       },
       {
-        "name": "POWER CLEAN / 高翻",
+        "name": "STRATEGY",
         "lines": [
-          "每 2 分钟一组，共 5 组，每组 1+1+1 次，使用翻站 1RM 的 80%。"
+          "硬拉 1–2 组，高翻可 5+4，肩至头顶尽量不断组；波比保持稳定节奏，末两轮视状态加速。"
+        ]
+      }
+    ],
+    "objectives": [
+      {
+        "label": "PRIMARY OBJECTIVE",
+        "text": "五轮每项杠铃动作最多两组。"
+      },
+      {
+        "label": "SECONDARY OBJECTIVE",
+        "text": "波比保持每分钟 10 次以上的流畅节奏。"
+      }
+    ],
+    "stimulus": "杠铃循环、肌肉耐力"
+  },
+  "plan-0109.html": {
+    "url": "plan-0109.html",
+    "kicker": "ATHENA · JAN 09, 2027 · 主团课",
+    "day": "09",
+    "weekday": "周六",
+    "title": "双人协作 + 划船冲刺",
+    "en": "RELOADED",
+    "metas": [
+      {
+        "label": "RPE",
+        "value": "8 / 10"
+      },
+      {
+        "label": "TARGET",
+        "value": "每组留 1–2 分钟划船"
+      }
+    ],
+    "sections": [
+      {
+        "name": "CONDITIONING / TEAMS OF 2 · 4 × 5:00 AMRAP",
+        "lines": [
+          "30 次同步徒手深蹲",
+          "20 次摆动引体向上（双人合计）",
+          "20 次同步单哑铃越箱踏步",
+          "10 次严格引体向上（双人合计）",
+          "剩余时间尽可能多划船卡路里；组间休息 1 分钟",
+          "每人哑铃 22.5/15 kg，箱高 24/20 in；记录四组卡路里合计"
         ]
       },
       {
-        "name": "FRONT SQUAT / 前蹲",
+        "name": "STRATEGY",
         "lines": [
-          "每 2 分钟一组，共 5 组。1 次停顿前蹲 + 3 次前蹲，使用前蹲 1RM 的 75%。"
+          "同步动作统一节奏；引体按能力分工，快速换人；划船输出稳定或逐组提升。"
+        ]
+      }
+    ],
+    "objectives": [
+      {
+        "label": "PRIMARY OBJECTIVE",
+        "text": "每组 3:00–4:00 完成前置动作。"
+      },
+      {
+        "label": "SECONDARY OBJECTIVE",
+        "text": "四组划船卡路里持平或提高。"
+      }
+    ],
+    "stimulus": "混合模式体能、体操耐力"
+  },
+  "plan-0110.html": {
+    "url": "plan-0110.html",
+    "kicker": "ATHENA · JAN 10, 2027 · 主团课",
+    "day": "10",
+    "weekday": "周日",
+    "title": "30 分钟综合耐力 EMOM",
+    "en": "THE RESISTANCE",
+    "metas": [
+      {
+        "label": "RPE",
+        "value": "7 / 10"
+      },
+      {
+        "label": "TARGET",
+        "value": "每站 ≤45 秒"
+      }
+    ],
+    "sections": [
+      {
+        "name": "CONDITIONING / 30:00 EMOM · 6 轮",
+        "lines": [
+          "第 1 分钟：13/10 卡风阻车",
+          "第 2 分钟：10/7 次吊环臂屈伸",
+          "第 3 分钟：6 次折返跑（7.5 + 7.5 米为 1 次）",
+          "第 4 分钟：10 次双哑铃卧推",
+          "第 5 分钟：15 次 GHD 仰卧起坐",
+          "哑铃 22.5/15 kg 每只；记录完成情况"
+        ]
+      },
+      {
+        "name": "STRATEGY",
+        "lines": [
+          "每分钟至少保留 15 秒转换休息；吊环与卧推提前拆组；按经验调整 GHD 幅度。"
+        ]
+      }
+    ],
+    "objectives": [
+      {
+        "label": "PRIMARY OBJECTIVE",
+        "text": "六轮保持稳定工作和休息时间。"
+      },
+      {
+        "label": "SECONDARY OBJECTIVE",
+        "text": "吊环臂屈伸与哑铃卧推每分钟最多两组。"
+      }
+    ],
+    "stimulus": "混合模式体能、推力耐力、核心耐力"
+  },
+  "plan-oly1.html": {
+    "url": "plan-oly1.html",
+    "kicker": "ATHENA · JAN 05, 2027 · 举重专项",
+    "day": "05",
+    "weekday": "周二",
+    "title": "高抓组合 + 抓举平衡",
+    "en": "WEIGHTLIFTING DAY 1",
+    "metas": [],
+    "sections": [
+      {
+        "name": "WEIGHTLIFTING / HANG POWER SNATCH + POWER SNATCH",
+        "lines": [
+          "每 1:30 × 8 组：2 次悬垂高抓 + 1 次高抓",
+          "从高抓 1RM 的 60% 逐步加至约 75%"
+        ]
+      },
+      {
+        "name": "WEIGHTLIFTING / SNATCH BALANCE + OVERHEAD SQUAT",
+        "lines": [
+          "每 2:00 × 4 组：2 次抓举平衡 + 2 次过顶深蹲，抓举 1RM 的 75–80%"
+        ]
+      },
+      {
+        "name": "OPTIONAL ACCESSORIES",
+        "lines": [
+          "单臂哑铃俯身划船 10/10 次；面墙倒立保持 30 秒；侧卧哑铃外旋 15/15 次"
         ]
       }
     ],
@@ -330,35 +390,23 @@ window.ONE_MORE_PLANS = {
   },
   "plan-oly2.html": {
     "url": "plan-oly2.html",
-    "kicker": "HOLIDAY TRANSITION PHASE · DEC 31, 2026 · 举重专项 · DAY 2",
-    "day": "31",
+    "kicker": "ATHENA · JAN 07, 2027 · 举重专项",
+    "day": "07",
     "weekday": "周四",
-    "title": "举重专项 · 高位悬垂翻与挺举",
-    "en": "OLY / DAY 2",
-    "metas": [
-      {
-        "label": "专项",
-        "value": "举重专项 · DAY 2"
-      }
-    ],
+    "title": "高翻组合 + 后蹲",
+    "en": "WEIGHTLIFTING DAY 2",
+    "metas": [],
     "sections": [
       {
-        "name": "CLEAN + JERK / 组合练习",
+        "name": "WEIGHTLIFTING / CLEAN COMPLEX",
         "lines": [
-          "每 2 分钟一组，共 5 组，使用挺举 1RM 的 65–70%。",
-          "2 次高位悬垂下蹲翻 + 1 次半挺 + 1 次分腿挺"
+          "每 2:00 × 5 组：1 次高翻 + 1 次悬垂全蹲翻 + 1 次高翻，翻站 1RM 的 70%"
         ]
       },
       {
-        "name": "PUSH PRESS / 借力推举",
+        "name": "STRENGTH / BACK SQUAT",
         "lines": [
-          "每 90 秒一组，共 7 组，每组 3 次，使用借力推举 1RM 的 75%。"
-        ]
-      },
-      {
-        "name": "ACCESSORIES / 可选辅助，共 3 组",
-        "lines": [
-          "双哑铃慢速耸肩 12–15 次，熊爬支撑拖拉每侧 10 次，星形侧撑每侧 20 秒，臀桥保持 30 秒。"
+          "每 3:00 × 4 组：10 次 @60%，8 次 @65%，6 次 @70%，6 次 @75%（后蹲 1RM）"
         ]
       }
     ],
@@ -367,36 +415,29 @@ window.ONE_MORE_PLANS = {
   },
   "plan-oly3.html": {
     "url": "plan-oly3.html",
-    "kicker": "HOLIDAY TRANSITION PHASE · JAN 02, 2027 · 举重专项 · DAY 3",
-    "day": "02",
-    "weekday": "周六",
-    "title": "举重专项 · 抓挺递增与后蹲",
-    "en": "OLY / DAY 3",
-    "metas": [
-      {
-        "label": "专项",
-        "value": "举重专项 · DAY 3"
-      }
-    ],
+    "kicker": "ATHENA · WEEK 01 · 举重专项 · 未排课",
+    "day": "03",
+    "weekday": "DAY 3",
+    "title": "抓举 + 挺举 + 前蹲",
+    "en": "WEIGHTLIFTING DAY 3（本周未排课）",
+    "metas": [],
     "sections": [
       {
-        "name": "SNATCH / 抓举",
+        "name": "WEIGHTLIFTING / SNATCH",
         "lines": [
-          "每 2 分钟一组，按抓举 1RM 计算。",
-          "第 1 组 4 次 × 70%，第 2–3 组各 3 次 × 75%，第 4–5 组各 2 次 × 80%。"
+          "每 2:00 × 4 组：1+1+1 @80% 抓举 1RM，每次间隔 10 秒"
         ]
       },
       {
-        "name": "CLEAN AND JERK / 挺举",
+        "name": "WEIGHTLIFTING / CLEAN AND JERK",
         "lines": [
-          "每 2 分钟一组，按挺举 1RM 计算，以下为翻站次数 + 上挺次数。",
-          "第 1 组 2+2 × 70%，第 2–3 组各 2+1 × 75%，第 4–5 组各做两次 1+1 × 80%。"
+          "每 2:00 × 4 组：1+1+1 @80% 挺举 1RM，每次间隔 10 秒"
         ]
       },
       {
-        "name": "BACK SQUAT / 后蹲",
+        "name": "STRENGTH / FRONT SQUAT",
         "lines": [
-          "每 2 分钟一组，共 5 组。1 次停顿后蹲 + 3 次后蹲，使用后蹲 1RM 的 70%。"
+          "每 2:00 × 4 组：3 次 @80% 前蹲 1RM"
         ]
       }
     ],
@@ -405,97 +446,163 @@ window.ONE_MORE_PLANS = {
   },
   "plan-gym1.html": {
     "url": "plan-gym1.html",
-    "kicker": "HOLIDAY TRANSITION PHASE · DEC 28, 2026 · 体操专项 · DAY 1",
-    "day": "28",
+    "kicker": "ATHENA · JAN 04, 2027 · 体操专项",
+    "day": "04",
     "weekday": "周一",
-    "title": "体操专项 · 吊环支撑与转换",
-    "en": "GYM / DAY 1",
+    "title": "单杠双力臂 + 体操循环",
+    "en": "GYMNASTICS CONDITIONING",
     "metas": [
       {
-        "label": "专项",
-        "value": "体操专项 · DAY 1"
+        "label": "RPE",
+        "value": "7.5 / 10"
+      },
+      {
+        "label": "TARGET",
+        "value": "7–9 轮"
       }
     ],
     "sections": [
       {
-        "name": "RING WORK / 吊环技术",
+        "name": "SKILL / BAR MUSCLE-UP",
         "lines": [
-          "15 分钟内完成 5 组。慢速吊环上环划船 3–5 次 → 吊环支撑 15 秒 → 臂屈伸离心下降 5 秒 → 底部保持 15 秒。",
-          "动作间休息 10 秒，组间休息 1 分钟。"
+          "每 2:00 × 5 组：3–5 次单杠双力臂",
+          "Level 2：1–3 次双力臂或弹力带辅助；Level 1：4–6 次胸触杠引体 + 3–5 次辅助杠上臂屈伸",
+          "关注髋部驱动、身体贴杠和高位接杠"
         ]
       },
       {
-        "name": "STRENGTH / 质量优先，4 组",
+        "name": "CONDITIONING / 10:00 AMRAP",
         "lines": [
-          "严格胸触杠引体 3–5 次，休息 30 秒，吊环划船 8–10 次，休息 30 秒，弹力带臂屈伸 15 次。"
+          "3 次严格倒立撑",
+          "6 次胸触杠引体",
+          "8 次交替单腿蹲",
+          "记录轮数及次数"
+        ]
+      },
+      {
+        "name": "STRATEGY",
+        "lines": [
+          "保持平滑、可重复的不断组动作节奏。"
         ]
       }
     ],
-    "objectives": [],
-    "stimulus": ""
+    "objectives": [
+      {
+        "label": "PRIMARY OBJECTIVE",
+        "text": "三项保持可重复且不断组。"
+      },
+      {
+        "label": "SECONDARY OBJECTIVE",
+        "text": "RPE 不超过 7.5。"
+      }
+    ],
+    "stimulus": "体操训练密度"
   },
   "plan-gym2.html": {
     "url": "plan-gym2.html",
-    "kicker": "HOLIDAY TRANSITION PHASE · JAN 01, 2027 · 体操专项 · DAY 2",
-    "day": "01",
+    "kicker": "ATHENA · JAN 08, 2027 · 体操专项",
+    "day": "08",
     "weekday": "周五",
-    "title": "体操专项 · 倒立行走",
-    "en": "GYM / DAY 2",
+    "title": "倒立行走 + 严格体操耐力",
+    "en": "ENTER THE MATRIX",
     "metas": [
       {
-        "label": "专项",
-        "value": "体操专项 · DAY 2"
+        "label": "RPE",
+        "value": "7 / 10"
+      },
+      {
+        "label": "TARGET",
+        "value": "11:00–15:00"
       }
     ],
     "sections": [
       {
-        "name": "HANDSTAND WALK / 倒立行走",
+        "name": "SKILL / HANDSTAND WALK",
         "lines": [
-          "5 组 × 15 米，每组尽量连续完成，组间充分恢复。",
-          "可改为 5 组 × 20 次靠墙倒立拍肩，或每组 3–5 次爬墙。"
+          "每 2:00 × 5 组：7.5–15 米倒立行走；可改面墙倒立行走、靠墙或箱上肩触碰"
         ]
       },
       {
-        "name": "STRENGTH / 质量优先，4 组",
+        "name": "CONDITIONING / 5 ROUNDS",
         "lines": [
-          "单臂壶铃坐姿 Z 推每侧 7 次，双壶铃交替大猩猩划船 14 次，V 字两头起 21 次。",
-          "按需休息，每组保留 1–3 次余力。"
+          "30 次双摇",
+          "8/6 次严格引体",
+          "12 次 V 字起坐",
+          "8/6 卡滑雪机",
+          "15 秒双杠 L 坐",
+          "限时 15 分钟，记录用时"
+        ]
+      },
+      {
+        "name": "STRATEGY",
+        "lines": [
+          "双摇放松，严格引体避免力竭，滑雪机保持稳定输出；L 坐保持肩部主动支撑。"
         ]
       }
     ],
-    "objectives": [],
-    "stimulus": ""
+    "objectives": [
+      {
+        "label": "PRIMARY OBJECTIVE",
+        "text": "每轮 2:00–2:30，保持动作幅度及控制。"
+      },
+      {
+        "label": "SECONDARY OBJECTIVE",
+        "text": "严格引体、V 字起坐、L 坐保持不断组。"
+      }
+    ],
+    "stimulus": "体操耐力、核心稳定"
   },
   "plan-gym3.html": {
     "url": "plan-gym3.html",
-    "kicker": "HOLIDAY TRANSITION PHASE · JAN 03, 2027 · 体操专项 · DAY 3",
-    "day": "03",
+    "kicker": "ATHENA · JAN 10, 2027 · 体操专项",
+    "day": "10",
     "weekday": "周日",
-    "title": "体操专项 · 单杠双力臂",
-    "en": "GYM / DAY 3",
+    "title": "严格吊环力量 + 混合体操",
+    "en": "THE ORACLE",
     "metas": [
       {
-        "label": "专项",
-        "value": "体操专项 · DAY 3"
+        "label": "RPE",
+        "value": "7.5 / 10"
+      },
+      {
+        "label": "TARGET",
+        "value": "6–8 轮"
       }
     ],
     "sections": [
       {
-        "name": "BAR MUSCLE-UP / 单杠双力臂",
+        "name": "SKILL / STRICT STRENGTH",
         "lines": [
-          "每 2 分钟一组，共 6 组，每组连续完成，组间次数差控制在 2 次以内。",
-          "可选低杠借箱转换、弹力带辅助或跳跃双力臂。"
+          "5 组：吊环支撑 20 秒；吊环臂屈伸离心 5 秒 + 底部保持 20 秒；10 次假握吊环划船至胸"
         ]
       },
       {
-        "name": "STRENGTH / 每 3 分钟一组，共 6 组",
+        "name": "CONDITIONING / 15:00 AMRAP",
         "lines": [
-          "10 次吊环划船（身体平行地面）+ 15 次 GHD 仰卧起坐 + 20 秒面墙倒立保持。",
-          "RPE 7/10，尽量连续完成，保持各组节奏一致。"
+          "1 次爬绳",
+          "2 次靠墙走（距墙 10 英寸）",
+          "8 次悬垂脚触杠",
+          "10/8 次俯卧撑",
+          "记录轮数及次数"
+        ]
+      },
+      {
+        "name": "STRATEGY",
+        "lines": [
+          "爬绳高效锁脚，靠墙走控制躯干；提前管理俯卧撑组数。"
         ]
       }
     ],
-    "objectives": [],
-    "stimulus": ""
+    "objectives": [
+      {
+        "label": "PRIMARY OBJECTIVE",
+        "text": "各轮时间稳定，保持体操动作质量。"
+      },
+      {
+        "label": "SECONDARY OBJECTIVE",
+        "text": "脚触杠和俯卧撑每轮最多两组。"
+      }
+    ],
+    "stimulus": "混合体操体能、上肢肌肉耐力"
   }
 };
